@@ -725,7 +725,7 @@ window.ROSTER_DATA = {
       "t": "PAST...",
       "desc": "",
       "hidden": false,
-      "cover": "",
+      "cover": "gallery/4x4h581b5t0p.webp",
       "blocks": [
         {
           "type": "slide",
