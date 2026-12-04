@@ -439,12 +439,17 @@ window.ROSTER_DATA = {
           "title": "Red Right Hand",
           "artist": "Nick Cave & The Bad Seeds",
           "url": "https://youtu.be/XCUkmW8fu4Y?si=cunCp0HVNY-rawox"
+        },
+        {
+          "title": "Just",
+          "artist": "Radiohead",
+          "url": "https://youtu.be/-vHW137ikbk?si=ayiIylPbESnR9egI"
         }
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
