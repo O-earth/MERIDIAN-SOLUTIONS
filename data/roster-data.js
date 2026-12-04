@@ -751,7 +751,7 @@ window.ROSTER_DATA = {
       "t": "FOR YOU",
       "desc": "",
       "hidden": false,
-      "cover": "",
+      "cover": "gallery/0n5q6u54495y.webp",
       "blocks": [
         {
           "type": "slide",
