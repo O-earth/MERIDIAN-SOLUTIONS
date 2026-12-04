@@ -703,6 +703,88 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "TELL ME ___",
+      "desc": "멀리서 보아야 아름답다",
+      "hidden": false,
+      "cover": "gallery/026r0t314g5f.webp",
+      "blocks": [
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/sc4DoedsDcU"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/0o5p65123p2f.webp",
+            "gallery/356b4t2x6f5p.webp",
+            "gallery/2v0t0w3s6g12.webp",
+            "gallery/026r0t314g5f.webp",
+            "gallery/2a675c124o54.webp",
+            "gallery/0k6530215a5q.webp",
+            "gallery/6x071k310j3e.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/lNcDMtLF2Wc"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4j324n6d5d5j.webp",
+            "gallery/473k4c5f4c5j.webp",
+            "gallery/2w486o033y22.webp",
+            "gallery/4i232o325s06.webp",
+            "gallery/1b27194s0873.webp",
+            "gallery/5824704n6039.webp",
+            "gallery/2g4v0s6o0n31.webp",
+            "gallery/725z6z0i1k38.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/_fGigZz-rUA"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/5a455g423r0f.webp",
+            "gallery/1g5e2l2k0l2r.webp",
+            "gallery/4c3x6b032x61.webp",
+            "gallery/2k1p1n3f1o1d.webp",
+            "gallery/3f6u01294v3p.webp",
+            "gallery/4r6h581h525g.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/ViW7_M9OQ0g"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/0w520y54226u.webp",
+            "gallery/4i3d451a096l.webp",
+            "gallery/5k1z090n1405.webp",
+            "gallery/6e45474o3k2t.webp",
+            "gallery/561g62383c5y.webp",
+            "gallery/4o436663390p.webp",
+            "gallery/245s083p2g0g.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "Ahhhh",
       "desc": "",
       "hidden": false,
