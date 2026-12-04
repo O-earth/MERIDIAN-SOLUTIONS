@@ -703,6 +703,60 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "붐업 붐따",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/1q605i320820.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/63223i0z4w45.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/656u2m0t2v4t.webp",
+            "gallery/5h6c4k0t5846.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/1q605i320820.webp",
+            "gallery/3g0l4z6b3l2z.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/0h5j2e373v71.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/0y1q5t6i112n.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/72636f6q1a5j.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "미리 크리스마스",
       "desc": "",
       "hidden": false,
