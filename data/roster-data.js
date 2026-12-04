@@ -698,6 +698,24 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "siblings",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/6s3q6t6f3h30.webp",
+            "gallery/4e4o3312346a.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "가자! 노래방으로",
       "desc": "",
       "hidden": false,
