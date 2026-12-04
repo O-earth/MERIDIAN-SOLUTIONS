@@ -720,14 +720,14 @@ window.ROSTER_DATA = {
           ]
         }
       ],
-      "pin": false,
+      "pin": true,
       "cw": ""
     },
     {
       "t": "CHUCHUCHU MEME!!!",
       "desc": "",
       "hidden": false,
-      "pin": true,
+      "pin": false,
       "cw": "",
       "cover": "gallery/0t5p4y3p3r0d.webp",
       "blocks": [
