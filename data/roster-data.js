@@ -983,6 +983,13 @@ window.ROSTER_DATA = {
             "gallery/mx8hmv82o4pk.webp",
             "gallery/mx8hmsz3oczn.webp"
           ]
+        },
+        {
+          "type": "stack",
+          "cap": "그리고...",
+          "imgs": [
+            "gallery/5h2q631a4z27.webp"
+          ]
         }
       ]
     },
