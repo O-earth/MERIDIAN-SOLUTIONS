@@ -67,12 +67,17 @@ window.ROSTER_DATA = {
           "title": "Gap Tooth Smile",
           "artist": "Djo",
           "url": "https://youtu.be/-I-ahx4lGuM?si=YRas8rLOa30L6LmY"
+        },
+        {
+          "title": "Every Breath You Take",
+          "artist": "The Police",
+          "url": "https://youtu.be/6cucosmPj-A?si=W5oOU2-R2w7UEhNL"
         }
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
