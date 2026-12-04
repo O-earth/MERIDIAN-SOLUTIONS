@@ -704,10 +704,10 @@ window.ROSTER_DATA = {
       "cover": "",
       "blocks": [
         {
-          "type": "slide",
+          "type": "stack",
           "cap": "",
           "imgs": [
-            "gallery/661a3o4v4i4b.webp"
+            "gallery/3a5n4k393l6t.webp"
           ]
         }
       ],
