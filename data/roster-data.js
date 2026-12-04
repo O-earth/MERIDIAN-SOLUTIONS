@@ -698,6 +698,32 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "n0K 🎉",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "10K",
+          "imgs": [
+            "gallery/7336435h1e6w.webp",
+            "gallery/0x1j270n1k2e.webp",
+            "gallery/5k640i32402f.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "20K",
+          "imgs": [
+            "gallery/4s2v3y0e706k.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "CHUCHUCHU MEME!!!",
       "desc": "",
       "hidden": false,
