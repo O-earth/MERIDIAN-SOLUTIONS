@@ -139,16 +139,21 @@ window.ROSTER_DATA = {
           "title": "Trash",
           "artist": "Suede",
           "url": "https://youtu.be/qXdPREWsFHQ?si=HkN6UetDwCi_ZRd9"
+        },
+        {
+          "title": "gigolo",
+          "artist": "bbno$",
+          "url": "https://youtu.be/XjNlP3LrFiY?si=q-dVYO9RbgQDBknZ"
         }
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
+          "label": ""
         }
       ]
     },
@@ -706,6 +711,8 @@ window.ROSTER_DATA = {
       "t": "さくらんぼ",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/372p07091u72.webp",
       "blocks": [
         {
@@ -720,9 +727,7 @@ window.ROSTER_DATA = {
             "gallery/372p07091u72.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "TELL ME ___",
