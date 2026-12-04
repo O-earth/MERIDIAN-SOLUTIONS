@@ -703,6 +703,26 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "Ahhhh",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/0w6b6h1z1l2i.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/2o4e6x2s195h.webp",
+            "gallery/594z6v4b0o29.webp",
+            "gallery/0w6b6h1z1l2i.webp",
+            "gallery/0e2i251p5i5k.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "붐업 붐따",
       "desc": "",
       "hidden": false,
