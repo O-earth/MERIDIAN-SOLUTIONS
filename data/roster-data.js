@@ -703,6 +703,30 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "강아지",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/50646n3d5806.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/4x4m3f676842.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "더워",
       "desc": "오셀롯의 여름 착장입니다.",
       "hidden": false,
