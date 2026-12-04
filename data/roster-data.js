@@ -703,6 +703,30 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "더워",
+      "desc": "오셀롯의 여름 착장입니다.",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/2c644w293e1f.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/103i1e0u155i.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "siblings",
       "desc": "",
       "hidden": false,
