@@ -703,6 +703,81 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "미리 크리스마스",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/2x6h145f6y30.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/206w0z5e240a.webp",
+            "gallery/2x6h145f6y30.webp",
+            "gallery/280j3t4d5h5a.webp",
+            "gallery/2u125o030r5t.webp",
+            "gallery/1p1c6j6g3n1k.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/5c570g1a3e25.webp",
+            "gallery/3g6q0s1r0n31.webp",
+            "gallery/6t2w6g6o0k1r.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/5w5c0q1g4x3b.webp",
+            "gallery/4i0k11335j0m.webp",
+            "gallery/206y2x335t35.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/2o4k6h4t2m1t.webp",
+            "gallery/1t4u4k0k491e.webp",
+            "gallery/240f5m480x60.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/471v45340q3z.webp",
+            "gallery/5d3n5k313h11.webp",
+            "gallery/0z5u3s3k323z.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/3v684i6b0x2m.webp",
+            "gallery/4k23210y4i2e.webp",
+            "gallery/0a1z3v44085h.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4q3m5k5y3261.webp",
+            "gallery/124g5t4l3a0l.webp",
+            "gallery/4a2d4446486w.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "강아지",
       "desc": "",
       "hidden": false,
