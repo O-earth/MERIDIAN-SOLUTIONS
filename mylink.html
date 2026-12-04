@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MENAGERIE · MY LINK</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<script>var V=Date.now();document.write('<script src="data/roster-data.js?v='+V+'"><\/script>');</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#C9DED0;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+.hd{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.hd h1{margin:0;font:950 clamp(32px,6vw,48px)/.9 Arial;letter-spacing:-.07em;color:#E6FFF0}
+.hd h1 span{color:#00FF5A}
+.hd .back{margin-left:auto;border:1px solid #263A2D;color:#97AC9B;text-decoration:none;font:800 11px/1 Consolas,monospace;letter-spacing:.08em;padding:9px 12px}
+.hd .back:hover{border-color:#00FF5A;color:#00FF5A}
+.hd .k{font:800 10px/1.5 Consolas,monospace;letter-spacing:.14em;color:#97AC9B;padding-bottom:4px}
+.note{font-size:13px;color:#5D7A64;line-height:1.6;margin:0 0 16px}
+.note b{color:#ff8fbd;font-weight:700}
+#pick{display:flex;flex-wrap:wrap;border:1px solid #1E3024;width:max-content;max-width:100%;margin-bottom:12px}
+#pick button{border:0;border-right:1px solid #1E3024;background:none;color:#7E9784;padding:8px 12px;font:800 11px/1 Consolas,monospace;letter-spacing:.06em;cursor:pointer}
+#pick button:last-child{border-right:0}
+#pick button.on{background:#0B2412;color:#00FF5A}
+#pick button.me{color:#ff8fbd} #pick button.me.on{background:#2a0a18;color:#ff8fbd}
+.wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+#map{width:100%;aspect-ratio:1;display:block;border:1px solid #263A2D;background:#050906}
+#panel{border:1px solid #263A2D;background:#060B07;max-height:calc(100vh - 40px);overflow:auto;position:sticky;top:14px}
+.ph{padding:16px 18px;border-bottom:1px solid #263A2D;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ph b{font:950 28px/1 Arial;letter-spacing:-.05em;color:#E6FFF0}
+.ph span{font-size:12px;color:#5D7A64}
+.sec{padding:14px 18px;border-bottom:1px solid #16241A}
+.sec h4{margin:0 0 10px;font:800 10px/1.4 Consolas,monospace;letter-spacing:.13em;color:#00FF5A}
+.sec h4 span{color:#5D7A64;letter-spacing:0;font:700 11px Pretendard,system-ui,sans-serif;margin-left:6px}
+.sec.mine h4{color:#00FF5A}
+.dim{color:#45614C;font-size:13px;margin:0 0 8px}
+.rc{border-left:2px solid #263A2D;padding:4px 0 6px 10px;margin-bottom:10px}
+.rc.m{border-left-color:#00FF5A}
+.rh{display:flex;align-items:center;gap:7px}
+.rh i{width:14px;height:3px;display:inline-block}
+.rh em{font-style:normal;font-size:11px;color:#97AC9B;font-weight:700}
+.rh b{font:800 11px Consolas,monospace;color:#C9DED0;letter-spacing:.04em}
+.lb{font-weight:800;color:#00FF5A;font-size:14px;margin:4px 0 2px}
+.rc.m .lb{color:#00FF5A}
+.rc p{margin:0;font-size:13px;line-height:1.65;color:#C9DED0}
+.in,select{width:100%;background:#030704;border:1px solid #1E3024;color:#E6FFF0;font:500 13px Pretendard,system-ui,sans-serif;padding:8px 10px;outline:none}
+.in:focus,select:focus{border-color:#3FA567}
+textarea.in{resize:vertical;line-height:1.5}
+.me-row{display:flex;gap:10px;align-items:center}
+.ph-up{width:54px;height:54px;flex:none;border:1px dashed #3FA567;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#97AC9B;cursor:pointer;overflow:hidden;font-size:18px;line-height:1}
+.ph-up small{font-size:10px;margin-top:2px}
+.ph-up img{width:100%;height:100%;object-fit:cover}
+.ed{border:1px solid #1E3024;margin-bottom:10px}
+.eh{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #16241A}
+.eh img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top}
+.eh b{font:900 14px Arial;color:#E6FFF0} .eh span{font-size:12px;color:#5D7A64;flex:1}
+.dir{padding:8px 10px;display:grid;gap:6px}
+.dir+.dir{border-top:1px dashed #16241A}
+.dl{font:800 10px Consolas,monospace;letter-spacing:.06em;color:#00FF5A}
+.add{display:flex;gap:6px}
+.go{border:1px solid #00FF5A;background:#00FF5A;color:#031008;font:900 12px/1 Pretendard,system-ui,sans-serif;padding:9px 12px;cursor:pointer;white-space:nowrap}
+.ghost{border:1px solid #263A2D;background:none;color:#97AC9B;font:700 12px/1 Pretendard,system-ui,sans-serif;padding:8px 10px;cursor:pointer}
+.ghost:hover{border-color:#00FF5A;color:#00FF5A}
+.x{border:0;background:none;color:#5D7A64;font:700 12px Pretendard,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.x:hover{color:#ff7a5a}
+.acts{display:flex;gap:12px;align-items:center;border-bottom:0}
+.acts2{display:flex;gap:12px;align-items:center;margin-top:10px}
+.pair{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.pair span{font-size:11px;color:#5D7A64}
+.pair b{font:900 15px Arial;color:#E6FFF0;letter-spacing:-.02em}
+.sec.mine .ed{margin:10px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:11px;color:#7E9784}
+.legend span{display:flex;align-items:center;gap:5px}
+.legend i{width:18px;height:3px;display:inline-block}
+@media(max-width:860px){ .wrap{grid-template-columns:1fr} #panel{position:static;max-height:none} .in,select{font-size:16px} .ph{padding:14px} .sec{padding:12px 14px} }
+</style></head><body><main>
+<div class="hd"><h1>MY LINK<span>.</span></h1><span class="k">MENAGERIE · 개인 관계도</span><a class="back" href="index.html#relations">← ROSTER</a></div>
+<p class="note">좋아하는 대원의 관계도에 나를 넣어 보는 곳입니다. 대원을 고르고 오른쪽 "나와의 관계"를 적으면 관계도에 내가 나타납니다. 내가 쓴 관계는 이 브라우저에만 저장되어 다른 사람에게는 보이지 않습니다.</p>
+<div id="pick"></div>
+<div class="wrap"><div><canvas id="map"></canvas><div class="legend" id="legend"></div></div><aside id="panel"></aside></div>
+</main>
+<script>
+const M = (window.ROSTER_DATA && window.ROSTER_DATA.roster || []).filter(r => r.status === "공개").map((r, i, arr) => ({ cs:r.callsign, name:r.name, ko:r.nameKo, type:r.type, img:r.image ? (/^(https?:|images\/)/.test(r.image) ? r.image : "images/" + r.image) : "", rel:(r.relations || []).filter(x => arr.some(y => y.callsign === x.to)).map(x => ({ to:x.to, kind:x.kind, label:x.label, text:x.text })) }));
+const $ = q => document.querySelector(q);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+/* 관계 종류: 공식 7종 + 유저용 */
+const KINDS = {
+ "연인":{c:"#ff4f8b",w:3.2,d:[]}, "비밀 연애":{c:"#ff4f8b",w:2.4,d:[3,5]}, "섹스 파트너":{c:"#e0457a",w:2.4,d:[12,5,2,5]}, "원나잇":{c:"#c96a8e",w:2,d:[2,7]}, "첫사랑":{c:"#ffc0d8",w:2.6,d:[]},
+ "집착":{c:"#b31d4a",w:3.4,d:[]}, "복종":{c:"#9b6bff",w:2.8,d:[]}, "소유":{c:"#7a4dff",w:3.2,d:[]}, "애증":{c:"#d94f4f",w:2.6,d:[10,4,2,4]}, "동경":{c:"#ffe08a",w:2.2,d:[1.5,5]}, "정략·계약":{c:"#a8a8a8",w:2.4,d:[14,6]}, "썸":{c:"#ff9ac1",w:2.2,d:[2,6]}, "짝사랑":{c:"#ff7ab0",w:2.2,d:[10,6]},
+ "전 애인":{c:"#b0607e",w:2.2,d:[14,6]}, "약혼자":{c:"#ffb3d1",w:3,d:[]}, "배우자":{c:"#ffd1e4",w:3.6,d:[]},
+ "소꿉친구":{c:"#ffd66b",w:2.4,d:[]}, "파트너":{c:"#7fe0ff",w:2.6,d:[]}, "앙숙":{c:"#ff9f43",w:2.4,d:[7,5]}, "원수":{c:"#ff4040",w:2.8,d:[7,5]}, "보호자":{c:"#b8f5c8",w:2.2,d:[1.5,6]},
+ "단짝":{c:"#00FF5A",w:3,d:[]}, "동료":{c:"#3FA567",w:2,d:[]}, "챙김":{c:"#00FF5A",w:2,d:[1.5,6]}, "성가심":{c:"#ff7a5a",w:2,d:[7,6]},
+ "빚·거래":{c:"#C9DED0",w:2,d:[14,6]}, "가족":{c:"#7FD1FF",w:2.6,d:[]}, "기타":{c:"#5D7A64",w:2,d:[]}
+};
+const USER_KINDS = [["연애", ["연인","비밀 연애","썸","짝사랑","첫사랑","전 애인","약혼자","배우자"]],["몸·집착", ["섹스 파트너","원나잇","집착","복종","소유","애증"]],["사정", ["정략·계약","동경"]],["그 외", ["소꿉친구","파트너","단짝","동료","챙김","보호자","가족","앙숙","원수","성가심","빚·거래","기타"]]];
+const kindOf = k => KINDS[k] || KINDS["기타"];
+/* 저장 */
+const KEY = "mng-mylink-v1"; let mem = null;
+const load = () => { try{ return JSON.parse(localStorage.getItem(KEY)) || mem || { name:"", photo:"", rels:{} }; }catch(_){ return mem || { name:"", photo:"", rels:{} }; } };
+const save = () => { mem = ST; try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(_){} };
+let ST = load(); const QCS = new URLSearchParams(location.search).get("cs"); let CENTER = (M.find(m => m.cs === QCS) || M[0] || {}).cs;
+const byCs = cs => M.find(m => m.cs === cs);
+const meName = () => (ST.name || "").trim() || "나";
+const pairTitle = () => { const a = CENTER, b = ((ST.name || "").trim() || "ME").toUpperCase(); return (ST.order && ST.order[CENTER]) ? `${b} × ${a}` : `${a} × ${b}`; };
+/* 이미지 */
+const IMG = {};
+function loadImg(src){ return new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; }); }
+async function loadAll(){ await Promise.all(M.map(async m => { IMG[m.cs] = await loadImg(m.img); })); if(ST.photo) IMG.ME = await loadImg(ST.photo); }
+/* 그래프 */
+function graph(){
+ const nodes = [], edges = [];
+ if(CENTER === "ME"){
+  Object.keys(ST.rels).forEach(cs => { const r = ST.rels[cs]; if(!byCs(cs)) return; if(!(r.to && r.to.kind) && !(r.from && r.from.kind)) return; nodes.push(cs);
+   if(r.to && r.to.kind) edges.push({ a:"ME", b:cs, ...r.to, mine:true }); if(r.from && r.from.kind) edges.push({ a:cs, b:"ME", ...r.from, mine:true }); });
+ } else {
+  const m = byCs(CENTER); m.rel.forEach(x => { nodes.push(x.to); edges.push({ a:CENTER, b:x.to, kind:x.kind, label:x.label, text:x.text }); });
+  const r = ST.rels[CENTER];
+  nodes.push("ME"); if(r && r.to && r.to.kind) edges.push({ a:"ME", b:CENTER, ...r.to, mine:true }); if(r && r.from && r.from.kind) edges.push({ a:CENTER, b:"ME", ...r.from, mine:true });
+ }
+ return { nodes, edges };
+}
+/* 그리기 (화면과 이미지 저장 공용) */
+const MAP = 900;
+function drawMap(ctx, ox, oy, S, hits){
+ const g = graph(); const cx = ox + S/2, cy = oy + S/2;
+ ctx.save(); ctx.fillStyle = "#050906"; ctx.fillRect(ox, oy, S, S);
+ const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, S*.6); grad.addColorStop(0, "rgba(0,255,90,.07)"); grad.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = grad; ctx.fillRect(ox, oy, S, S);
+ ctx.strokeStyle = "rgba(0,255,90,.1)"; ctx.lineWidth = 1; [.12,.24,.36,.48].forEach(f => { ctx.beginPath(); ctx.arc(cx, cy, S*f, 0, Math.PI*2); ctx.stroke(); });
+ ctx.strokeStyle = "rgba(0,255,90,.05)"; ctx.beginPath(); ctx.moveTo(ox, cy); ctx.lineTo(ox+S, cy); ctx.moveTo(cx, oy); ctx.lineTo(cx, oy+S); ctx.stroke();
+ const n = g.nodes.length; const two = n > 8; const pos = { [CENTER]:{ x:cx, y:cy, r:S*.075 } };
+ const nr = S * (n > 14 ? .042 : .052);
+ g.nodes.forEach((id, i) => { const ring = two ? (i % 2 ? .41 : .29) : .35; const a = -Math.PI/2 + i * Math.PI*2 / Math.max(n, 1); pos[id] = { x:cx + Math.cos(a)*S*ring, y:cy + Math.sin(a)*S*ring, r:nr }; });
+ // 이름표 영역 (아래 고정) — 화살표는 동그라미+이름표 바깥에서 같은 간격으로 멈춤
+ const box = {};
+ Object.keys(pos).forEach(id => { const p = pos[id], center = id === CENTER, isMe = id === "ME";
+  const fs = (center ? 19 : 13) * S/900; ctx.font = `900 ${fs}px Arial,"Apple SD Gothic Neo",sans-serif`;
+  const w = ctx.measureText(isMe ? meName().toUpperCase() : id).width + 12*S/900; const m = !isMe && byCs(id); const f2 = 10.5 * S/900;
+  const ly = p.y + p.r + fs*.95; box[id] = { x1:p.x - w/2, x2:p.x + w/2, y1:p.y + p.r, y2:ly + fs*.75 + (m && m.ko ? f2*1.7 : 0) }; });
+ const exitD = (id, vx, vy) => { const p = pos[id], b = box[id], pad = 3*S/900; for(let t = p.r; t < S; t += 1){ const x = p.x + vx*t, y = p.y + vy*t; if(Math.hypot(x - p.x, y - p.y) > p.r && !(x > b.x1 - pad && x < b.x2 + pad && y > b.y1 - pad && y < b.y2 + pad)) return t; } return p.r; };
+ // edges
+ const pairCount = {}; g.edges.forEach(e => { const k = [e.a, e.b].sort().join(); pairCount[k] = (pairCount[k] || 0) + 1; });
+ g.edges.forEach(e => {
+  const A = pos[e.a], B = pos[e.b]; if(!A || !B) return; const st = kindOf(e.kind);
+  const dx = B.x - A.x, dy = B.y - A.y, L = Math.hypot(dx, dy), ux = dx/L, uy = dy/L;
+  const both = pairCount[[e.a, e.b].sort().join()] > 1; const off = both ? 8 : 0; const px = -uy*off, py = ux*off;
+  const GAP = 9*S/900, endD = exitD(e.b, -ux, -uy) + GAP + 3*S/900, stD = exitD(e.a, ux, uy) + GAP, ex = B.x - ux*endD + px, ey = B.y - uy*endD + py, sx = A.x + ux*stD + px, sy = A.y + uy*stD + py;
+  ctx.strokeStyle = st.c; ctx.lineWidth = st.w * S/900; ctx.setLineDash(st.d.map(v => v * S/900)); ctx.globalAlpha = e.mine ? 1 : .85;
+  ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex, ey); ctx.stroke(); ctx.setLineDash([]);
+  const h = 11 * S/900; ctx.fillStyle = st.c; ctx.beginPath(); ctx.moveTo(ex + ux*h*.9, ey + uy*h*.9); ctx.lineTo(ex - ux*h*.6 - uy*h*.6, ey - uy*h*.6 + ux*h*.6); ctx.lineTo(ex - ux*h*.6 + uy*h*.6, ey - uy*h*.6 - ux*h*.6); ctx.closePath(); ctx.fill();
+  if(e.mine){ // 유저 관계는 선 위에 종류 칩
+   const t = .55, mx = sx + (ex - sx)*t + px*1.4, my = sy + (ey - sy)*t + py*1.4; const fs = 12 * S/900;
+   ctx.font = `800 ${fs}px "Apple SD Gothic Neo","Malgun Gothic",sans-serif`; const w = ctx.measureText(e.kind).width + 10*S/900;
+   ctx.fillStyle = "#050906"; ctx.fillRect(mx - w/2, my - fs*.8, w, fs*1.6); ctx.strokeStyle = st.c; ctx.lineWidth = 1; ctx.strokeRect(mx - w/2, my - fs*.8, w, fs*1.6);
+   ctx.fillStyle = st.c; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(e.kind, mx, my + 1);
+  }
+  ctx.globalAlpha = 1;
+ });
+ // nodes
+ const drawNode = (id, p, center) => {
+  const isMe = id === "ME"; const im = IMG[id]; const lonely = isMe && !g.edges.some(e => e.a === "ME" || e.b === "ME");
+  ctx.save(); if(lonely) ctx.globalAlpha = .35; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.closePath(); ctx.fillStyle = "#0B130D"; ctx.fill(); ctx.clip();
+  if(im){ const sw = im.width * (isMe ? 1 : .8), sx = (im.width - sw)/2, sy = isMe ? (im.height - sw)/2 : im.height * .05; ctx.drawImage(im, sx, Math.max(0, sy), sw, sw, p.x - p.r, p.y - p.r, p.r*2, p.r*2); }
+  else { ctx.fillStyle = "#3FA567"; ctx.font = `900 ${p.r*.6}px Arial`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText((isMe ? meName() : id).slice(0, 2).toUpperCase(), p.x, p.y); }
+  ctx.restore(); if(lonely) ctx.globalAlpha = .5;
+  ctx.lineWidth = (center ? 4 : 2) * S/900; ctx.strokeStyle = center ? "#00FF5A" : "#3FA567"; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.stroke();
+  const label = isMe ? meName().toUpperCase() : id; const fs = (center ? 19 : 13) * S/900;
+  ctx.font = `900 ${fs}px Arial,"Apple SD Gothic Neo",sans-serif`; const w = ctx.measureText(label).width + 12*S/900; const ly = p.y + p.r + fs*.95;
+  ctx.fillStyle = "rgba(5,9,6,.9)"; ctx.fillRect(p.x - w/2, ly - fs*.75, w, fs*1.5);
+  ctx.fillStyle = center ? "#00FF5A" : "#C9DED0"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(label, p.x, ly + 1);
+  if(!isMe){ const m = byCs(id); if(m && m.ko){ const f2 = 10.5 * S/900; ctx.font = `700 ${f2}px "Apple SD Gothic Neo","Malgun Gothic",sans-serif`; ctx.fillStyle = "#5D7A64"; ctx.fillText(m.ko, p.x, ly + fs*.75 + f2*.9); } }
+  if(lonely){ ctx.globalAlpha = 1; if(hits){ ctx.fillStyle = "#5D7A64"; ctx.font = `700 ${10.5*S/900}px "Apple SD Gothic Neo","Malgun Gothic",sans-serif`; ctx.fillText("관계를 적어 주세요", p.x, ly + fs*.75 + 10.5*S/900*.9); } }
+  if(hits) hits.push({ id, x:p.x, y:p.y, r:p.r + 14 });
+ };
+ g.nodes.forEach(id => drawNode(id, pos[id], false)); drawNode(CENTER, pos[CENTER], true);
+ if(!n){ ctx.fillStyle = "#45614C"; ctx.font = `700 ${14*S/900}px "Apple SD Gothic Neo","Malgun Gothic",sans-serif`; ctx.textAlign = "center"; ctx.fillText(CENTER === "ME" ? "오른쪽에서 대원을 골라 관계를 추가해 보세요" : "등록된 관계가 없습니다", cx, cy + S*.2); }
+ ctx.restore();
+}
+let HITS = [];
+function render(){
+ const cv = $("#map"), dpr = window.devicePixelRatio || 1, w = cv.clientWidth; cv.width = w * dpr; cv.height = w * dpr;
+ const ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); HITS = []; drawMap(ctx, 0, 0, w, HITS);
+ renderPick(); renderPanel();
+}
+function redrawMap(){ const cv = $("#map"), dpr = window.devicePixelRatio || 1, w = cv.clientWidth; if(cv.width !== Math.round(w * dpr)){ cv.width = w * dpr; cv.height = w * dpr; } const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); HITS = []; drawMap(ctx, 0, 0, w, HITS); }
+function renderPick(){
+ $("#pick").innerHTML = M.map(m => `<button type="button" class="${CENTER === m.cs ? "on" : ""}" data-center="${m.cs}">${m.cs}</button>`).join("");
+}
+const kindSel = (val, attr) => `<select ${attr}><option value="">— 없음 —</option>${USER_KINDS.map(([g, ks]) => `<optgroup label="${g}">${ks.map(k => `<option ${k === val ? "selected" : ""}>${k}</option>`).join("")}</optgroup>`).join("")}</select>`;
+function renderPanel(){
+ const P = $("#panel"), m = byCs(CENTER), r = ST.rels[CENTER] || {}, to = r.to || {}, fr = r.from || {};
+ P.innerHTML = `<div class="ph"><b>${CENTER}</b><span>${esc(m.ko || m.name)} · ${esc(m.type)}</span></div>
+ <div class="sec mine"><h4>나와의 관계 <span>이 브라우저에만 저장</span></h4>
+  <div class="me-row"><label class="ph-up" title="내 사진">${ST.photo ? `<img src="${ST.photo}" alt="">` : "＋<small>사진</small>"}<input type="file" accept="image/*" id="photo" hidden></label>
+   <input class="in" id="myName" maxlength="24" placeholder="내 이름 (모든 대원 공통)" value="${esc(ST.name)}">${ST.photo ? `<button type="button" class="x" id="rmPhoto">사진 빼기</button>` : ""}</div>
+  <div class="ed" data-cs="${CENTER}">
+   <div class="dir"><div class="dl">${CENTER} → 나</div>${kindSel(fr.kind, 'data-f="from.kind"')}<input class="in" data-f="from.label" maxlength="20" placeholder="관계 이름 (예: 주는 대로 받아 주는 사람)" value="${esc(fr.label || "")}"><textarea class="in" data-f="from.text" rows="3" maxlength="300" placeholder="${esc(m.ko || CENTER)}이(가) 나를 어떻게 생각하는지">${esc(fr.text || "")}</textarea></div>
+   <div class="dir"><div class="dl">나 → ${CENTER}</div>${kindSel(to.kind, 'data-f="to.kind"')}<input class="in" data-f="to.label" maxlength="20" placeholder="관계 이름" value="${esc(to.label || "")}"><textarea class="in" data-f="to.text" rows="3" maxlength="300" placeholder="내가 ${esc(m.ko || CENTER)}을(를) 어떻게 생각하는지">${esc(to.text || "")}</textarea></div>
+  </div>
+  <div class="pair"><span>이미지 제목</span><b>${esc(pairTitle())}</b><button type="button" class="ghost" id="swap">⇄ 순서 바꾸기</button></div>
+  <div class="acts2"><button type="button" class="go" id="dl">이미지로 저장</button><button type="button" class="x" data-del="${CENTER}">이 대원과의 관계 지우기</button></div>
+ </div>
+ <div class="sec"><h4>공식 관계 <span>${esc(m.ko)}이(가) 보는 상대</span></h4>${m.rel.map(x => relCard(`→ ${x.to}`, x)).join("") || `<p class="dim">없음</p>`}</div>`;
+}
+function relCard(head, x, mine){ const st = kindOf(x.kind); return `<div class="rc ${mine ? "m" : ""}"><div class="rh"><i style="background:${st.c}"></i><em>${esc(x.kind)}</em><b>${esc(head)}</b></div>${x.label ? `<div class="lb">${esc(x.label)}</div>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>`; }
+function editCard(cs){ const m = byCs(cs), r = ST.rels[cs] || {}; const to = r.to || {}, fr = r.from || {};
+ return `<div class="ed" data-cs="${cs}"><div class="eh"><img src="${m.img}" alt=""><b>${cs}</b><span>${esc(m.ko)}</span><button type="button" class="x" data-del="${cs}">삭제</button></div>
+  <div class="dir"><div class="dl">${esc(meName())} → ${cs}</div>${kindSel(to.kind, 'data-f="to.kind"')}<input class="in" data-f="to.label" maxlength="20" placeholder="관계 이름 (예: 목숨 맡긴 사람)" value="${esc(to.label || "")}"><textarea class="in" data-f="to.text" rows="2" maxlength="300" placeholder="내가 이 대원을 어떻게 생각하는지">${esc(to.text || "")}</textarea></div>
+  <div class="dir"><div class="dl">${cs} → ${esc(meName())}</div>${kindSel(fr.kind, 'data-f="from.kind"')}<input class="in" data-f="from.label" maxlength="20" placeholder="관계 이름" value="${esc(fr.label || "")}"><textarea class="in" data-f="from.text" rows="2" maxlength="300" placeholder="이 대원이 나를 어떻게 생각하는지">${esc(fr.text || "")}</textarea></div></div>`; }
+/* 이벤트 */
+function bind(){
+ $("#map").addEventListener("click", e => { const b = e.currentTarget.getBoundingClientRect(); const x = e.clientX - b.left, y = e.clientY - b.top; const h = HITS.find(h => Math.hypot(h.x - x, h.y - y) < h.r); if(h && h.id !== CENTER && h.id !== "ME"){ CENTER = h.id; render(); } });
+ $("#map").addEventListener("mousemove", e => { const b = e.currentTarget.getBoundingClientRect(); const x = e.clientX - b.left, y = e.clientY - b.top; e.currentTarget.style.cursor = HITS.some(h => Math.hypot(h.x - x, h.y - y) < h.r) ? "pointer" : "default"; });
+ document.body.addEventListener("click", e => {
+  const c = e.target.closest("[data-center]"); if(c){ CENTER = c.dataset.center; render(); return; }
+  const a = e.target.closest("[data-addrel]"); if(a){ ST.rels[a.dataset.addrel] = ST.rels[a.dataset.addrel] || { to:{}, from:{} }; save(); CENTER = "ME"; render(); return; }
+  const d = e.target.closest("[data-del]"); if(d){ if(confirm("이 대원과의 관계를 지울까요?")){ delete ST.rels[d.dataset.del]; save(); render(); } return; }
+  if(e.target.id === "addBtn"){ const cs = $("#addSel").value; ST.rels[cs] = { to:{}, from:{} }; save(); render(); return; }
+  if(e.target.id === "rmPhoto"){ ST.photo = ""; delete IMG.ME; save(); render(); return; }
+  if(e.target.id === "reset"){ if(confirm("내 관계도를 전부 지울까요?")){ ST = { name:"", photo:"", rels:{} }; delete IMG.ME; save(); render(); } return; }
+  if(e.target.id === "dl") exportPng();
+  if(e.target.closest("#swap")){ ST.order = ST.order || {}; ST.order[CENTER] = !ST.order[CENTER]; save(); renderPanel(); return; }
+ });
+ document.body.addEventListener("input", e => {
+  if(e.target.id === "myName"){ ST.name = e.target.value; save(); const pt = document.querySelector(".pair b"); if(pt) pt.textContent = pairTitle(); redrawMap(); return; }
+  const f = e.target.dataset.f; if(!f) return; const cs = e.target.closest("[data-cs]").dataset.cs; const [dir, key] = f.split(".");
+  ST.rels[cs] = ST.rels[cs] || {}; ST.rels[cs][dir] = ST.rels[cs][dir] || {}; ST.rels[cs][dir][key] = e.target.value; save();
+  if(true){ redrawMap(); }
+ });
+ document.body.addEventListener("change", e => {
+  
+  if(e.target.id === "photo" && e.target.files[0]){ const fr = new FileReader(); fr.onload = async () => { const im = await loadImg(fr.result); const s = Math.min(im.width, im.height); const c = document.createElement("canvas"); c.width = c.height = 240; c.getContext("2d").drawImage(im, (im.width - s)/2, (im.height - s)/2, s, s, 0, 0, 240, 240); ST.photo = c.toDataURL("image/jpeg", .85); IMG.ME = await loadImg(ST.photo); save(); render(); }; fr.readAsDataURL(e.target.files[0]); }
+ });
+ let lastW = 0; window.addEventListener("resize", () => { const w = $("#map").clientWidth; if(w === lastW) return; lastW = w; redrawMap(); });
+}
+/* 이미지 저장 */
+function exportPng(){
+ const W = 1200, pad = 40, mapS = W - pad*2; const r = ST.rels[CENTER] || {}, m = byCs(CENTER);
+ const lines = []; const mc = meName().toUpperCase(); if(r.from && r.from.kind) lines.push([`${CENTER} → ${mc}`, r.from]); if(r.to && r.to.kind) lines.push([`${mc} → ${CENTER}`, r.to]);
+ const wrapT = (x, t, w) => { const out = []; let line = ""; for(const ch of String(t || "")){ if(x.measureText(line + ch).width > w){ out.push(line); line = ch; } else line += ch; } if(line) out.push(line); return out; };
+ const c0 = document.createElement("canvas").getContext("2d"); c0.font = '500 17px "Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+ const blocks = lines.map(([h, x]) => ({ h, x, t:wrapT(c0, x.text, W - pad*2 - 20) }));
+ const H = pad + 90 + mapS + 30 + blocks.reduce((a, b) => a + 64 + b.t.length * 27, 0) + 30;
+ const c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
+ x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
+ const TT = pairTitle(); let fz = 54; x.font = `900 ${fz}px Arial`; while(x.measureText(TT + ".").width > W - pad*2 && fz > 28){ fz -= 2; x.font = `900 ${fz}px Arial`; }
+ x.fillStyle = "#E6FFF0"; x.textAlign = "left"; x.textBaseline = "alphabetic"; x.fillText(TT, pad, pad + 50); x.fillStyle = "#00FF5A"; x.fillText(".", pad + x.measureText(TT).width, pad + 50);
+ x.font = '800 15px Consolas,monospace'; x.fillStyle = "#97AC9B"; x.fillText("MENAGERIE · 개인 관계도", pad, pad + 80);
+ drawMap(x, pad, pad + 90, mapS); x.strokeStyle = "#263A2D"; x.lineWidth = 1; x.strokeRect(pad, pad + 90, mapS, mapS);
+ let y = pad + 90 + mapS + 46;
+ blocks.forEach(({ h, x:rr, t }) => { const st = kindOf(rr.kind);
+  x.fillStyle = st.c; x.fillRect(pad, y - 12, 4, 46 + t.length * 27);
+  x.font = '800 17px "Apple SD Gothic Neo","Malgun Gothic",sans-serif'; x.fillText(rr.kind, pad + 18, y); const kw = x.measureText(rr.kind).width;
+  x.fillStyle = "#C9DED0"; x.font = '800 16px Arial,"Apple SD Gothic Neo",sans-serif'; x.fillText(h, pad + 30 + kw, y);
+  if(rr.label){ x.fillStyle = "#00FF5A"; x.font = '800 20px "Apple SD Gothic Neo","Malgun Gothic",sans-serif'; x.fillText(rr.label, pad + 18, y + 30); }
+  x.fillStyle = "#C9DED0"; x.font = '500 17px "Apple SD Gothic Neo","Malgun Gothic",sans-serif'; t.forEach((ln, i) => x.fillText(ln, pad + 18, y + (rr.label ? 58 : 30) + i * 27));
+  y += 64 + t.length * 27 + (rr.label ? 0 : -28) + 18; });
+ c.toBlob(async blob => {
+  const fn = `menagerie-${pairTitle().replace(/\s*×\s*/g, "x").toLowerCase()}.png`;
+  let dl = null; try{ dl = window.claude && await window.claude.use("downloads"); }catch(_){}
+  if(dl){ try{ await dl.save({ filename:fn, data:blob }); }catch(err){ if(err && err.code !== "declined") alert("이미지를 저장하지 못했습니다: " + (err.message || err.code)); } return; }
+  const a = document.createElement("a"); a.download = fn; a.href = URL.createObjectURL(blob); a.click();
+ }, "image/png");
+}
+(async () => { await loadAll(); bind(); render(); })();
+
+document.getElementById("legend").innerHTML = ["연인","썸","짝사랑","전 애인","소꿉친구","파트너","앙숙","원수","단짝","동료","성가심","가족"].map(k => `<span><i style="background:${KINDS[k].c}"></i>${k}</span>`).join("");
+</script></body></html>

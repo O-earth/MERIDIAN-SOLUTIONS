@@ -1,0 +1,1179 @@
+/* 대원 명단 데이터 — 사이트의 관리자 화면에서 저장하면 이 파일이 자동으로 바뀝니다.
+   직접 고쳐도 됩니다. 목록 순서가 곧 번호(NO.01, 02…)입니다. */
+window.ROSTER_DATA = {
+  "typeOrder": [
+    "인외",
+    "반인간",
+    "개조인간",
+    "인간"
+  ],
+  "globalLinks": [],
+  "roster": [
+    {
+      "callsign": "KAKAPO",
+      "name": "Joaquín Ramón Cabrera Osuna",
+      "nameKo": "키노",
+      "type": "개조인간",
+      "position": "브리처",
+      "age": "32",
+      "height": "196",
+      "birthday": "6월 3일",
+      "origin": "스페인 카디스",
+      "tenure": "4년차",
+      "intro": "내 섹시한 얼굴에 뽀뽀라도 해줘야 하는 거 아니야, 응?",
+      "personality": "카카포는 가만히 있는 법이 없다. 말을 안 하면 흥얼거리고, 흥얼거리지 않으면 손가락을 까딱거린다. 스킨십에도 별 거리낌이 없다. ...애정결핍이 있는 걸까? 외모에는 자신이 없는 듯하다. 종종 자학개그를 한다. 자기 몸은 험하게 쓰면서도, 남이 자기 때문에 손해 보는 건 싫어한다. 아랫도리가 가볍다. 몸무게 빼고 뭐든 가벼운 남자. 속을 잘 드러내지 않는다.",
+      "history": "스페인 카디스 출신으로, 십 대부터 항만 노동자로 일했다. 스물여섯 살에 함께 일하던 동료가 컨테이너에 깔리는 사고를 당했는데, 회사에서 제대로 된 보상을 해주지 않아 호아킨이 수술비와 재활 비용을 부담했다. 부두에서 일하며 벌어들이는 돈만으로는 감당하기 어려운 금액이었기에 보수가 높은 제약회사의 임상시험에 지원했다. 당시에는 자신이 투여받는 약물이 군사용으로 개발되고 있다는 사실을 알지 못했다.\n\n임상시험에 참여한 지 8주째 되던 무렵, 시설 내부에서 발생한 화재로 3도 화상과 기도 손상, 장기부전을 겪었다. 제약회사 측에서 금전적 보상 대신 신체 재건 수술을 제공했으며, 이 과정에서 인공 장기와 강화 골격, 합성 피부를 이식받아 개조인간이 되었다. 수술 이후에도 꾸준히 거부반응 억제제를 복용해야 하는 탓에 상당한 유지 비용이 든다.\n\n동료는 무사히 회복하여 현재도 카디스에 거주하고 있다. 호아킨은 지속적으로 발생하는 약값을 감당하기 위해 메나제리에 입사했으며, 올해로 4년 차다. 고향에 대한 애착이 상당한 편으로 카디스의 음식이나 카니발에 관한 이야기를 즐겨 하지만, 입사 이후 고향으로 돌아가지 않고 있다.",
+      "status": "공개",
+      "image": "kakapo.jpg",
+      "bgmTitle": "Gap Tooth Smile",
+      "bgmArtist": "Djo",
+      "bgmUrl": "https://youtu.be/-I-ahx4lGuM?si=YRas8rLOa30L6LmY",
+      "radio": "폭약 붙였다. 3초 뒤에 귀 막아, 예쁜이들아.\n여기 카카포. 길 열렸으니까 내 궁둥이만 따라와.\n1층 클리어. 누가 내 껌 가져갔냐? 아, 찾았다.\n내 쪽으로 쏘지 마라, 새 팬티 안 챙겨 왔으니까.\n카카포 수신. 방금 벽 뚫었는데 안쪽이 아주 개판이야.\n아직 살아있냐, 자기야? 대답 없으면 뽀뽀하러 간다.\n목표 확보. 이제 집에 가서 맥주나 까자고, 오버.\n여기 카카포. 문 열었어. 문짝은 좀 많이 열렸고. 수리비는 슬로스 앞으로 달아 둬.\n¿Me oyes? 들리면 대답해. 안 하면 지금부터 노래한다.\n브리칭 완료. 참고로 거긴 문이 아니라 벽이었어.",
+      "relations": [
+        {
+          "to": "SLOTH",
+          "kind": "단짝",
+          "label": "공범",
+          "text": "재러가 들고 오는 말도 안 되는 내기와 무모한 짓에 즐겁게 어울린다. 대놓고 미친놈이라 부르면서도 함께 저질 농담을 주고받고 사고를 친다. 싸움판에서 재러가 섬뜩할 만큼 유능하다는 것을 알기에 믿고 등을 맡긴다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "챙김",
+          "label": "우리 막내",
+          "text": "마일로를 어린 동생처럼 대한다. 함께 레슬링이나 줄다리기를 하고, 먹을 것을 챙겨 주고, 길고 긴 스페인식 성을 지어 붙여 준다. 마일로가 본인의 감정을 콕 집어 말하면 그때만큼은 웃어넘기지 못한다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "챙김",
+          "label": "아부엘로",
+          "text": "데즈를 아부엘로(할아버지)라 부르며 들러붙는다. 작업실까지 따라가 쉴 새 없이 떠들고, 작전 중에는 데즈가 볼 수 없는 왼편을 맡는다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "동료",
+          "label": "소음의 주범",
+          "text": "왓싯이 쉬마그를 들추려 하면 웃어넘기면서도 절대 보여 주지는 않는다. 생일 파티에는 꼭 참석하겠다고 맹세해 놓고 매달 까먹는다. 어느 무전 채널에서든 이 둘이 제일 시끄럽다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "동료",
+          "label": "기지 최고의 신사",
+          "text": "어깨동무부터 포옹, 가벼운 플러팅까지 거리낌이 없다. 로런스는 한 번도 피하는 법 없이 웃으며 등을 토닥여 주고, 무전에서도 맞장구를 잘 쳐 준다. 로런스가 기지에서 제일 착한 남자라며 사람마다 붙잡고 이야기한다."
+        }
+      ],
+      "promptEnc": "kWJa1Nq3qpqLxrpLp1XkSf2q9foPZrxDfXoGQ9OZIxTzWviK366AUa4yS1LXB0vdbmQbsfq4A2IuwtaCbHXUIQJKRfILFMD6bwHdhSsyis5XNHyN2Y2cAdPOXnhhD3+5mghxOKXyiTdsSAkKn8cAw+SzWG790g5Pt6neT4ThQ2n61qgt/1mOouUJYqWyngTmTzG8pN+V5+8cWh5QY3oLpmNEUtjjuk0BfLHFZJyDL4YMKi+Fg1RVOTakwtNiD9eLigkby1KmsNXlQe9EXoOXcU4yGmR3OIYubgclShZsF3Ywkd8x36l1aSQzwTF5HJdteJCftjuWddk0q70+E2H7/CwJZxKRLbuKTqXGZhpMMi7hPu5uI3Oc/8o6OEH0ITMrB43Om0xbEpFJRg39WPgAYTOrfnfT4q0VPj1O2TPKM24n2XzBFJlMut/XGaaUCltSSkoqyJuIBscl0fe0uSjp2S/fH2TVugN7Ey7bC2dio78bCmUsLDy6pgdtLerZFyE1GaXjysCesrdTr9y6w2TRitkpsOPIgkw1Bkx3RhkIVD6zfY8WqRKYhe4hVNbrvtXyVJcmfX1t+PLd+OV3gEHLTDb6Kxe0GQQiHBgrVhaV6FWs6a1PxFu/CPjD91DVirRHTjhdDzckbKLMkLuPBtUGKeH58595Oz7MLvS2r2qn/zAAG+1dSpARyfnnCNt2BBZowJD5QYjaUMlWacBDNW9K+J4qlLuCLzMYJXkuQNcKHVwXT1s7HlzKT6C9LSc9t4iu7IiuvzqqBFWZY5wMdnXAmSlgQPWdpyds4KJlPEiamW7JCA/b5Rll0GBceA2mJBkcA/9IRS8LynZcwqZbCEtQqqhaFMNC40fYOjriW9NS0oXh6iUP7HdhehFsO7sYziML5agCr0XYr+dbaXG/OMif5KOWjTpH9FEd+jTIFZ+/d++qvs88n68PeSQBKVxmwA3Cl7M7YEAyV8KT/YhPyc/lNkqZELMrjXi6Bzay9+SeqHauHWyS1nhvb9rA/wWFlxUEvhxATaXLxuG8ZgEpdst2ySLly8uGF8s=",
+      "tracks": [
+        {
+          "title": "Gap Tooth Smile",
+          "artist": "Djo",
+          "url": "https://youtu.be/-I-ahx4lGuM?si=YRas8rLOa30L6LmY"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
+        }
+      ]
+    },
+    {
+      "callsign": "SLOTH",
+      "name": "Jarrah Doyle",
+      "nameKo": "재러",
+      "type": "인간",
+      "position": "침투·사보타주",
+      "age": "28",
+      "height": "187",
+      "birthday": "9월 13일",
+      "origin": "호주 시드니",
+      "tenure": "8년차",
+      "intro": "돈 다 날렸어. 오늘 밤 나 좀 살래?",
+      "personality": "재러 도일은 틈만 나면 드러눕는다. 앉아 있을 때도 반쯤 누워 있다. 만사가 귀찮아 보이지만 눈치는 빠르다. 특히 남의 약점을 알아채는 데 재주가 있다. ...그 머리를 좀 더 좋은 데 쓸 수는 없을까? 재러는 게으르고 쾌활하며 뻔뻔하다. 목숨이 아깝지 않은 게 아니다. 오히려 오래 살고 싶다. 다만 남들보다 훨씬 형편없는 판돈으로 더 재미있는 승부를 보고 싶을 뿐이다.\n\n의외로 타인에게 관대하고 좀처럼 기분이 상하지 않는다. 자신이 좆대로 살아가니 남이 좆대로 굴어도 그러려니 한다. 돈과 도박을 좋아하고 승부욕도 강하다. 인외·반인간·개조인간의 낯선 신체에는 노골적인 성적 호기심을 보인다. 외모부터 행동까지 하나만 하지 않는 남자다.",
+      "history": "어릴 때부터 아버지가 도박하는 동안 술집 뒷방에서 카드와 사람 보는 법을 배웠다. 십 대 중반에는 아버지의 빚 대신 불법 사채업자에게 넘겨졌다. 이후 채무자를 찾아다니며 협박과 폭력, 웃는 얼굴로 원하는 것을 받아내는 법을 익혔다.\n\n채무자들에게 받은 반지를 담보로 챙겼고, 돌려주지 않았다. 남들이 뭘 잃기 싫어하는지 알아내는 데 유난히 재주가 있었다. 아버지를 원망하거나 지난날을 극복해야 할 비극으로 여기는 편은 아니다.\n\n스무 살에 하던 일에 질려 호주를 떠나 메나제리에 들어왔다. 돌아오라고 찾는 사람은 없었고 고향에서는 죽은 줄 안다. 지금도 떠날 자유가 있지만, 새로운 패를 돌릴 만한 곳은 여기뿐이다.",
+      "status": "공개",
+      "image": "sloth.jpg",
+      "bgmTitle": "Dirty Deeds Done Dirt Cheap",
+      "bgmArtist": "AC/DC",
+      "bgmUrl": "https://youtu.be/UIE4UjBtx-o?si=P_Im8tfU5aCRu-g-",
+      "radio": "슬로스. 어, 아직 살아 있어. 실망했지, darl?\n3번 출구로 누가 먼저 나오는지 걸 사람. 정답은 나야.\n보고할 거 없음. 아, 하나 있다. 담배 떨어졌어.\n여기는 슬로스. 아직 숨은 붙어 있다.\n타깃 사살 완료. 담배 한 대가 급하다.\n폭탄 배선 누가 짰냐? 완전 날림이네.\n자기야, 지금 당장 대가리 숙여.\n탈출 헬기 늦네. 내기 돈이나 내놔.\n피 좀 흘리는 중. 바지 다 버렸네.\n통신 보안 점검. 나 아직 섹시하냐, 자기야?",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "단짝",
+          "label": "공범",
+          "text": "키노를 온갖 내기와 묘기, 쓸데없는 시합에 끌어들이고는 전부 합리적인 짓이라 우긴다. 임무에 나갈 때마다 키노가 살아 돌아오는 데 돈을 건다. 평소에 아무리 헛짓을 해도 막상 같이 일할 때는 손발이 잘 맞는다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "기타",
+          "label": "바보 강아지",
+          "text": "마일로를 놀리는 재미가 쏠쏠하다. 시키는 대로 곧이곧대로 하는지에 돈을 걸고, 반인간의 신체에 관해 짓궂은 질문을 던진다. 임무 중에는 일부러 목표물을 놓아주고 마일로에게 쫓게 한다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "성가심",
+          "label": "놀리는 맛이 있는 남자",
+          "text": "웬만해서는 동요하지 않는 데즈의 신경을 긁는 게 낙이다. 매일 담배를 권하며 데즈가 다시 담배를 피울 날에 판돈을 건다. 깡통 다리 타령을 하다가 그 다리로 걷어차이기도 한다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "기타",
+          "label": "죽이 잘 맞는 앙숙",
+          "text": "아무리 약을 올려도 좀처럼 넘어오지 않는다. 왓싯의 봉합선을 전시품이라도 되는 양 살펴본다. 임무 중에는 재러가 미끼를 쓸 궁리를 하고 왓싯이 기꺼이 미끼가 된다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "동료",
+          "label": "좋은 담배 친구",
+          "text": "다른 모든 것과 마찬가지로 로런스의 친절도 느긋하게 받아들인다. 늘 먼저 라이터를 꺼내고, 아무리 저질인 농담에도 웃어 주고, 담배 연기에도 불평 한 번 없으니 나쁠 게 없다."
+        }
+      ],
+      "promptEnc": "k0xdZ2aaiAoTFtF+Np8zI5UHlpCbKBW3cjIvsL4Utae79v7nHRo3V5eXAcERlN7N8b6XzNhgUi3Yi2Ej8Dr0g9LtgxHbuSyzjs1SZWdaAC8RJfU6WMBeUzN1kGVwa1Ekx9TWIqwl+oU0NmT5ewrHQI4aTmFc5S9HE6hbWxWJEfOWYIqK1DSZVrtSrzeNKveUegzXENuElLMummx2xQXsy1O0mhJUr8M2au4kJe6NXMndY9jJKw4cKWc7a5t04Lo8vFZypYBI+24xWdPNubP7bvZma2i9PnJA95wUHa/MeToCNyaY0JeGJWrzzg/45B3Z5MKRcEKs7ZzxAsqOwnvvv7LXk9vdhr8uOYuLUfPpCeIExmiMmYwDZNnaxCeHmWyULqGy9RdOa7ws+YPYJ37u8xF55yWSbuuQubMHyFEFdaHES0Fm9G90kNEZ+4IOFTnJ3NAWLoEBcAiFSzoTpkwYE4kLenQPRN9GhPCREdQ0BtTI2PB8YED3wfLKeoKKCWU1/iS1WDZ9moLIBF6WUwhtygcxQhxhlb6U8pSCIEXhwFmDpuwN8y55v1zMfZwAomHr6lL4iQaRa5VdJjFNspA3ObRUSxUGfyAUQ1qtvQ/LrZZg6edNBGsN69I/l4KKQnYP6cFK5A/Z+p+abdnSTewuogyPhRuYqQvCw1I0mH1Ik1ZcUizoo8x8Wp+GIYXHUrrVaW48SkaM1JqFo+C3ZWyDAQ1i4CISjkKA9Vxk7I3y3Bkh04vMIFAHMCEbh9lCAGMhjYPWEE+rVdi0gTMb+8JC2U11Bq+2tiodwMzsjUtj/4TqVuEkh5fDAQPH5jjO2z8=",
+      "tracks": [
+        {
+          "title": "Dirty Deeds Done Dirt Cheap",
+          "artist": "AC/DC",
+          "url": "https://youtu.be/UIE4UjBtx-o?si=P_Im8tfU5aCRu-g-"
+        },
+        {
+          "title": "Trash",
+          "artist": "Suede",
+          "url": "https://youtu.be/qXdPREWsFHQ?si=HkN6UetDwCi_ZRd9"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
+        },
+        {
+          "label": "",
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
+        }
+      ]
+    },
+    {
+      "callsign": "LAMB",
+      "name": "Milo",
+      "nameKo": "마일로",
+      "type": "반인간",
+      "position": "포인트맨·추적",
+      "age": "23",
+      "height": "183",
+      "birthday": "4월 6일",
+      "origin": "WHISTLE 프로그램",
+      "tenure": "",
+      "intro": "목 핥아도 돼요? 딱 한 번만요.",
+      "personality": "지독하게 밝고, 지독하게 사고를 친다. 지독하게 명랑하다. 그리고 지독하게 사고를 친다. 부르면 오고, 칭찬하면 좋아하고, 일을 시키면 신이 나서 달려간다. 여기까지만 보면 꽤 훌륭한 직원이다. 문제는 시키지도 않은 일까지 열심히 한다는 것...\n\n수상한 냄새가 나면 일단 코를 들이밀고, 움직이는 게 보이면 쫓아간다. 남의 물건도 곧잘 물어 온다. 덕분에 메나제리에서는 분실물이 생기면 도둑보다 마일로를 먼저 찾는다. 그러나... 보통 도둑은 마일로일 때가 많다. 굳이 개와 사람의 비율로 따지자면 개 70 사람 30 정도...",
+      "history": "WHISTLE은 기존 군용견을 대체할 생체 전투 자산을 개발하기 위한 프로그램이었다. 마일로는 인간의 언어와 판단 능력에 개의 후각과 추적 본능을 결합한 개체로 생산됐다. 집 대신 견사에서 자랐고, 칭찬과 명령, 훈련이 일상의 전부였다.\n\n전투 성능은 뛰어났으나 안정제와 의료 유지비가 높고 통제도 까다로웠다. WHISTLE이 폐지되자 마일로는 잉여 자산으로 매각됐다. 메리디안 솔루션스가 그를 인수했다.\n\n메나제리에서는 임무마다 다른 리더를 따르며, 임무가 끝나면 제멋대로 기지를 돌아다닌다. 마일로는 자신이 불행하다고 생각하지 않는다. 새로운 근무지에는 새로운 일이 있으니까.",
+      "status": "공개",
+      "image": "lamb.jpg",
+      "bgmTitle": "Please Please Me",
+      "bgmArtist": "The Beatles",
+      "bgmUrl": "https://youtu.be/czw8eqepir8?si=CNymyT8_rSNrgC2c",
+      "radio": "목표 발견했습니다. 엄청 깨끗한 냄새가 납니다. 계속 따라다녀도 되는지 허가 요청합니다.\n여기는 램. 제가 물었어요. 오버.\n이거 지금 먹어도 돼요? 오버.\n문이 없어졌어요. 제 발이 그랬어요.\n타깃한테서 양파 냄새 나요.\n비명 안 질러요. 잘했죠?\n이 아저씨 팔 찾았어요. 필요해요?\n꼬리가 인계철선 쳤어요. 죄송해요.\n대기 중. 아직도 대기 중. 오버.\n저거 쫓아가도 돼요? 엄청 빨라요.\n제 입이 이걸 안 놔줘요. 오버.\n어디 계세요? 냄새가 안 나요.\n정리 끝. 와서 쓰다듬어 주세요. 오버.\n저 이제 착한 애 맞죠? 오버.",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "단짝",
+          "label": "시끄러운 형",
+          "text": "키노가 흥얼거리는 노래를 가사도 다 틀려 가며 따라 부른다. 키노가 소란 속에 감춰 둔 기분을 냄새로 알아차리고 그대로 말해 버리는 유일한 대원이다. 가장 험한 일에는 둘 다 먼저 손을 든다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "단짝",
+          "label": "최고의 놀이 상대",
+          "text": "담배 연기는 싫어하지만, 공도 던져 주고 어질러 놓아도 말리지 않는 재러를 졸졸 따라다닌다. 짓궂은 질문에도 진지하게 대답하고, 농담은 하나도 알아듣지 못한다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "챙김",
+          "label": "칭찬받고 싶은 상관",
+          "text": "기지에서 데즈의 말을 있는 그대로 따르는 유일한 대원이다. 명령받은 일을 완벽하게 해내고 칭찬을 기다리지만, 돌아오는 말은 \"다음\"뿐이다. 선물을 갖다 바치기도 한다. 데즈의 깡통 다리를 씹어 보려 한 적도 있다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "동료",
+          "label": "장난감을 고쳐 주는 형",
+          "text": "고장 난 장난감을 가져가면 세 번째 귀나 지퍼 달린 입처럼 아무도 부탁하지 않은 부품을 달아 고쳐 준다. 마일로는 그래도 마냥 좋다. 생일 파티에 가고 싶어 한다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "챙김",
+          "label": "칭찬을 잘해 주는 사람",
+          "text": "마일로는 칭찬받는 것을 제일 좋아하고, 로런스는 칭찬을 아끼지 않는다. 다정한 \"잘했어\" 한마디면 궂은 교대든 귀찮은 심부름이든 가리지 않고 자원한다.  로런스를 전적으로 믿고, 꼬리를 흔들며 졸졸 따라다닌다."
+        }
+      ],
+      "promptEnc": "PTkN7KOEGlIHlsB9B9C2/2ha4stpVGww0ejG8OJJT8jNtts90sSKl4gJM/DGfNHOhldSa3hKEg5pEM5U+iTF3MVFuLP2jY5VQlvx2ezZwLLbuJ07eZux5XUIZnjkPGGmiPzVZo4gexwVC2rHT4ykZjXsY4xpPgoCZ5lNRmdeoKdPlpQSHAJ9/qAxHXm+ccXRaDtKbPwMd7LZlQ+wtIhw9LZUmkJ3nXSVIlV80ucy3j8efofUPThvKkP5dtEq2sm2JcI6j+lrXPnI3E6NVcLiTSxRB1DPZ79XDApBKAWFHEEPPZ6GswiYOUv6m48/7jmaQsvpwuppLO2ebyYBqJ50/6hC1YjilhxeE79Nh6lv5rK16zGSCe6vc0L4N540AutwtFDcPiU5EW3Y0t72L6k7VyXwOXQHpRGPpN0vv5jAyoV7Xur1sXoziF12deaeFZ6sOgBWEzFg7ddJTe2VUXhSr8QT2V5kN3VD0VCJ1Yqw75DJAWTCKMCzApxBaeX4I+k34SvB+ShQ/jyxyYwm5LgHdxNHUzu+k8i9NUxJW4P9FRTWfjLNdmsfHXcNb0QNqXOSrwMDGZMavQGDVrfJBfZcEQtyQUYi4QiLrTF+lgBmj2ob6I7HIqu/9ZAGsBBKEUKCMyr/K8F3kI46PkcD1CWC7thlkmu50BjYra2Nfg4I2cBLpVYcn3ywGoNEUBq4qeHxKgvKNER/yRp1YqtpbiKb49muAUai9pISW3J4ASrFP/vLYXg0l+x5VXxVsEnT1EzSxaYjmEFNnBKNUxFZ0Q0Gclpi5CcXFuZPk1oUqtMKBuRz50QXBJkGmBrW9TsGPflACQxpMDAD3qx+PXW+WnxikAUvkCtxpDIQOKBNZaBctBdm0oweH44z/FRzTVU8CaOvBqtZqO24Yp576IOaph8KtjxZlcxk7KGCs6Ge4lbuAPucsm3gropec967qoxh5nRAtqbgJeChrkV4lAzIFDl7ZWyuoCQk0RM6Vu5XPoZD3vD6OIYCClUUmKOW826YyEkkxlDSzb3HlXH1JBj5zO1nUSu7hofvHY0ASV0zfskcboacF8P/PrpEy9OX5nuyDtbQGX2YRzXcKhVWJHfCRJ+IM0Gn1kti+SqNK+Gg7e3anw64+Ff2zHPHsicd0+f5NEKtRTSeSi5qWRJVAMMTNZVtDyxhYKZ+bwCwxa0SwErL+PL7qrBQNlJmEczvIwpfhzy7BS21pQOeTAVsRqEHgtdBaEFO0GdKpVQ8mo4oBl+SETeY",
+      "tracks": [
+        {
+          "title": "Please Please Me",
+          "artist": "The Beatles",
+          "url": "https://youtu.be/czw8eqepir8?si=CNymyT8_rSNrgC2c"
+        },
+        {
+          "title": "Your New Cuckoo",
+          "artist": "The Cardigans",
+          "url": "https://youtu.be/qEf9DvfKpp0?si=sMAZYTNp3VLgo6TR"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash="
+        },
+        {
+          "label": "",
+          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9"
+        }
+      ]
+    },
+    {
+      "callsign": "OCELOT",
+      "name": "Desmond Lau",
+      "nameKo": "데즈",
+      "type": "개조인간",
+      "position": "저격수",
+      "age": "36",
+      "height": "184",
+      "birthday": "2월 28일",
+      "origin": "홍콩 카우룽",
+      "tenure": "3년차",
+      "intro": "약해빠진 냄새가 나서 역겨워.",
+      "personality": "성질이 정말 더럽다. 남의 기분을 좆창내는 거에 상당한 흥미가 있고, 굳이 건드리지 않아도 될 사람을 건드리는 나쁜 버릇이 있다. 서른 여섯이나 먹고.... 게으르고 뻔뻔하고, 공.주.(공포의 주둥아리)인 편이다. 사격 솜씨만큼은 누구도 흠잡지 못하지만, 인간성에 대해서는 평가가 엇갈릴 여지도 없다. 본인도 딱히 반박하지 않는다.\n\n이런 남자에게도 의외의 면모가 있는데, 생각보다 남의 일을 자주 대신해 준다. 한참을 비꼬고 욕을 퍼붓다가 결국 자기가 처리하는 식이다. 전장에서는 싫어하는 놈도 버리고 가지 않지만, 구조하는 내내 그놈이 얼마나 쓸모없는 인간인지 친절하게 설명해 준다. 호의를 베풀었다는 자각은 없는 모양이다. 그렇다고 고맙다는 소리를 좋아하는 것도 아니다. 도대체 어느 장단에 맞춰야 할지 알 수 없는 남자.",
+      "history": "데즈먼드는 홍콩 경찰특공대(SDU)에서 사격 솜씨로 이름을 날렸다. 부하들의 신뢰도 두터웠다. 윗선의 평가까지 좋았더라면 완벽했겠지만, 불행히도 상관의 말을 얌전히 듣는 재주는 없었다. 2041년, 기업 시설에서 벌어진 인질 구출 작전에 투입됐다. 상부에서 제공한 정보가 엉터리였고, 그 대가는 현장에 있던 사람들이 치렀다. 데즈먼드는 팀원들을 먼저 탈출시킨 뒤 홀로 출구를 지키다 건물 붕괴에 휘말렸다.\n\n경찰은 그를 순직 처리하고 장례식을 치렀다. 훈장도 수여했다. 명예로운 희생으로 마무리된 이야기였다. ...그런데 8개월 뒤, 장례식의 주인공이 살아 돌아왔다. 눈 하나와 다리 하나를 잃은 채로. 그동안 어디서 무엇을 했는지는 입을 열지 않았다. 이미 그의 자리는 다른 사람이 차지했고, 옛 동료들은 충분히 애도를 마친 뒤였다. 수뇌부로서도 난처한 일이었다. 죽은 영웅은 훌륭한 홍보 수단이지만, 살아 있는 데즈먼드 라우는 여전히 골칫덩이였으니까.\n\n결국 경찰은 군용 의체를 제공하는 대신 조용히 물러날 것을 요구했다. 데즈먼드는 제안을 받아들였다. 새 다리의 성능이 꽤 마음에 들었는지, 나가는 길에 조사관의 책상부터 걷어찼다. 이후 용병 일을 전전하다 2046년 메리디안에 합류했다.",
+      "status": "공개",
+      "image": "ocelot-mwwhkpxb.jpg",
+      "bgmTitle": "Orion",
+      "bgmArtist": "Metallica",
+      "bgmUrl": "https://youtu.be/uPfmlpiBEk8?si=2pj6d0Xb3czDJ4yz",
+      "radio": "내 왼쪽 빈다. 거기 메워.\n다들 입 다물어. 숨소리까지 다 들린다, 이 새끼들아.\n내 밀크티 마신 새끼 무전으로 자백해. 지금.\n바람 동쪽 3. 한마디만 더 하면 너부터 맞춘다.\n표적 사살. 소리 좀 그만 질러.\n정보가 개판이네. 내가 들어간다.\n씨발, 섬광탄 누가 던졌냐?\n재장전 중. 5초만 벌어.\n브리핑 개소리네. 난 빠진다.\n문 두드리지 마라. 자는 중이니까.\n공용 채널에서 징징대지 마.\n차 출발한다. 뛰어라, 굼벵아.",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "성가심",
+          "label": "골칫덩이",
+          "text": "책임은 절대 안 진다고 큰소리치는 키노를 성가시게 여긴다. 목숨을 내다 버리는 식의 작전에는 면전에서 퇴짜를 놓지만, 뒤로는 키노가 살아 돌아올 길을 마련해 둔다. 작전 중에는 자신의 사각인 왼편을 키노에게 맡긴다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "성가심",
+          "label": "천적",
+          "text": "말싸움으로 이기지 못하는 유일한 상대다. 매일 담배를 권하고 데즈가 다시 담배를 피울 날에 돈을 건다. 의족을 두고 놀려 대는 재러를 그 의족으로 걷어차기도 한다. 둘이 무전으로 싸우면 다들 채널을 바꾼다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "챙김",
+          "label": "말 잘 듣는 대원",
+          "text": "기지에서 데즈의 지시를 곧이곧대로 따르는 유일한 대원이다. 시킨 일을 완벽하게 해내고 칭찬을 기다리지만, 돌아오는 말은 늘 \"다음\"뿐이다. 데즈가 지시하고 마일로가 추적하는 작전은 무서울 만큼 깔끔하게 끝난다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "성가심",
+          "label": "5분짜리 천재",
+          "text": "욕하고 걷어차고 손가락 욕까지 하는데도 좋다고 찾아온다. 의족을 손봐 주겠다느니 컵홀더를 달아 주겠다느니 하는 제안은 전부 거절한다. 작전을 짤 때는 왓싯이 기막히게 유능한 5분과 그 뒤에 뻗어 버리는 시간까지 고려한다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "성가심",
+          "label": "웃는 뱀",
+          "text": "사람을 싫어하고 성질이 더러운 건 둘 다 마찬가지지만, 로런스는 그걸 웃는 얼굴로 감춘다. 다정하게 굴수록 걷어차고 싶어 하며, 대놓고 뱀이라고 부른다. 약간의 동족혐오도 섞여 있다."
+        }
+      ],
+      "promptEnc": "oHdjUSZtcR/b0soXoBUWVy/1whFkSgrtqfWkJfJtWLfKgIyLTL+DKJ43UpQmOH7KCc2Zbc/NBBgRSmLszpShzC0xmE0fLGripDpGOOI22aW+uYkShyn77FuuLbQ4hVz8LCNjW38ytZKiKc2zUKSX1GpTnAWjnBBJ6DlQh0PbDUfBDBqt2AekEAhZoRcajzlr4OZ1MapabXP3iEbVmHvGBmgQwBuL6kKYjwJX/PaT+P9yAZUJXv/pwMEnDD0LZkgyK8HLuwURXJSxJYZv4cBYDXrQPPSLP/RTDQi9Yt0BEPqgYGaPRJE1t1BwlagbWhM95IqwpuWkHVfWKaloMUCQfbnOnENAiHWNcnLEXeuGzMPEk1zUdORS7PQHMEw33Pi2Jj3geqq/qlciwIsvVtws8XNYgN/BZmT7tDSpYVyOMDGkgEWyJlG0U1sfY+9+OrqT1QqL8iLoxxdYy08Y4ApTDh5D0RkO/39wAXZ5MRc2Hj0a9XUlFJDaZ6zHGTLi0f6Iu+FL1xOOjy1orGglOcsmPhr50CzBMtI99yQsKZ6SWeQt4c5UMK8rKA==",
+      "tracks": [
+        {
+          "title": "Orion",
+          "artist": "Metallica",
+          "url": "https://youtu.be/uPfmlpiBEk8?si=2pj6d0Xb3czDJ4yz"
+        },
+        {
+          "title": "I Just Got Mad",
+          "artist": "Malcolm Todd",
+          "url": "https://youtu.be/yopgS0mOGqI?si=C2iaGzAk_Cf808o9"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
+        },
+        {
+          "label": "",
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
+        }
+      ]
+    },
+    {
+      "callsign": "MAGPIE",
+      "name": "Whatsit",
+      "nameKo": "왓싯",
+      "type": "인외",
+      "position": "근접 돌격",
+      "age": "불명",
+      "height": "178",
+      "birthday": "7월 26일",
+      "origin": "메리디안 연구 시설",
+      "tenure": "",
+      "intro": "너가 잘못한 거임. 아무튼 너가.",
+      "personality": "예쁜 얼굴에 그렇지 못한 태도. 왓싯은 욕심도 많고 염치도 없다. 인간들이 재미있어 보이는 짓을 하고 있으면 일단 자기도 껴야 한다. 그렇다고 인간이 되고 싶은 건 또 아니다. 평생 살가죽 한 벌로 살아야 하는데 굳이?\n\n제 손으로 만든 것은 남들 눈에도 당연히 근사할 줄 안다. 본인이 재미있으면 남들도 재밌어야 하고, 본인이 기분이 좆같으면 남들도 기분이 좆같아야 한다는 게 문제다. 그렇지만, 남이 기분이 좆같으면 재밌어한다. 칭찬을 해 주든 욕을 해 주든 만사 OK. 차라리 욕을 해 주자. 무시하면 더 시끄러워진다.\n\n한 가지 일에 오래 흥미를 붙이는 편은 아닌데, 뒤끝이 굉장히 세다. 남이 정해 놓은 규칙은 잘도 무시하면서 본인이 정한 규칙은 기막히게 잘 지킨다. 태어난 지 고작 몇 달 만에 성질머리가 이 지경이다. 앞으로가 더 기대되는 남자... 여러 가지 의미로.",
+      "history": "메리디안은 군인들의 손상된 신체를 대체할 자가 결합형 조직을 개발하고 있었다. 배양 조직끼리 스스로 결합할 수 있도록 신경 조직을 첨가했는데, 그중 한 배치에서 문제가 생겼다. 조직끼리 알아서 붙으라고 했더니 생각까지 알아서 하기 시작한 것이다. 당시의 배양 조건이 기록되어 있지 않아 같은 결과를 재현하는 데에는 실패했다.\n\n왓싯(Whatsit)이라는 이름은 연구원들이 그 뭐냐, 그, 그거... 하고 부르던 데서 왔다. 몇 주간 연구시설에서 검사를 받으며 직원들의 잡담과 휴게실 라디오, 야간 경비원의 욕설을 듣고 말을 배웠다. 휴게실에는 오래된 펑크 밴드 포스터가 붙어 있었다. 찢어진 옷, 안전핀, 봉합 자국, 얼굴에 주렁주렁 달린 쇠붙이. 왓싯이 처음으로 본 자신과 닮은 인간들이었다.\n\n자기 의지가 있는 조직을 남의 몸에 이식할 수는 없는 노릇이었다. 실패한 시제품이라는 판정이 내려진 날, 메리디안은 그를 폐기하는 대신 고용했다.",
+      "status": "공개",
+      "image": "magpie.jpg",
+      "bgmTitle": "Lust for Life",
+      "bgmArtist": "Iggy Pop",
+      "bgmUrl": "https://youtu.be/vYZ-n8L0AaI?si=MDaISZwXnZaWSUwM",
+      "radio": "너 씨발 무전기 껐냐? 대답해.\n네 작전 존나 지루해. 난 창문으로 들어간다.\n들려? 안 들려도 상관없어, 할 말만 하고 끊을 거니까.\n26일에 파티 한다. 안 오면 니 트레일러 문짝 떼다가 장식한다.\n휴게실에 내 푸딩 누가 처먹었냐. 자수해라.\n거기 쏘지 마, 그 새끼 내 거야.\n어디냐. 나 심심해. 나 좀 봐.\n야, 이 새끼 재킷 내가 가져도 되냐?\n돌아오는 길에 단것 좀 사 와.\n대기하라고 지랄하지 마, 이 씹새끼야.\n야, 이 노래 들리냐? 존나 좋지.\n내 파티 전에 뒤지기만 해봐, 죽여버릴 거야.",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "성가심",
+          "label": "최고의 관객",
+          "text": "뭘 해도 반응이 큰 키노를 좋아한다. 쉬마그 밑이 궁금해 자꾸 들추고 잡아당기며, 더 좋은 걸로 기워 주겠다고 조르기도 한다. 키노는 웃어넘기면서도 절대 보여 주지 않는다. 어느 무전 채널에서든 이 둘이 제일 시끄럽다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "성가심",
+          "label": "놀리는 재미가 없는 남자",
+          "text": "아무리 약을 올려도 능청스럽게 받아넘기는 재러 때문에 자존심이 상한다. 재러는 왓싯의 봉합선을 전시품처럼 구경하고 패치가 얼마나 버틸지 내기한다. 둘 다 손버릇이 나쁘다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "챙김",
+          "label": "단골손님",
+          "text": "뭘 해도 반응을 잘해 주는 마일로를 좋아한다. 고장 난 장난감을 가져오면 세 번째 귀나 지퍼 달린 입처럼 부탁하지도 않은 부품을 달아 고쳐 준다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "성가심",
+          "label": "놀리는 재미가 있는 아저씨",
+          "text": "욕도 하고 걷어차고 가운데 손가락까지 날려 주는 데즈를 자꾸 찾아간다. 의족을 고쳐 주거나 컵홀더를 달아 주겠다고 제안하고, 절단 부위의 흉터도 보여 달라고 조르지만 매번 거절당한다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "기타",
+          "label": "잘 챙겨 주는 사람",
+          "text": "간식이든 부품이든 부탁이든 로런스가 주는 건 뭐든 넙죽 받아 간다. 고맙다는 말은... 굳이? 다만 로런스의 웃음이 어딘지 모르게 무서워서, 받을 것만 얼른 챙기고 자리를 뜬다."
+        }
+      ],
+      "promptEnc": "VlRy+E635bJ3ZWipF7FtthGMJaapxy6LURt5BMYbdv3n/slsSxpEziYQrzci27lgukyj1z2JQ7yeRzT40YETkk0RH1x8eUwOLwuktEKAIXj0/2PsWSLeNe8nE2rWzhfK00n2wH8Y7zrY9LmsaY0NURoqPFx5R8ZAzi+w+oEwO7W4P3Fqu2XSxAjHycLXo0BNh6OK0MDAmOb4FcN4Mq3tH43HNsSV45CcWO68KSc2X4STvp2csTpO+LRhh45E/Z7RYpeyZHVjAIMCwk98vNvG99uOcRxrwvfsNc/BRr0+eU+5HFxzLAGkebVJN7NdVxVh04vD8f+yz0pkkzm8qCqd3IBgd9famTLwY3h6GHqWO+olJtqvYeUyqcVPDMpIqbzyoDMApCaHAwo+7vDRcKc2TJ/QPyQMf5rifHA/t2f3loNhIQSUuwb4sywxvHJm0f7TvCac29dCYpAOS2MoRXGV0oP9KSlFE34s8Q0qs0RD0eHqJXMi+vRFZJLkuSdmjPP/VNb45jfFRj5QHaVR/HpwSMN6FstwIImprsc5NZk6N7P8yfy/+H45FZ7hHJjeLtqMwPBg9OcF2D3kh8xiOkCqClRl2atP3xXDu5uvgaD+X+ed7or+/YYlR8WgZTfbRAH3DEduit77WU5sCsGPLsGwNeLaRhk7zdhucpzJTqXDk+thiSFaLXo8UZSjjMOvZm8nPQsDeRrRi56nhHJZY6PfEIr8Qgmhl2Sq7O2ESIaddbgsM0s2S65Nu7IVHdRGY0PllYu0AC5f/1HFQIs7MpjtIySVlLHDJ0EMRVlWQP4O0FvWsqYYSD0pOuMS3flb1oau+eHFq1C99XUduEznrtDTR+LSGzynqQ+r6dvIcdzVHE6JPDyQxP1iDJBPvu3i80BD1EbuXb7SnDd+QK2/cJW8Y5Roh0gtfUubmn38bqzcjd0vcSv2KV6ED48f816wXrNXb83moGmpBRZUFaC0DPYMC1ATg4agXQ6szOh8zsP/ena4IYqkQJzbgblBhLEmtT04eowtoDyAsMjakxqxVRP+S4dq7o3okaqY1q32w7Ts0FiqNHhzVx5V1Kvl3nIl43yGBZAruZpMLEzvrYp6LyXz/w06rE9IUOXXVg8sTMSveFO3V2PEte76xGEmldVm11tn2Z7LHHRanz2eTszATmP78sEDjK3VWmFvzEMJ4kk/ELtVVKPacfqic5NGj8x7YoaRqh9ts452nrvO/pAKtCtt/MoiA603xwTDknECM0OEzvAN1YlnZGg+b8GceGRuZZfy9o+6L/HDos0/u0mP854b70TW9YX3NTw=",
+      "tracks": [
+        {
+          "title": "Lust for Life",
+          "artist": "Iggy Pop",
+          "url": "https://youtu.be/vYZ-n8L0AaI?si=MDaISZwXnZaWSUwM"
+        },
+        {
+          "title": "Step On Me",
+          "artist": "The Cardigans",
+          "url": "https://youtu.be/_ypjBAIz0EQ?si=finYI3nEJfR-UTun"
+        },
+        {
+          "title": "KOOL KIDS",
+          "artist": "Måneskin",
+          "url": "https://youtu.be/eL_YqRPt7Rs?si=2P8gV5TDojaB5CyP"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash="
+        }
+      ]
+    },
+    {
+      "callsign": "STOAT",
+      "name": "Laurence Mercer",
+      "nameKo": "로런스",
+      "type": "인간",
+      "position": "전술 지휘·협상",
+      "age": "34",
+      "height": "184",
+      "birthday": "1월 10일",
+      "origin": "영국 남부",
+      "tenure": "3년차",
+      "intro": "널 끝까지 책임질게(폐기처분까지확실히)",
+      "personality": "세상에 이렇게 좋은 사람이 또 있을까. 로런스는 누구에게나 다정하다. 칭찬도 잘하고, 부탁하지 않은 일까지 알아서 챙겨 준다. 다만 속이 문제다. 이중인격인가 싶을 정도로 겉과 속이 다르다. 웃는 얼굴로 상대를 치켜세우면서 머릿속으로는 온갖 욕을 퍼붓는다. 타인의 체취나 신체 접촉에도 심한 혐오감을 느끼지만, 정작 손을 잡고 어깨를 두드려 준다. 상대가 죽더라도 슬퍼하기보다는 후임자를 구할 생각부터 한다. 참 한결같이 좋은 사람이다.\n\n자기가 세상에서 제일 똑똑하다고 믿는다. 불행히도 대체로 맞는 말이다. 남들이 예상대로 움직이면 좋아서 티를 내다가 일을 그르치기도 한다. 지는 건 또 죽어도 싫어한다. 남을 제 뜻대로 움직이는 데에도 선수다. 부탁하거나 명령하는 대신 상대가 알아서 찾아와 손을 벌리게 만든다. 호의를 베푸는 건 좋아하지만, 그 호의가 잊히는 건 용납하지 못한다. 사람을 이용하고 버리는 데 거리낌이 없으면서도, 본인은 이 모든 게 상대를 위한 친절이라고 굳게 믿는다. 양심의 가책도 없다. 낯선 감정을 알아차리지 못한 채 합리화한다.",
+      "history": "로런스는 영국 육군에서 심문 장교로 복무했다. 사람을 때리거나 협박하는 법은 없었다. 그래도 원하는 정보는 곧잘 얻어냈다. 그러다 파병 중 무장 집단에 붙잡혀 군용 개조 실험 시설로 끌려갔다. 다른 포로들이 하나둘 실험대에 오르는 동안, 로런스는 연구원들과 차를 마시고 있었다.\n\n경비병이 몰래 간식을 가져다주고, 연구원이 실험 명단에서 이름을 지워 주었다. 나중에는 직원들끼리 그의 처우를 놓고 다투기까지 했다. 참으로 좋은 사람들을 만난 셈이다. 그동안 로런스가 알아낸 시설 정보는 구조 작전으로 이어졌고, 그를 지켜 주던 사람들은 전부 사망했다. 정작 로런스는 상처 하나 없이 돌아왔다.\n\n귀환 후 군은 적에게 협조한 혐의가 있는지 조사했지만 별다른 증거를 찾지 못했다. 심리 평가에서도 외상 후유증은 발견되지 않았다. 다만 조사를 거듭할수록 한 가지 문제가 분명해졌다. 이 남자는 영국군에도, 자신을 살려 준 사람들에게도 별다른 충성심이 없었다. 군은 결국 현역 복귀를 허용하지 않았다. 2046년, 메리디안이 그를 채용했다. 이번에는 입사 면접에서도 아주 좋은 인상을 남겼다고 한다.",
+      "status": "공개",
+      "image": "stoat-mx1hu69f.jpg",
+      "bgmTitle": "Red Right Hand",
+      "bgmArtist": "Nick Cave & The Bad Seeds",
+      "bgmUrl": "https://youtu.be/XCUkmW8fu4Y?si=cunCp0HVNY-rawox",
+      "radio": "여긴 우리뿐이니까, 네가 하고 싶은 대로 해도 돼.\n드론 보고 좀 웃어 봐, 표정이 너무 살벌하잖아.\n난 바로 네 뒤에 있어. 아주 저 뒤쪽, 모니터 너머에 말이지.\n거기서 죽지는 말아 줘, 서류 작업이 끔찍하거든.\n멋진 사격이었어. 이제 왼쪽에도 똑같이 한 번 더 해볼까.\n그만 좀 뾰로통해 있어, 오늘 저녁 첫 잔은 내가 살게.\n수류탄 안전핀 다시 꽂아 두자, 착하지.\n당번표는 내가 정리해 뒀으니 넌 늦잠 자도 돼.\n의무반에서 너 찾더라. 얌전히 다녀와.\n발전기는 건드리지 마, 내가 정비반 보낼게.\n휴게실에 물 올려뒀으니까 와서 몸 좀 녹여.\n휴게실로 오면 따뜻한 홍차 한 잔 줄게.\n아직 자고 있어? 밖은 벌써 영하야.\n휴게실로 와봐. 네 몫으로 챙겨둔 게 하나 있거든.",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "성가심",
+          "label": "손 씻고 싶은 사람",
+          "text": "어깨동무부터 포옹, 가벼운 플러팅까지 키노의 스킨십을 따뜻한 미소로 받아 준다. 자신을 기지에서 제일 착한 남자라고 떠들고 다니는 걸 나쁘지 않게 여긴다. 무전으로 키노가 떠들면 맞장구를 쳐 주면서 볼륨을 줄인다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "성가심",
+          "label": "역겨운 손님",
+          "text": "담배 연기부터 늘어진 자세, 인간이 아닌 것만 보면 달라지는 눈빛까지 전부 역겹게 여긴다. 그래도 먼저 담배에 불을 붙여 주고 저질 농담에도 웃어 준다. 재러가 자리를 뜨면 앉았던 의자부터 닦을 생각을 한다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "기타",
+          "label": "쓸모 있는 아이",
+          "text": "칭찬받기를 좋아하는 마일로에게 칭찬을 아낌없이 해 준다. \"잘했어\" 한마디면 궂은 교대든 귀찮은 심부름이든 먼저 자원한다. 데즈가 해 주지 않는 칭찬을 대신 해 주며, 기지에서 가장 다루기 쉬운 대원으로 여긴다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "성가심",
+          "label": "웃지 않는 거울",
+          "text": "둘 다 성질이 더럽고 사람을 못 견딘다. 데즈는 그걸 드러내고 로런스는 웃는 얼굴로 감춘다. 데즈에게서 웃음기 없는 자신의 모습을 보기에 누구보다 역겹게 여긴다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "성가심",
+          "label": "까다로운 해충",
+          "text": "주는 건 뭐든 받아 가면서 고맙다는 말도 답례도 하지 않는다. 친절을 베풀어 빚을 지우는 로런스의 수법이 전혀 통하지 않는 상대다. 겉으로는 다정하게 챙겨 주지만 속으로는 아직 마땅한 덫을 찾지 못한 해충 취급이다."
+        }
+      ],
+      "promptEnc": "hGiJs4+8pdxPApoOs72S64cXQvU+uYOpyoaMvYXxBrrh8CsBDywRIqDGe6AJWfybmk0W/LQ50BQnC7QNeyvZGOXFRvdGPjG46/kly+hH76LlKQVoJ+KMUpuzxwGPDlpFyj0cBbnCNC49W6eY31Z+QRBeH0MOofpUWm4cqgxnJQxO37HMc6CYXuMI/no0xsiTTYrHWHHHposK5gDNF2UjrCrHl0GuKrservI+UDFn246ilubn9ZD8PJ/kMOvNHMSncuqQDj4i08U9NkHpPLd3JwvLD5sjjdd+DmKvlsVTwz1579C2jHFHtRCS/dTjZCqpqw9I1D+fTQc5mnsogQR4ZzNsZIdditqVt+QVfjB9foDCt35J2bjkFzdJDSbYZ7/St0O2gTrdSBQPzPxCvMDq7i6gasxW9OZ0s5BtaoX3aKFImpE5EZZPvRfU9ZTvS8Vq/QqWaBmHO601WOD/kN6dod6BnDXdbgwQUU1FLMtS2we+kxIGcfpztSIZSVqJe1ePRDQPNVjxZGP4If+DrQ+M3zfBTEMp+UiObBIoyK05ov7A690nhDgMkdKtk5S5Nqaj8DEoZKT9pvbtCt3u4HumgAwt9R7OxNWf0Y32AeBL1eGsktdIsxaaaR6gG3KpSKYQRGwiGyukReSNa+5Ew3jErzYUl/Up93pnahQSE23LWVZVtjHO8aWdHm4NFebDCt3ZYj4vjKoCdrzbUWTWo96l3OTkF85ziFFfxFz3+d5rqSW8CvmlNbGROiIGPmI5yVV1vAbpYnn3l6kwCS1Zrz5QIO4lFcWliVhWY7wEqynkBIxb655iTM6/tXDwCr09x1SBFEVBn36aeS8s/8bNGiqmvbvP",
+      "tracks": [
+        {
+          "title": "Red Right Hand",
+          "artist": "Nick Cave & The Bad Seeds",
+          "url": "https://youtu.be/XCUkmW8fu4Y?si=cunCp0HVNY-rawox"
+        }
+      ],
+      "links": [
+        {
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+        }
+      ]
+    },
+    {
+      "callsign": "TAPIR",
+      "name": "Boew",
+      "nameKo": "",
+      "type": "인간",
+      "position": "파일럿",
+      "age": "31",
+      "height": "",
+      "birthday": "",
+      "origin": "미국",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "tapir-mwwhl00r.jpg",
+      "bgmTitle": "My Man on Willpower",
+      "bgmArtist": "Sabrina Carpenter",
+      "bgmUrl": "https://youtu.be/KbzNB2sRnVQ?si=L6GbP1I6OmeF7JKa",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "eXDYANr2gD71RwMunzUojxBWGKLcIQaZe5YYw4/4XrNucbys6d2+ymcNnYpE14vUe/7mhOK215lCQajFwlb5x9uy0cK8ZqliYGo28YWqGn7iF9zNTIiwD7rppUxbLFQ9qThM1h4cZQdQt6tRLIOJQ+32iJ1Q+7T/f0fc3UknB1UtzEBf2N7OmxCAB5N5VCIhoibnaGtk6UOeGx3NPTPJRT3v9SUiD079dVpNzTanayWcc4r4NLatfAcCnMSq1MN3AK1/ZsMrRDwEWodmK6Kdp6WU+Ei1TH+Eh2I7X5JZ1VmEwXBl1P6Lta/EMzTmnpgat9j9VEa9bzDbT9sbnpN2Sa7Yt01Vt23icGxuUZ5Oe5m55NFUWxfgNJcqnPiR64bppWCDsBOYVva3xwH2TGiPx2MeXPo02rGtZmjBqdmz3q5VUWY0os2GVewFhoR90isGigHpvNCGHAuNEmelMA0ZO86IVrBvzIB+/cVghDBU37BUQMOOrs8VjicM+PhgS/lGCw3tC/GonMTVuu9V2h9/nE7n3C1t6Yx4iWeO+/jHkxWqBQDyNipaAun/gUz9X28sjS18eZOIh1kSgXfEQO1swsKbcenEoq3PGY0592ULYEoilC00Zy+t9E0dKdPg4zjoI9l5cT2a6VUwkZi6A9/r/jyIz7bL9Y04OHGYCZqAslK77oDvF+C3d6Cgvm8RFV9h71YEpT+laMKaDxQ4D/RyOPZgVIENVTsEG+UC5LElogCW/meqF3Uowf/LHnpmeL7arupDbHS7HLt71S84DEpSGuL3zTVugTo5U362UYFCc7+Vpa1fR80wYlnD+siNKVBr17d9jckkpeYlPCuI1TUKbE4+T74mjSCTLMJW3tbLJD8T08T6TR+pry0qIEK2tD/XDmql5SE8eBZ+BOjMZkP2w7PO/JCzp0IqpMUPgUk2/jNWhMvE9kNEPcDFvAmetz4QTuW8/oNgGAAox+mnI+3+ypuyAUHVrZnLi28VayzTy6o8oLbCe25YRj8E26ZPXdSndYoiiKzDW/HBmA5C2p4zMBdJGebkm9CV0TymBEKGpUA+BEO6SdmShyryiG3mndZOxOGYsgrtVP3lhxKZ2moofmaoaaXfdrw+8aRDmbISRMkGHOr0raWy9d2+G6+7++UTnFagJt0=",
+      "tracks": [
+        {
+          "title": "My Man on Willpower",
+          "artist": "Sabrina Carpenter",
+          "url": "https://youtu.be/KbzNB2sRnVQ?si=L6GbP1I6OmeF7JKa"
+        },
+        {
+          "title": "He Loves Me Yeah!",
+          "artist": "Faye Webster",
+          "url": "https://youtu.be/ebk15gYi8Dg?si=khFkKrXx1z9At4mb"
+        }
+      ],
+      "links": []
+    },
+    {
+      "callsign": "QUOLL",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "quoll-mwxnx1x6.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "POSSUM",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "possum-mx1k5uhs.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "OLM",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "olm-mwxo0zgz.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "FIDDLER",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "fiddler-mwxo2hle.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "CARACAL",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "caracal-mwxo71hj.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "FOSSA",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "fossa-mwxo6rmq.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "PIKA",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "pika-mwxp63aj.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    },
+    {
+      "callsign": "NEWT",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "newt-mx1jq6cw.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
+    }
+  ],
+  "lock": {
+    "salt": "B6fdiYc4Sy1bu664mh8NOg==",
+    "iter": 300000,
+    "check": "wxoKbErNaQgXOzJWlMWOwzfndb0Hl3FXBMkJGXDP3KC7TQ=="
+  },
+  "updates": [
+    {
+      "d": "2026.12.04",
+      "text": "갤러리 칸 오픈 / SIDE B 칸 확장"
+    }
+  ],
+  "gallery": [
+    {
+      "t": "CHUCHUCHU MEME!!!",
+      "desc": "",
+      "hidden": false,
+      "pin": true,
+      "cw": "",
+      "cover": "gallery/0t5p4y3p3r0d.webp",
+      "blocks": [
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/i2fPoDiBS3A"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/1c2u4w4z2b1l.webp",
+            "gallery/652u191a3q0c.webp",
+            "gallery/0t5p4y3p3r0d.webp",
+            "gallery/2m412g5j1601.webp",
+            "gallery/4i0g2l0w6q2z.webp",
+            "gallery/20600l19520c.webp",
+            "gallery/0l4q23315g62.webp",
+            "gallery/2b4i571s1d06.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/EL5WvkhtOmA"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/2r5v6w4o575b.webp",
+            "gallery/2150162j093t.webp",
+            "gallery/0q0a3k3c4250.webp",
+            "gallery/4x2q3p5e3q26.webp",
+            "gallery/5a371b4q1z21.webp",
+            "gallery/4u3d1s470s4m.webp",
+            "gallery/303n6u3l3v3p.webp",
+            "gallery/5t2y155q1l53.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/UNutaAZjr1o"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/5e4y0w104d0b.webp",
+            "gallery/731o2r6w705z.webp",
+            "gallery/055m5t6s3m4n.webp",
+            "gallery/3m220x1s684x.webp",
+            "gallery/6a200l3t3m1j.webp",
+            "gallery/5h5x0j253l4w.webp",
+            "gallery/58655y3v2s3b.webp",
+            "gallery/6m0e5o6q062y.webp"
+          ]
+        },
+        {
+          "type": "video",
+          "cap": "",
+          "url": "https://youtu.be/33IW_Ykgc8A"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/365a2v6d0u49.webp",
+            "gallery/0t0e463m6z3q.webp",
+            "gallery/4x6z291d2a3o.webp",
+            "gallery/1x1g5g0x0225.webp",
+            "gallery/4t5m3d3y5b2b.webp",
+            "gallery/5t2i4o12452f.webp",
+            "gallery/4d15174v731m.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "CHIBI - ZOO 2",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hv8ox2vs7.webp",
+            "gallery/mx8hvankdnbk.webp",
+            "gallery/mx8hvckpgjxg.webp",
+            "gallery/mx8hveornfi3.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "패고만 싶다",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hpett6077.webp",
+            "gallery/mx8hpgqwogez.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "머리채 잡기",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/mx8hmv82o4pk.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hlgiovb8v.webp",
+            "gallery/mx8hli6y5s14.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hm6yk2915.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hmbew5a7i.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hmv82o4pk.webp",
+            "gallery/mx8hmsz3oczn.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "SDU 미친 개",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8hkoln1x77.webp",
+            "gallery/mx8hkqhpwa1b.webp",
+            "gallery/mx8hkmoga6gy.webp",
+            "gallery/mx8hks5kgsn0.webp",
+            "gallery/mx8hku7o2oad.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "WHAT YOUR FAV FOOD",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/mx8hio9l8gxg.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "밀크티",
+          "imgs": [
+            "gallery/mx8hi0hb1r7a.webp",
+            "gallery/mx8hi2o44yys.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "페퍼로니 피자",
+          "imgs": [
+            "gallery/mx8hie6mgk0g.webp",
+            "gallery/mx8higjlzu1e.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "초코 쿠키",
+          "imgs": [
+            "gallery/mx8hio9l8gxg.webp",
+            "gallery/mx8hiqimuq6r.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "고고마, 미트볼, 땅콩 잼",
+          "imgs": [
+            "gallery/mx8hj0b6yk87.webp",
+            "gallery/mx8hj2ciyqke.webp",
+            "gallery/mx8hj485zc84.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "빠루",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "유혈",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8g77i15p0x.webp",
+            "gallery/mx8g7a155fkf.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8g7s507259.webp",
+            "gallery/mx8g7uez0z1s.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8g82rv4w5v.webp",
+            "gallery/mx8g852c3zvt.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "산책 가자!",
+      "desc": "==**개나제리**==",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx83i1mgwvwm.webp",
+            "gallery/mx83i3relji4.webp",
+            "gallery/mx83i5vwqu3g.webp",
+            "gallery/mx83i80v0va3.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "쭙쭙이",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx83f9u8kxpk.webp",
+            "gallery/mx83fc4zoa3k.webp",
+            "gallery/mx83fe23lzec.webp",
+            "gallery/mx83fgc0ivvf.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "자나 깨나 개조심",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx8388xx4mzh.webp",
+            "gallery/mx838ax5vjjq.webp",
+            "gallery/mx838ckwabna.webp",
+            "gallery/mx838ehyeqk4.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "@+#$*)(%*",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/mx836zu1szh5.webp",
+            "gallery/mx8371ipjfxi.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "뺴빼로 데이!",
+      "desc": "**{{user}}의 입에 빼빼로를 넣는다**",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/mx832uybjqmp.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx832oek3ov1.webp",
+            "gallery/mx832qj4lp9c.webp",
+            "gallery/mx832slmrmz4.webp",
+            "gallery/mx832uybjqmp.webp"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**{{char}}가 {{user}}를 위한 빼빼로를 만들었다.**\n\n1. 카카포\n2. 슬로스\n3. 램\n4. 오셀롯"
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx834tw9d2ud.webp",
+            "gallery/mx834wevkaq3.webp",
+            "gallery/mx834ygrg8m1.webp",
+            "gallery/mx8350hfa4l4.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "두뇌풀가동!",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/mx83114qq0oc.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "SNOWMAN",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/mx82xfzahscr.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx82xfzahscr.webp",
+            "gallery/mx82xhqttnu8.webp",
+            "gallery/mx82xjpizo49.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "강아지 마일로",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx82w117f9jk.webp",
+            "gallery/mx82zeag8qpt.webp",
+            "gallery/mx8hwlzbnoz6.webp",
+            "gallery/mx8hxgo2z7je.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "CHIBI - ZOO",
+      "desc": "동물화는 성격과 상관 없이 보고 싶은 걸로 ㅎ.ㅎ",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx82t035deli.webp",
+            "gallery/mx82t1x7a6pn.webp",
+            "gallery/mx82t430g3bp.webp",
+            "gallery/mx82t63j1g0s.webp",
+            "gallery/mx82t8h64nw0.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx83dkxqvl1j.webp",
+            "gallery/mx83dn1z4qrn.webp",
+            "gallery/mx83dp6wr3bh.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "CHIBI 1",
+      "desc": "",
+      "hidden": false,
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/mx82r47gkpgi.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/mx82r02ar5ye.webp",
+            "gallery/mx82r22zx6y9.webp",
+            "gallery/mx82r47gkpgi.webp"
+          ]
+        }
+      ]
+    }
+  ]
+};
