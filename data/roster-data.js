@@ -698,6 +698,23 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "다 들려요",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/661a3o4v4i4b.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "겉과 속이 다른 남자와 겉과 속이 같은 남자",
       "desc": "",
       "hidden": false,
