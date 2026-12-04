@@ -698,6 +698,30 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "겉과 속이 다른 남자와 겉과 속이 같은 남자",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/0k6q623w210d.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/4m6m552x0p5o.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "PAST...",
       "desc": "",
       "hidden": false,
