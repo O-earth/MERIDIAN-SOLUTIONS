@@ -698,6 +698,66 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "PAST...",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "19살과 n살",
+          "imgs": [
+            "gallery/5g2i6s3f3f3h.webp",
+            "gallery/4x4h581b5t0p.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "23살과 n살",
+          "imgs": [
+            "gallery/4o56532d0y17.webp",
+            "gallery/2y3z6t435n44.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "24살과 n살",
+          "imgs": [
+            "gallery/6e5g3l40012u.webp",
+            "gallery/2i6v5m3o2w3e.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "n개월...과 날조",
+          "imgs": [
+            "gallery/1i4b3d0u003u.webp",
+            "gallery/3z6t312a0q3k.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "n살과 날조",
+          "imgs": [
+            "gallery/0d6r03554x4h.webp",
+            "gallery/6f5b6w105c3h.webp",
+            "gallery/67444w4g5i0b.webp",
+            "gallery/3i363s4c2k4m.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "23살과 n살",
+          "imgs": [
+            "gallery/3k6a660v153p.webp",
+            "gallery/333v1v5l0064.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "NOT FOR SALE",
       "desc": "",
       "hidden": false,
