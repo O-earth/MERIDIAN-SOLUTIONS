@@ -698,6 +698,51 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "가자! 노래방으로",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/3x1b4e505p09.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/1t436v3n2572.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/0p7204403r29.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/6m3u502j260l.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/5f543n354a28.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "다 들려요",
       "desc": "",
       "hidden": false,
