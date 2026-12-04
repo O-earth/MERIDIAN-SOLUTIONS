@@ -448,8 +448,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -703,9 +703,33 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "さくらんぼ",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/372p07091u72.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/390t4g6n6g08.webp",
+            "gallery/5c2a67700d13.webp",
+            "gallery/6g4j1x533z63.webp",
+            "gallery/0n3y0j40281d.webp",
+            "gallery/1x3t6a471h69.webp",
+            "gallery/372p07091u72.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "TELL ME ___",
       "desc": "멀리서 보아야 아름답다",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/026r0t314g5f.webp",
       "blocks": [
         {
@@ -779,14 +803,14 @@ window.ROSTER_DATA = {
             "gallery/4o436663390p.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "Ahhhh",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/0w6b6h1z1l2i.webp",
       "blocks": [
         {
@@ -799,14 +823,14 @@ window.ROSTER_DATA = {
             "gallery/0e2i251p5i5k.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "붐업 붐따",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/1q605i320820.webp",
       "blocks": [
         {
@@ -853,14 +877,14 @@ window.ROSTER_DATA = {
             "gallery/72636f6q1a5j.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "미리 크리스마스",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/2x6h145f6y30.webp",
       "blocks": [
         {
@@ -928,14 +952,14 @@ window.ROSTER_DATA = {
             "gallery/4a2d4446486w.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "강아지",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -952,14 +976,14 @@ window.ROSTER_DATA = {
             "gallery/4x4m3f676842.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "더워",
       "desc": "오셀롯의 여름 착장입니다.",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -976,14 +1000,14 @@ window.ROSTER_DATA = {
             "gallery/103i1e0u155i.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "siblings",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -994,14 +1018,14 @@ window.ROSTER_DATA = {
             "gallery/4e4o3312346a.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "가자! 노래방으로",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -1039,14 +1063,14 @@ window.ROSTER_DATA = {
             "gallery/5f543n354a28.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "다 들려요",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -1056,14 +1080,14 @@ window.ROSTER_DATA = {
             "gallery/3a5n4k393l6t.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "겉과 속이 다른 남자와 겉과 속이 같은 남자",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -1080,14 +1104,14 @@ window.ROSTER_DATA = {
             "gallery/4m6m552x0p5o.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "PAST...",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/4x4h581b5t0p.webp",
       "blocks": [
         {
@@ -1140,14 +1164,14 @@ window.ROSTER_DATA = {
             "gallery/333v1v5l0064.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "NOT FOR SALE",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/1c216t4a5q5o.webp",
       "blocks": [
         {
@@ -1190,14 +1214,14 @@ window.ROSTER_DATA = {
             "gallery/5s0d546g4c5i.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "FOR YOU",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/0n5q6u54495y.webp",
       "blocks": [
         {
@@ -1240,14 +1264,14 @@ window.ROSTER_DATA = {
             "gallery/4s2w0r1u0a1o.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "n0K 🎉",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/5k640i32402f.webp",
       "blocks": [
         {
@@ -1266,9 +1290,7 @@ window.ROSTER_DATA = {
             "gallery/4s2v3y0e706k.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "CHUCHUCHU MEME!!!",
