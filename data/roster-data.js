@@ -735,7 +735,6 @@ window.ROSTER_DATA = {
           "type": "slide",
           "cap": "",
           "imgs": [
-            "gallery/4j324n6d5d5j.webp",
             "gallery/473k4c5f4c5j.webp",
             "gallery/2w486o033y22.webp",
             "gallery/4i232o325s06.webp",
