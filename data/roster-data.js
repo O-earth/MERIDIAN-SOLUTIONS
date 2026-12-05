@@ -713,6 +713,28 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "좀아포",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/471q5w4w554o.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/313x4527483u.webp",
+            "gallery/500v2d172x1a.webp",
+            "gallery/1s4a11335m2i.webp",
+            "gallery/4s581v516t64.webp",
+            "gallery/471q5w4w554o.webp",
+            "gallery/421i5w1t4m0d.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "CHIBI 2",
       "desc": "",
       "hidden": false,
