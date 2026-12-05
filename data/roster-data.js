@@ -76,8 +76,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -153,12 +153,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
         }
       ]
     },
@@ -712,6 +712,40 @@ window.ROSTER_DATA = {
     }
   ],
   "gallery": [
+    {
+      "t": "CHIBI 2",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/6z0j0h596v5n.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4x574o624u0h.webp",
+            "gallery/161y1h4u486g.webp",
+            "gallery/0z72725r3m0z.webp",
+            "gallery/4a0p6v3x5l56.webp",
+            "gallery/6t5h4q2e6x0q.webp",
+            "gallery/6d6u2p220u6q.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4k4y5g3x1x23.webp",
+            "gallery/1y2n4k5v654n.webp",
+            "gallery/6z0j0h596v5n.webp",
+            "gallery/1k5h5f0r704z.webp",
+            "gallery/1p09674e3o1m.webp",
+            "gallery/242u471b5t5y.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
     {
       "t": "さくらんぼ",
       "desc": "",
