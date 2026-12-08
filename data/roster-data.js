@@ -148,17 +148,17 @@ window.ROSTER_DATA = {
         {
           "title": "gigolo",
           "artist": "bbno$",
-          "url": "https://youtu.be/XjNlP3LrFiY?si=q-dVYO9RbgQDBknZ"
+          "url": "https://youtu.be/PEL7QBOn1tI?si=grjEJcgJ98FZCcKf"
         }
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
+          "label": ""
         }
       ]
     },
