@@ -698,6 +698,31 @@ window.ROSTER_DATA = {
       "promptEnc": "",
       "tracks": [],
       "links": []
+    },
+    {
+      "callsign": "VULTURE",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "2099earth2026",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "vulture-mxenteu7.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
     }
   ],
   "lock": {
@@ -716,6 +741,8 @@ window.ROSTER_DATA = {
       "t": "좀아포",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/471q5w4w554o.webp",
       "blocks": [
         {
@@ -730,14 +757,14 @@ window.ROSTER_DATA = {
             "gallery/421i5w1t4m0d.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "CHIBI 2",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/6z0j0h596v5n.webp",
       "blocks": [
         {
@@ -764,9 +791,7 @@ window.ROSTER_DATA = {
             "gallery/242u471b5t5y.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "さくらんぼ",
