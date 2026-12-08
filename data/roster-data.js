@@ -153,12 +153,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
         }
       ]
     },
@@ -665,31 +665,6 @@ window.ROSTER_DATA = {
       "history": "",
       "status": "준비 중",
       "image": "newt-mx1jq6cw.jpg",
-      "bgmTitle": "",
-      "bgmArtist": "",
-      "bgmUrl": "",
-      "radio": "",
-      "relations": [],
-      "promptEnc": "",
-      "tracks": [],
-      "links": []
-    },
-    {
-      "callsign": "VULTURE",
-      "name": "",
-      "nameKo": "",
-      "type": "인외",
-      "position": "",
-      "age": "",
-      "height": "",
-      "birthday": "",
-      "origin": "",
-      "tenure": "2099earth2026",
-      "intro": "",
-      "personality": "",
-      "history": "",
-      "status": "준비 중",
-      "image": "vulture-mxenteu7.jpg",
       "bgmTitle": "",
       "bgmArtist": "",
       "bgmUrl": "",
