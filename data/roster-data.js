@@ -224,9 +224,15 @@ window.ROSTER_DATA = {
           "kind": "챙김",
           "label": "칭찬을 잘해 주는 사람",
           "text": "마일로는 칭찬받는 것을 제일 좋아하고, 로런스는 칭찬을 아끼지 않는다. 다정한 \"잘했어\" 한마디면 궂은 교대든 귀찮은 심부름이든 가리지 않고 자원한다.  로런스를 전적으로 믿고, 꼬리를 흔들며 졸졸 따라다닌다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "동료",
+          "label": "선생님",
+          "text": "멋있고 좋은 말도 많이 해 주는 보를 졸졸 따라다닌다. 보에게 배운 것들을 한마디도 빠짐없이 기억해 두었다가 일단 아무한테나 써먹는데, 성공하는 일이 거의 없다. 자신이 제대로 배우지 못한 탓이라 여기고 다시 보를 찾아간다."
         }
       ],
-      "promptEnc": "PTkN7KOEGlIHlsB9B9C2/2ha4stpVGww0ejG8OJJT8jNtts90sSKl4gJM/DGfNHOhldSa3hKEg5pEM5U+iTF3MVFuLP2jY5VQlvx2ezZwLLbuJ07eZux5XUIZnjkPGGmiPzVZo4gexwVC2rHT4ykZjXsY4xpPgoCZ5lNRmdeoKdPlpQSHAJ9/qAxHXm+ccXRaDtKbPwMd7LZlQ+wtIhw9LZUmkJ3nXSVIlV80ucy3j8efofUPThvKkP5dtEq2sm2JcI6j+lrXPnI3E6NVcLiTSxRB1DPZ79XDApBKAWFHEEPPZ6GswiYOUv6m48/7jmaQsvpwuppLO2ebyYBqJ50/6hC1YjilhxeE79Nh6lv5rK16zGSCe6vc0L4N540AutwtFDcPiU5EW3Y0t72L6k7VyXwOXQHpRGPpN0vv5jAyoV7Xur1sXoziF12deaeFZ6sOgBWEzFg7ddJTe2VUXhSr8QT2V5kN3VD0VCJ1Yqw75DJAWTCKMCzApxBaeX4I+k34SvB+ShQ/jyxyYwm5LgHdxNHUzu+k8i9NUxJW4P9FRTWfjLNdmsfHXcNb0QNqXOSrwMDGZMavQGDVrfJBfZcEQtyQUYi4QiLrTF+lgBmj2ob6I7HIqu/9ZAGsBBKEUKCMyr/K8F3kI46PkcD1CWC7thlkmu50BjYra2Nfg4I2cBLpVYcn3ywGoNEUBq4qeHxKgvKNER/yRp1YqtpbiKb49muAUai9pISW3J4ASrFP/vLYXg0l+x5VXxVsEnT1EzSxaYjmEFNnBKNUxFZ0Q0Gclpi5CcXFuZPk1oUqtMKBuRz50QXBJkGmBrW9TsGPflACQxpMDAD3qx+PXW+WnxikAUvkCtxpDIQOKBNZaBctBdm0oweH44z/FRzTVU8CaOvBqtZqO24Yp576IOaph8KtjxZlcxk7KGCs6Ge4lbuAPucsm3gropec967qoxh5nRAtqbgJeChrkV4lAzIFDl7ZWyuoCQk0RM6Vu5XPoZD3vD6OIYCClUUmKOW826YyEkkxlDSzb3HlXH1JBj5zO1nUSu7hofvHY0ASV0zfskcboacF8P/PrpEy9OX5nuyDtbQGX2YRzXcKhVWJHfCRJ+IM0Gn1kti+SqNK+Gg7e3anw64+Ff2zHPHsicd0+f5NEKtRTSeSi5qWRJVAMMTNZVtDyxhYKZ+bwCwxa0SwErL+PL7qrBQNlJmEczvIwpfhzy7BS21pQOeTAVsRqEHgtdBaEFO0GdKpVQ8mo4oBl+SETeY",
+      "promptEnc": "DoewQ1LXbpBWOQzu7GLXWpqx+4WUIlvpeuDV8UlunKutH5nzAX2WT7w48dCUCoOh1ajS64lTQTj28+E/Ot2mZC/VnTMKfYY8wBdXunMszb9Zx2/v4e7pgXXgNIm9mqcUmqe7OiREGKKmMrhdzT0ob4GzKpVEWMtJFkcLI7fav/zfEO1QyNzLBlEO/41aiXnVq/8FtpRrsiIKBAR/8f2s86DXeXcAH3SodZ8/UOIeHYw2TpSDTqHnpbP6eAGMWKPPW/vY5a0aZGI57iDZ6yQXraedrT3LLfR/RUzPQWvpXs/ztb3xBwww7uhEPiEfBRtTUpqrh1XQP4jz/ImlzCrXbGcbkmloDihgUWr/NSACzJCKhNET54rCbnRguG4cBOpCFV6wegQDPG6TI36VyIX7Lm/CcImpH7HpYsumIdAW+dm7WXrEhICcBl36SOj/vv6C7TkH18kN1YirrFjHFSC2oXD5v5HCiRlDiQDVfVXVKLm0ApzunUxRspgRVJ8GhrpvCGlTjEe0ppVlHNxlA9YRybWG7S1ATC1pwoaUT1SuiiM2Cuq3HFXUqanPcwgvWo3GKk3VHTKjYjQyzbZy17A1uo0z/GUsY0quldGUP/+KwzJDKO7YPrADst8cfEq26fbegul3GfvtzAzBvARnnP6WGFMgrk0VhlWgZz2aCDXbzaB5ZIUka3Ie1EmsVhAF0dqGbH7zprAoiJk2Rhlc91oyt9LYpX0vNJmb2w1DD1LicuU/TJjtV8HyK/LaUoyzOz0yS70mgh3zFLWiT50n6AcAXql0UUnSX69iIMm2S0bL8UIYHYjTik/YhFGdPTtts84+EBgSMHCOzoqI4TTD9C6ILZeKjnmU/3n1essK6B/tZmvHAqzZDjhgDb3IdV08csmQ2DXOgUBawmPYVs0WerUvl0EO5ztq7q0EP3qn4NKTNvCHEkjdofha2xCQhd82fIp41Az2flwkR5OrTMPiD7ZKItMhRy9sq02u87AXgRisx09PSHm/nYuBNJyxzHPSH2rNKJRflZznuQd6iwFg0uazHMAY96VitTPT5IRBtZuzygd20SYpnNqAzw4Ut/7Ju94yu0e3xNBslCW1TUaB9Urp5k7DCqMea1OE3nmQ5YnKMXr1nst64x6/y7BIKNch2qLREWjNkyLLugk22Nn5E1KCjvKq1OSTcC5ix9gaJe2ZnUd5QkoZ3am3lTl0Gj7UoNOv5bBgQXPdJ7WKVCVGk3ObU/t8shr6em8OSVrgEKRHumjb",
       "tracks": [
         {
           "title": "Please Please Me",
@@ -241,12 +247,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9"
+          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9",
+          "label": ""
         }
       ]
     },
