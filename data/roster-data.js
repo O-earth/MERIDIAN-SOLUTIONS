@@ -465,8 +465,8 @@ window.ROSTER_DATA = {
     },
     {
       "callsign": "TAPIR",
-      "name": "Boew",
-      "nameKo": "",
+      "name": "Beau Whitaker",
+      "nameKo": "보",
       "type": "개조인간",
       "position": "파일럿",
       "age": "31",
@@ -521,7 +521,7 @@ window.ROSTER_DATA = {
           "text": "예의 바르고 머리도 좋은 데다 부탁까지 곧잘 들어주는 괜찮은 녀석. 로런스가 자신을 경멸하리라고는 꿈에도 생각하지 못한다. 호의를 받는 데 익숙한 보인지라 고맙다는 인사는 요란하게도 하지만 딱히 보답할 생각까지는 하지 않는다."
         }
       ],
-      "promptEnc": "e+lE1zoA/Z3nW9BrdOuCzGInu2SIf257Z6x7sFSGCk206YdJVtlRav1JQQdvtTYDWnU7kybsA49fOO7bH9u50wEegG5LGcvkg8R2jb1xY/dYB21ixh1i0+8HAyN/Qx0qGtv+ys4Qn36AVxLBVJKxaCNA6Rdyr95qATQgdHcUf+0b80ic+f8QeC6POtpk3zdi1UVCpfNf4VnQQErOdGiJvsECJzGfMfd0X6OZ7CcxIKQpu1yiIgewTp+k/xUiI7d2VgQihaZyBzVyYmEFBq9BmaQW6xTRV4pZgf5xPKsg3ITOSXFvJGP8XgkfVgSKIGIfZM2LDigJRcFQiN4VZH7yVe3xG34gzNNHRaWvuuXk1t9bo7xg4r32PXoPJ/3TeLeUHOPjTbEmIkE/uzmgTu07J9d4p+b5GFakhg3+kZVtE8TlyU273nwpu/46K1YLrdWPWRw/0e60qQRuRS88uIXmVHJPumjBLJKRTlCnXj9wlI4jbmVKnqb8rilBuiUDpR+rpsyvTBloyLCpuKuqgfVt+uZttktkOGNCQtPuEiqaGwqpFsfG9jHt2JB/wwo5WIUIbzk3Z1+kmHRMbgEqCgIQ7VJGaWlqvjLE4ty1DYVjEyjt3rmC0WzAWh7rjeW05XY4aNZ+ZXp565V8lGFfcnYUIZvPHZqn/H7P9qflFa0p7Jgd6InSMikSbebY10KxocBoNE4ajH/qcYY9KWjl2D8WvQaxSQxHzOIgIePi4Fj/mVN/sXArwhEogX5gkVq7q/TGUdVYgFswmsD5n34ItrsfIoaizJdlZ/6a650IU8osXQv0Z2+beKZC5E7DOP/pciEP2Fh9wOLGgl+h5rPp+7NxR6Mbc9YUMAolsrRVRMQJYBjkvDWYm2yZkKPZ/WeHsGQsvqh3xWoR806u16KtZkxBAnMirH64GU42OCccWa6Otdv6OZ8wZFRTQNysMY0LZ2njXfwA38cedHgKrZ9MsNR1",
+      "promptEnc": "9UjVza5Ag3JfKovSe4WvTLg1Mt2tv/NnAzr+VxzzvO4QEkfVTfTVT3xvK4DxNvdmsVs4H1SPXSyKwka3kgqOBpfYjFnO+5HLqZtwACGdJBTQv3dLiNHf7813jbbRUI0eYit7i9mXMnmPUxGsTj+9jB0cWBGuDS3nd/TYJ3dHyWQsdow02gSpTrR/P86CWSMDk1DT2hT6Xb3mQbFiI3dd5LH15NKYrnSTki8ZuYsACACKeG/PAF13Qi5bwfLZvql6Zeb2zEVETBedl6Qgcv3iVM1rtP0Vu0/drJtSRLiOSz2TboFX1i1pxIwESC8Z4ocRxtEw4U7xS+p+F4DLTq6n/gXUdnnLphu+IWM6l3g1Wk3BujJ/Ov0GNW6OUd+6QCDu06gmypnWpoNlSRSqoq3TtEb427FTf33xRqKalemlgop5HerbMzHMBMu16wZT7+lj5647Tz0TWgeG5FiFynwBNIURN/5tAJ+A1E/Q829svoRQCtaI88r1Bwxzsl0gujghnOZeai45fRWHges15Jdryet2DRywmEWcPCf/OE+1FM9UoprwDdZRxXTDjBDeAvrB5xrNjVDA8EZ7+BaSKGndnN8AJpe6wlVKVYo+n4unWiM8wNmDR1ADy5hsPCWwrHNSjyeFW8nL2UPpHw1sPWmyvDY4NDun6YS9h9Wptjs3IweOrn9pR4T6DST2Ny+PmloBOTnjCRIQQBRazTAAW5iB1ue/XDSikcmW1pIHsKGExvLsu0OpZiaxEUtQ3H+8e6ZHDaqXZrAJbv+X0nee4K4pfFm2No8j09GI5myhqqfpMfVNXcJEFwZEvGIS1ISyx/ZljvAjnOLjDUsBohutIA9GE/zG46Oissb7o5tMKGfleUgUVPD0yVOqdNKcudKk8f6fAst3sajS/ly4yoKGhJICsHfTjAVVNhBIRHhPuTC6MSAYn85xQEUNxpaqo6z5HUISqOuDA/UgK9xbmGjuKLD6",
       "tracks": [
         {
           "title": "My Man on Willpower",
