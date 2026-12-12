@@ -59,9 +59,15 @@ window.ROSTER_DATA = {
           "kind": "동료",
           "label": "기지 최고의 신사",
           "text": "어깨동무부터 포옹, 가벼운 플러팅까지 거리낌이 없다. 로런스는 한 번도 피하는 법 없이 웃으며 등을 토닥여 주고, 무전에서도 맞장구를 잘 쳐 준다. 로런스가 기지에서 제일 착한 남자라며 사람마다 붙잡고 이야기한다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "동료",
+          "label": "관객 쟁탈전",
+          "text": "보가 얼마나 약이 오르는지 보려고 일부러 사람들의 관심을 가로채고, 머리 모양이며 연애사며 놀릴 거리가 생기면 놓치지 않는다. 공중에서는 두말없이 목숨을 맡길 만큼 신뢰하지만 평소에는 내색하지 않는다. 괜히 알려 줬다가는 평생 그 소리를 듣고 살아야 할 테니."
         }
       ],
-      "promptEnc": "kWJa1Nq3qpqLxrpLp1XkSf2q9foPZrxDfXoGQ9OZIxTzWviK366AUa4yS1LXB0vdbmQbsfq4A2IuwtaCbHXUIQJKRfILFMD6bwHdhSsyis5XNHyN2Y2cAdPOXnhhD3+5mghxOKXyiTdsSAkKn8cAw+SzWG790g5Pt6neT4ThQ2n61qgt/1mOouUJYqWyngTmTzG8pN+V5+8cWh5QY3oLpmNEUtjjuk0BfLHFZJyDL4YMKi+Fg1RVOTakwtNiD9eLigkby1KmsNXlQe9EXoOXcU4yGmR3OIYubgclShZsF3Ywkd8x36l1aSQzwTF5HJdteJCftjuWddk0q70+E2H7/CwJZxKRLbuKTqXGZhpMMi7hPu5uI3Oc/8o6OEH0ITMrB43Om0xbEpFJRg39WPgAYTOrfnfT4q0VPj1O2TPKM24n2XzBFJlMut/XGaaUCltSSkoqyJuIBscl0fe0uSjp2S/fH2TVugN7Ey7bC2dio78bCmUsLDy6pgdtLerZFyE1GaXjysCesrdTr9y6w2TRitkpsOPIgkw1Bkx3RhkIVD6zfY8WqRKYhe4hVNbrvtXyVJcmfX1t+PLd+OV3gEHLTDb6Kxe0GQQiHBgrVhaV6FWs6a1PxFu/CPjD91DVirRHTjhdDzckbKLMkLuPBtUGKeH58595Oz7MLvS2r2qn/zAAG+1dSpARyfnnCNt2BBZowJD5QYjaUMlWacBDNW9K+J4qlLuCLzMYJXkuQNcKHVwXT1s7HlzKT6C9LSc9t4iu7IiuvzqqBFWZY5wMdnXAmSlgQPWdpyds4KJlPEiamW7JCA/b5Rll0GBceA2mJBkcA/9IRS8LynZcwqZbCEtQqqhaFMNC40fYOjriW9NS0oXh6iUP7HdhehFsO7sYziML5agCr0XYr+dbaXG/OMif5KOWjTpH9FEd+jTIFZ+/d++qvs88n68PeSQBKVxmwA3Cl7M7YEAyV8KT/YhPyc/lNkqZELMrjXi6Bzay9+SeqHauHWyS1nhvb9rA/wWFlxUEvhxATaXLxuG8ZgEpdst2ySLly8uGF8s=",
+      "promptEnc": "FpGlazn9qi5IdkSkoZoXFdeJDprQTUut3a3MdA+vy1342uNYRVKX9QNgoyTOmh+T+fd74ljmhli0NOKehj/nPjqF1hgJf+U81/RRpwYyRc9qss5wEqdens4ttdVrTpTfw7Bdk04gotxsO7gbUzNlyEYO/L1n4jboESxjUVi6JGs1+jPUCrzykuzHCEC0gW166XV9lYqN+F9AWN0ndFIXUPwJpWpks8hDcNiOGATZZUJZqFwsXOgHWBUG1sBs1SMXfTh0Ck9CJ/3+ctE/gGOngiQ4FKAv2n4ESGJiN1e8ZT2DuKCHByu+p7hCiw06A128oD0CCxkRU7ilkyOwfhNgLFJ3ybphnBqa8b7FVzdoIvy828G5EhxjLjip78SQCJRMx3Gj4m1K3Ta38KF98V6CNQqkWasGCfBAza7THLQH96tHgjzSCp7q78sWlUg9SEJUDBVUa/zvXNeJT0ZYjTZzSHVN2ChOFwIUfScMpwnu9FFLy/j0fvy2mXfhAoDxyrfZsQnfjq2+WRqWbk4nyXrZ0EMjIKVq4cS/6dmwg9OLsrkhA2zW03JGK8aIf8fUR95HUI7KPQCd4UfZRyh7tmcj4f0hI0XqzGaocsmvZPos20RaVJrJPOT/E/y7Kcp3Dcjo53Pq+sHZUDt1v05ZNU5phUDCMacWEtmnGJO/+UJ5RY5YL7liAbqXfHtyXAV2qL7yF8vDMPsbNdyzfXGqA9VwFgkj+32Mz9O5n+/MhdxBu8TjuphPLPbjXAe5Owr4BOabrD9xE2vzSX+DZzQf+R0ejBXshHLZMbK3KczekZWEeiuM4s4sv/7Cdf9xiZgOrnD6RP2w9W0p/s3lWuZnN6NQcIurnITHtRwstVLO839fZcoVLhrFfsMb4fpSelj9P+L9KKzAS35I5zkDoTaWtWg4BQE8aisad4bwsTnvHLAXgOiHOsCdKK/QOkpWD7wi8UfnCcxs7nPXtrK+bu+J/24FE4WqGSosdbLtgLifm2dvCad3+9zK4tDTx2fQMGbwEKfZ364TvtXK/hmdQk8rQhDZzPje7f/ATkA=",
       "tracks": [
         {
           "title": "Gap Tooth Smile",
@@ -76,8 +82,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
