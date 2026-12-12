@@ -471,9 +471,15 @@ window.ROSTER_DATA = {
           "kind": "성가심",
           "label": "까다로운 해충",
           "text": "주는 건 뭐든 받아 가면서 고맙다는 말도 답례도 하지 않는다. 친절을 베풀어 빚을 지우는 로런스의 수법이 전혀 통하지 않는 상대다. 겉으로는 다정하게 챙겨 주지만 속으로는 아직 마땅한 덫을 찾지 못한 해충 취급이다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "기타",
+          "label": "공짜 손님",
+          "text": "시끄럽고 허영심도 많으나 조종 실력만큼은 나무랄 데가 없다. 세상이 자신에게 친절한 것을 당연하게 여기는 인간이라 다루기도 어렵지 않다. 다만 호의를 베풀어 봐야 요란한 감사 인사 외에는 돌아오는 것이 없다는 점이 못마땅하다. 그럼에도 여전히 웃는 얼굴로 보의 부탁을 들어준다."
         }
       ],
-      "promptEnc": "hGiJs4+8pdxPApoOs72S64cXQvU+uYOpyoaMvYXxBrrh8CsBDywRIqDGe6AJWfybmk0W/LQ50BQnC7QNeyvZGOXFRvdGPjG46/kly+hH76LlKQVoJ+KMUpuzxwGPDlpFyj0cBbnCNC49W6eY31Z+QRBeH0MOofpUWm4cqgxnJQxO37HMc6CYXuMI/no0xsiTTYrHWHHHposK5gDNF2UjrCrHl0GuKrservI+UDFn246ilubn9ZD8PJ/kMOvNHMSncuqQDj4i08U9NkHpPLd3JwvLD5sjjdd+DmKvlsVTwz1579C2jHFHtRCS/dTjZCqpqw9I1D+fTQc5mnsogQR4ZzNsZIdditqVt+QVfjB9foDCt35J2bjkFzdJDSbYZ7/St0O2gTrdSBQPzPxCvMDq7i6gasxW9OZ0s5BtaoX3aKFImpE5EZZPvRfU9ZTvS8Vq/QqWaBmHO601WOD/kN6dod6BnDXdbgwQUU1FLMtS2we+kxIGcfpztSIZSVqJe1ePRDQPNVjxZGP4If+DrQ+M3zfBTEMp+UiObBIoyK05ov7A690nhDgMkdKtk5S5Nqaj8DEoZKT9pvbtCt3u4HumgAwt9R7OxNWf0Y32AeBL1eGsktdIsxaaaR6gG3KpSKYQRGwiGyukReSNa+5Ew3jErzYUl/Up93pnahQSE23LWVZVtjHO8aWdHm4NFebDCt3ZYj4vjKoCdrzbUWTWo96l3OTkF85ziFFfxFz3+d5rqSW8CvmlNbGROiIGPmI5yVV1vAbpYnn3l6kwCS1Zrz5QIO4lFcWliVhWY7wEqynkBIxb655iTM6/tXDwCr09x1SBFEVBn36aeS8s/8bNGiqmvbvP",
+      "promptEnc": "36+feDB+Jx+BbuN4osoVgDh1htpDuE1wnpwc2PUklZ2lQ899G1zeO+1KTSSTLQ6a1N6+IKNxZw1HWOpZFHdJ3J0GCakzxZtuZPPHexs0vAxoAl1QQbnY7NK+FjuTGvCj9pb/DdjGAx91O3nA4yUvLN9yZrYTmf6TS4eGCS0TObgLxpV+B12yFA4joA2ADnGQPIef7EB9+3iLX20icDMKHxtJ6+Hzi6O8LAN7cEiekFHnhsWnIeo8mYrsm5Q22Eh4jnkdVF5aLcZk32Th6UDz3wmvc0FH7pwfaBb3f9wxPnAqUYJttttYSaErda2xr4wYjHnreaRNWJfRY6+6UJ9rjXsUPaBpbjkWKVRsqIEZOQokgBJTBZiS09DyGvWyQm+YWabsFLHRlYAQ3ZKL5DJNsWEEKo+5/inM26FlItdIIGcJ9Lk7HYmwggEGT21Z2hfrq8Q3+PpZgexlo/pTd/7SLRVfP7v0Im3hYMkDy7K5L2xuJuKsjXue6zuoTOTlwRsc57nlCmgGdEHl2qom058LCUCJoxivpeuRnCK+iLpvw6ZtyuHh4haxqzSJkj8W6FwIFV0SleBS825RzQofzFYTS2BQxMg2ohk2OyPxTVEgXWFToP5eGa5Fg/7hsJjn12yityJ3v0AMnbD2boGEqUiOb3IVF+IGuH0jJqPQHqizizSyco6H+OWw14J1lPvK6FGABeF/sznVlkOkWCDSyHY9IS1Ju0bvXykQG+j4QkPIfhMv4j4A/0fXLiu3kqFBgluaS7ji9l+j/k/6CMAO5D3XqTdDuw+98LhnQovvKkql+59gvrVpC0KkF7d7JAdZHXr7tTqbkverZnzVy4qTq43oez+8",
       "tracks": [
         {
           "title": "Red Right Hand",
@@ -488,8 +494,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
