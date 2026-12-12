@@ -306,9 +306,15 @@ window.ROSTER_DATA = {
           "kind": "성가심",
           "label": "웃는 뱀",
           "text": "사람을 싫어하고 성질이 더러운 건 둘 다 마찬가지지만, 로런스는 그걸 웃는 얼굴로 감춘다. 다정하게 굴수록 걷어차고 싶어 하며, 대놓고 뱀이라고 부른다. 약간의 동족혐오도 섞여 있다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "성가심",
+          "label": "시끄러운 운전수",
+          "text": "시끄럽고 허영심 많고 피곤한 놈. 보의 면전에서도 거리낌 없이 하는 말이다. 작전 중 결정권을 두고 실랑이를 벌이는 것도, 그 뻔뻔하게 웃는 낯짝도 질색이다. 그럼에도 철수할 때면 가장 먼저 테이퍼를 찾는다. 보 앞에서 그 사실을 인정하느니 남은 다리마저 잃는 편이 낫다."
         }
       ],
-      "promptEnc": "oHdjUSZtcR/b0soXoBUWVy/1whFkSgrtqfWkJfJtWLfKgIyLTL+DKJ43UpQmOH7KCc2Zbc/NBBgRSmLszpShzC0xmE0fLGripDpGOOI22aW+uYkShyn77FuuLbQ4hVz8LCNjW38ytZKiKc2zUKSX1GpTnAWjnBBJ6DlQh0PbDUfBDBqt2AekEAhZoRcajzlr4OZ1MapabXP3iEbVmHvGBmgQwBuL6kKYjwJX/PaT+P9yAZUJXv/pwMEnDD0LZkgyK8HLuwURXJSxJYZv4cBYDXrQPPSLP/RTDQi9Yt0BEPqgYGaPRJE1t1BwlagbWhM95IqwpuWkHVfWKaloMUCQfbnOnENAiHWNcnLEXeuGzMPEk1zUdORS7PQHMEw33Pi2Jj3geqq/qlciwIsvVtws8XNYgN/BZmT7tDSpYVyOMDGkgEWyJlG0U1sfY+9+OrqT1QqL8iLoxxdYy08Y4ApTDh5D0RkO/39wAXZ5MRc2Hj0a9XUlFJDaZ6zHGTLi0f6Iu+FL1xOOjy1orGglOcsmPhr50CzBMtI99yQsKZ6SWeQt4c5UMK8rKA==",
+      "promptEnc": "vlGj65BqMUfc5s65jrGaFEre4q5FEgAvjWs1qwV4he/wGgursPqR2irRwknScbV7aFK78rChVwL8GZsBfgV8PYDLuGS4xl02qII+utBrSDJIii4JpmiV3eODWX7DBuhYY3WhokbvxfCYjTFzxC2MoqkdiIiDnGP+Lo96pJuKJ7PJC7soSuZxq0MjF512cZw77n4QAA6EesmQGbc0irMTiLpjXB87Jfq8Tghd3x97/NwZlwZGdUQtaOBsqZ2w8Wz/woBTaewkI5nj8S8aXpvIHPwj/bIjIkX3bNIalH/gAwCoD6GaV7k+aD+WX0TFqk3TP4GQ1XZyNQT2GC2GnOhJY0vNkhTqtr1R/jTOsLZNxxNfGCe4NXvfmUoas/oKK8fFTKTBqqBo3mbsGklSZn3ALA8cVWr1GwsO3aXbhmiQducwUcBC5rzwD0N0cuV00YIXBgVX5zShngqhm/JxTtYpfplDGRormXdtQf5tU+BK1WGY6QeoQuAJ4kDM2UE8GPpWCmjYt7oENXGhE4pcnRY2Dc+qLizm2AHD37IjsIXYkGe0hp/WPjcjIA==",
       "tracks": [
         {
           "title": "Orion",
@@ -323,12 +329,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
+          "label": ""
         }
       ]
     },
