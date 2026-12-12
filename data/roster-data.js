@@ -137,9 +137,15 @@ window.ROSTER_DATA = {
           "kind": "동료",
           "label": "좋은 담배 친구",
           "text": "다른 모든 것과 마찬가지로 로런스의 친절도 느긋하게 받아들인다. 늘 먼저 라이터를 꺼내고, 아무리 저질인 농담에도 웃어 주고, 담배 연기에도 불평 한 번 없으니 나쁠 게 없다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "단짝",
+          "label": "친구야!",
+          "text": "보의 연애가 얼마나 오래갈지를 두고 내기를 건다. 연애에 실패할 때마다 그 이야기를 착실하게 기억해 두었다가 보가 한창 잘난 척할 때 꺼낸다. 미친놈처럼 헬기를 몰고, 내기에서 지는 꼴도 볼만하다. 함께 있으면 좀처럼 지루할 일이 없는 몇 안 되는 인간이지만 굳이 본인에게 알려 줄 생각은 없다."
         }
       ],
-      "promptEnc": "k0xdZ2aaiAoTFtF+Np8zI5UHlpCbKBW3cjIvsL4Utae79v7nHRo3V5eXAcERlN7N8b6XzNhgUi3Yi2Ej8Dr0g9LtgxHbuSyzjs1SZWdaAC8RJfU6WMBeUzN1kGVwa1Ekx9TWIqwl+oU0NmT5ewrHQI4aTmFc5S9HE6hbWxWJEfOWYIqK1DSZVrtSrzeNKveUegzXENuElLMummx2xQXsy1O0mhJUr8M2au4kJe6NXMndY9jJKw4cKWc7a5t04Lo8vFZypYBI+24xWdPNubP7bvZma2i9PnJA95wUHa/MeToCNyaY0JeGJWrzzg/45B3Z5MKRcEKs7ZzxAsqOwnvvv7LXk9vdhr8uOYuLUfPpCeIExmiMmYwDZNnaxCeHmWyULqGy9RdOa7ws+YPYJ37u8xF55yWSbuuQubMHyFEFdaHES0Fm9G90kNEZ+4IOFTnJ3NAWLoEBcAiFSzoTpkwYE4kLenQPRN9GhPCREdQ0BtTI2PB8YED3wfLKeoKKCWU1/iS1WDZ9moLIBF6WUwhtygcxQhxhlb6U8pSCIEXhwFmDpuwN8y55v1zMfZwAomHr6lL4iQaRa5VdJjFNspA3ObRUSxUGfyAUQ1qtvQ/LrZZg6edNBGsN69I/l4KKQnYP6cFK5A/Z+p+abdnSTewuogyPhRuYqQvCw1I0mH1Ik1ZcUizoo8x8Wp+GIYXHUrrVaW48SkaM1JqFo+C3ZWyDAQ1i4CISjkKA9Vxk7I3y3Bkh04vMIFAHMCEbh9lCAGMhjYPWEE+rVdi0gTMb+8JC2U11Bq+2tiodwMzsjUtj/4TqVuEkh5fDAQPH5jjO2z8=",
+      "promptEnc": "1wPO3EjnS2VO45Viz96gXsYUIFR8WGSzQpeKxSweNhdGWKjB3YittJUQVc/wH3RgOwVtAIl2jXrxSJMfiaemDn9orVcBmYQJud1ioXID6AIOcbqeupH9mgAQ9JRze9nh4T/Y24rNlcXqOzCXQXhlcmbOURRcTIIs5jDlrta084Broa+zQL+uUqG+LzfhbwOfFIdb6bCHqdp0e/eL77M8Dx2J3n2QuN6osADGCp6B8YbjzEvklZjtUVcRFOADgwO4v7ykUWFQiEjlzdsQP5+SON2hkgupDr4K0MG0WVhtIddBJYIu2t84eo7NS98TwkHGFrlGug+Lj5lytn9gORICVPYU2sE5iNESkX3vlv+WOW8940N/TfzZ6XzxXyClVM15lJegQiR9ZF28dHlQtBpiZRX6xjIxgXyO6TkEVg5yq2LcpAadiP7Oq8XBJ2Q+sNCrAAW0zchjfM0Cg5zZlaEKr3ZKFH+oZzrbp1M3BalNsSIRXIiWor72RSYU0gYa1gUzuahsnWy6EKBHdhw7zw77sotohioL9lHMUW4EvWFz4PG0R1AnbdQdQbJbPEnDlbw8tvTKSL/b3bPb/41hELSoQLBGfNwnXgkyc/681YPZDvzGSI6ysD/3lB07QCRT1RhkX1oiyX8m0kEGSzZyxTUjpA3B/0Ecu/n7XC/oO+088ropztbc56D7ECA8VYTVInGFidHE64Lpa1kKB23TmxIMr50TuNgyjFDbVwJBCF6rxKY8qCrXaHOGqgIbr2rQWIh+AucoWhAlySPXwDq5t3NuRVwJcRt5eo+IvM5+PQOc47UDOTZ3n4AdDkblXCiWed0=",
       "tracks": [
         {
           "title": "Dirty Deeds Done Dirt Cheap",
@@ -159,12 +165,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
+          "label": ""
         }
       ]
     },
