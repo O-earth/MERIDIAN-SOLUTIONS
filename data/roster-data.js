@@ -388,9 +388,15 @@ window.ROSTER_DATA = {
           "kind": "기타",
           "label": "잘 챙겨 주는 사람",
           "text": "간식이든 부품이든 부탁이든 로런스가 주는 건 뭐든 넙죽 받아 간다. 고맙다는 말은... 굳이? 다만 로런스의 웃음이 어딘지 모르게 무서워서, 받을 것만 얼른 챙기고 자리를 뜬다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "기타",
+          "label": "로지 나 줘",
+          "text": "시끄럽고 약 올리면 재미있는 소리까지 난다. 기지에서 가장 재미있는 기계인 로지를 조금 손봐 주었을 뿐인데 보가 왜 그렇게 화를 내는지는 모르겠다. 혼나면 다시는 안 그러겠다고 대답하고, 이튿날 밤이면 어김없이 격납고에 나타난다."
         }
       ],
-      "promptEnc": "VlRy+E635bJ3ZWipF7FtthGMJaapxy6LURt5BMYbdv3n/slsSxpEziYQrzci27lgukyj1z2JQ7yeRzT40YETkk0RH1x8eUwOLwuktEKAIXj0/2PsWSLeNe8nE2rWzhfK00n2wH8Y7zrY9LmsaY0NURoqPFx5R8ZAzi+w+oEwO7W4P3Fqu2XSxAjHycLXo0BNh6OK0MDAmOb4FcN4Mq3tH43HNsSV45CcWO68KSc2X4STvp2csTpO+LRhh45E/Z7RYpeyZHVjAIMCwk98vNvG99uOcRxrwvfsNc/BRr0+eU+5HFxzLAGkebVJN7NdVxVh04vD8f+yz0pkkzm8qCqd3IBgd9famTLwY3h6GHqWO+olJtqvYeUyqcVPDMpIqbzyoDMApCaHAwo+7vDRcKc2TJ/QPyQMf5rifHA/t2f3loNhIQSUuwb4sywxvHJm0f7TvCac29dCYpAOS2MoRXGV0oP9KSlFE34s8Q0qs0RD0eHqJXMi+vRFZJLkuSdmjPP/VNb45jfFRj5QHaVR/HpwSMN6FstwIImprsc5NZk6N7P8yfy/+H45FZ7hHJjeLtqMwPBg9OcF2D3kh8xiOkCqClRl2atP3xXDu5uvgaD+X+ed7or+/YYlR8WgZTfbRAH3DEduit77WU5sCsGPLsGwNeLaRhk7zdhucpzJTqXDk+thiSFaLXo8UZSjjMOvZm8nPQsDeRrRi56nhHJZY6PfEIr8Qgmhl2Sq7O2ESIaddbgsM0s2S65Nu7IVHdRGY0PllYu0AC5f/1HFQIs7MpjtIySVlLHDJ0EMRVlWQP4O0FvWsqYYSD0pOuMS3flb1oau+eHFq1C99XUduEznrtDTR+LSGzynqQ+r6dvIcdzVHE6JPDyQxP1iDJBPvu3i80BD1EbuXb7SnDd+QK2/cJW8Y5Roh0gtfUubmn38bqzcjd0vcSv2KV6ED48f816wXrNXb83moGmpBRZUFaC0DPYMC1ATg4agXQ6szOh8zsP/ena4IYqkQJzbgblBhLEmtT04eowtoDyAsMjakxqxVRP+S4dq7o3okaqY1q32w7Ts0FiqNHhzVx5V1Kvl3nIl43yGBZAruZpMLEzvrYp6LyXz/w06rE9IUOXXVg8sTMSveFO3V2PEte76xGEmldVm11tn2Z7LHHRanz2eTszATmP78sEDjK3VWmFvzEMJ4kk/ELtVVKPacfqic5NGj8x7YoaRqh9ts452nrvO/pAKtCtt/MoiA603xwTDknECM0OEzvAN1YlnZGg+b8GceGRuZZfy9o+6L/HDos0/u0mP854b70TW9YX3NTw=",
+      "promptEnc": "YqcfZxC0BATHIuAQyazuEuWeN20BA0QWCyXOTNA222wfkOFKOfzzVGPJqmrlD7+A1ZlQJ4d7ZB8wC15qpnUoh6fqzLJG5t6JA5Fng938DE087Nj/1jUVwQd1tlbzS+lisFWS1w8aQGEQ0eR7dFRpDl4VAsm9nNKWQTHyGbdLU+owB5gnTdMJ/nj0TEePXgki9E5njzOOitkzNh+VbAR8ear/LrD/i8USUMPXxQUz1rEyOis5jlM5oLnNZ9OwJ7sFtPOKPU+PXKcI3l+SNXQsCnZ5sRODsSauI3f8/pW6W5hfYe+W46bMuI82D7zNWrTHQw3ntPDIWEa17lNC+WfDmniwd6VFk1jtvaYUnSY0KwdCAUGzUnyx03hSmwrH4RnlXLvYZQrqkVkV3kWRBZ0rb/HYdAioInjQZu4HsneaGe+0ny6QIhTjy52UwVLLy76Y6MpM3tfrqrqaw+qvCz+xu4PvsF5FDTyiehQtFVCIQxVhDsIBn8wwgnjUTvoFKqTc+JgAwTCXAe5Fl66U/trJEZ95uWpuqEt3qOMm4xrV/zflxJTT3vgZfWpSJj/OXv3fQg4Y6hqFNjdHyCjDndGK2KsZC2+OeG+z+baIyu5JNhMORS4878RwBoy7deDA/AFjZ3boPmmiGRIXLBTt7RFrtQk1R1uXHufTy5S1Pwht8hUYNMtYuhLxeWRaSsoflOM3RZ/U7c/lxQjF0jgdRqlrTli7Eoakn3iFi038QkMlIvrlDXIhvX1q+7USPzIryrsCCMJB/CTdfLa09TGgLUy8GNms7n/Hk4sWY/9V0kknGQbWgr7fo5hRY9r/MTZwFfg8kGomCuiBZnWOP05mpWNnHSMfr52MJejtSO/fYOXPGBlRT7qTb7kfBwnpM/DJX6K+pSRnA8CCVYR+y85+nmI9BJL5zh7rLi2TQqEdPJEwatyDnzL2bcIwk4P0s77YA8OpmXAlwM1FEXTCXpbF278SFS9lcEU9AtYbQdD4JODafZlWC7SHdmIRM+Mhxc32r8Mpn2yl5GUO2q5faglTiiLJ4L9TAoKH7DEuJIG0a/HgQLDyL0rGL+2LbKDyQ+FlQhffdAbblXsAd0btSZ3wGnAqiBG9Ol9Uwr9IPGpiOyXe0C5ZKwXr2Cq1IQVC23DfS/Wl63OwdqUFUD8iSUgEppAu4Aomz+2TWF8hrlrqedLbtcu1IQnGSrvpn54NixxaYqF8Q118WqEk9xka5NMYY2S1FGX5V3qEBCDGb+dw4N2VtM2RYO4CdY5FHff+YPTMjo9dG8Ve1GdAQ7GedDAdxBytqvorJwKOy5Q=",
       "tracks": [
         {
           "title": "Lust for Life",
@@ -410,8 +416,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
