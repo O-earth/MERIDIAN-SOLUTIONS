@@ -467,24 +467,61 @@ window.ROSTER_DATA = {
       "callsign": "TAPIR",
       "name": "Boew",
       "nameKo": "",
-      "type": "인간",
+      "type": "개조인간",
       "position": "파일럿",
       "age": "31",
-      "height": "",
-      "birthday": "",
+      "height": "186",
+      "birthday": "8월 4일",
       "origin": "미국",
-      "tenure": "",
-      "intro": "",
-      "personality": "",
-      "history": "",
+      "tenure": "2년차",
+      "intro": "저 등신들 말고 진짜 남자를 만나야지, 안 그래?",
+      "personality": "보 휘태커는 어딜 가나 대접받는 데 익숙하다. 그럴 만도 한 것이 인물 좋고, 돈 잘 벌고, 입심도 좋다. 안타깝게도 본인이 그 사실을 누구보다 잘 알고 있다. 제멋대로에 얄미운 구석이 제법 있는데도 사람을 다루는 솜씨가 좋아 좀처럼 미움을 사지 않는다. 남 놀리는 재미로 살면서 정작 제 자존심에 흠집이 나는 일에는 썩 너그럽지 못하다. 생색내기를 좋아하지만 그만큼 베푸는 것도 많다. 좋은 것을 누리는 데 거리낌이 없고, 마음에 드는 것은 웬만하면 손에 넣고야 만다.\n\n연애에 있어서도 제법 화려한 전적을 자랑하는데, 정작 꿈꾸는 사랑은 지독하게 고전적이다. 그간 만나고 헤어진 사람이 수두룩하면서도 제 인생에는 기막힌 로맨스가 예정되어 있다고 믿는다. 근사한 집에서 한 사람과 평생 아침을 먹고, 시시콜콜한 일상을 나누며 살고 싶어 한다. 아직 만나지도 못한 자기 인생의 사랑을 벌써부터 사랑하고 있는 남자.",
+      "history": "보는 애리조나주 피닉스에서 자랐다. 어머니는 사랑에 빠질 때마다 이번에야말로 평생의 짝을 만났다고 믿었고, 결혼과 이혼을 여러 번 반복했다. 부모가 이혼했을 때 보는 어머니를 따라갔다. 어머니의 연애 상담을 해 주고, 새로운 남자친구를 소개받고, 헤어지고 나면 함께 욕을 했다. 재혼한 아버지의 가정에서도 환영받았으나 어디까지나 손님이었다. 그렇다고 어린 시절이 불행했다고 생각하지는 않는다. 어머니를 무척 좋아했고 지금도 그렇다. 사랑에 빠지는 법은 잘 배웠는데 사랑을 지속하는 법은 영 배우지 못한 모양이다.\n\n스물여섯 살, 민간 계약 조종사로 일하던 보는 다른 조종사들이 거절한 악천후 속 화물 운송에 나섰다가 추락했다. 기존의 치료법으로는 다시 비행하기 어려울 수 있다는 소견에 실험적인 신경 재건 수술을 받았다. 척추를 따라 이식된 인공 신경망이 손상 부위를 우회해 신호를 전달하는 방식으로, 기존의 신체 손상은 그대로 남아 있다. 자고 일어나면 등이 뻣뻣해 몸을 풀어 주어야 하며, 간혹 왼손이 뜻대로 움직이지 않는다. 통각도 둔한 편이라 출혈을 보고서야 부상을 알아차리는 경우가 있다. 정기적인 신경계 검진이 필수이며, 검사 결과에 따라 비행이 제한되기도 한다. 평소에도 제 실력을 의심받는 일은 썩 좋아하지 않는데, 비행 금지 처분을 받으면 유독 예민해진다.\n\n수술을 마치고 다시 민간 조종사로 일하던 보는 보수가 꽤 두둑한 구조 계약을 하나 맡았다. 막상 가 보니 전장이었으나 어쨌든 계약대로 사람들을 전부 구해 왔다. 기체는 엉망이 되었지만 메리디안은 그의 조종 실력을 높이 사 정식 채용을 제안했다. 보는 추락 사고를 그다지 끔찍한 기억으로 간직하고 있지 않다. 당시 이야기를 꺼내면 병원 밥이 어땠는지, 얼마나 빨리 조종석으로 돌아왔는지 신나게 떠들어 댄다. 죽을 뻔한 사고를 겪고도 좋아하는 일을 계속할 수 있게 되었고, 전보다 돈도 훨씬 잘 벌게 되었다. 보 휘태커는 제 인생에 꽤 만족하고 있다.",
       "status": "준비 중",
       "image": "tapir-mwwhl00r.jpg",
       "bgmTitle": "My Man on Willpower",
       "bgmArtist": "Sabrina Carpenter",
       "bgmUrl": "https://youtu.be/KbzNB2sRnVQ?si=L6GbP1I6OmeF7JKa",
-      "radio": "",
-      "relations": [],
-      "promptEnc": "eXDYANr2gD71RwMunzUojxBWGKLcIQaZe5YYw4/4XrNucbys6d2+ymcNnYpE14vUe/7mhOK215lCQajFwlb5x9uy0cK8ZqliYGo28YWqGn7iF9zNTIiwD7rppUxbLFQ9qThM1h4cZQdQt6tRLIOJQ+32iJ1Q+7T/f0fc3UknB1UtzEBf2N7OmxCAB5N5VCIhoibnaGtk6UOeGx3NPTPJRT3v9SUiD079dVpNzTanayWcc4r4NLatfAcCnMSq1MN3AK1/ZsMrRDwEWodmK6Kdp6WU+Ei1TH+Eh2I7X5JZ1VmEwXBl1P6Lta/EMzTmnpgat9j9VEa9bzDbT9sbnpN2Sa7Yt01Vt23icGxuUZ5Oe5m55NFUWxfgNJcqnPiR64bppWCDsBOYVva3xwH2TGiPx2MeXPo02rGtZmjBqdmz3q5VUWY0os2GVewFhoR90isGigHpvNCGHAuNEmelMA0ZO86IVrBvzIB+/cVghDBU37BUQMOOrs8VjicM+PhgS/lGCw3tC/GonMTVuu9V2h9/nE7n3C1t6Yx4iWeO+/jHkxWqBQDyNipaAun/gUz9X28sjS18eZOIh1kSgXfEQO1swsKbcenEoq3PGY0592ULYEoilC00Zy+t9E0dKdPg4zjoI9l5cT2a6VUwkZi6A9/r/jyIz7bL9Y04OHGYCZqAslK77oDvF+C3d6Cgvm8RFV9h71YEpT+laMKaDxQ4D/RyOPZgVIENVTsEG+UC5LElogCW/meqF3Uowf/LHnpmeL7arupDbHS7HLt71S84DEpSGuL3zTVugTo5U362UYFCc7+Vpa1fR80wYlnD+siNKVBr17d9jckkpeYlPCuI1TUKbE4+T74mjSCTLMJW3tbLJD8T08T6TR+pry0qIEK2tD/XDmql5SE8eBZ+BOjMZkP2w7PO/JCzp0IqpMUPgUk2/jNWhMvE9kNEPcDFvAmetz4QTuW8/oNgGAAox+mnI+3+ypuyAUHVrZnLi28VayzTy6o8oLbCe25YRj8E26ZPXdSndYoiiKzDW/HBmA5C2p4zMBdJGebkm9CV0TymBEKGpUA+BEO6SdmShyryiG3mndZOxOGYsgrtVP3lhxKZ2moofmaoaaXfdrw+8aRDmbISRMkGHOr0raWy9d2+G6+7++UTnFagJt0=",
+      "radio": "내가 왔어. 차 탈 사람?\n테이퍼 도착. 다들 대가리 숙여.\n30초 뒤 도착. 지금 연막 터뜨려.\n이 전쟁터 최고의 항공사지, 베이비.\n피격 중. 이제 로지도 열받았어.\n마지막 호출! 타든가 거기서 죽든가!\n착륙 완료. 내릴 때 조종사 팁 잊지 마.\n본부, 진정해. 다 태웠으니까.\n다들 숨은 쉬냐? 좋아. 술은 너희가 산다.\n내 기체 바닥에 피 흘리지 마.\n보인다, 허니. 꼼짝 말고 기다려.",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "단짝",
+          "label": "분위기 메이커 경쟁자?",
+          "text": "둘 다 시끄럽고 인기가 많아 휴게실에서 사람들의 관심을 두고 은근히 경쟁한다. 사람들이 자신보다 키노에게 쉽게 마음을 여는 것이 조금 못마땅하다. 물론 입 밖으로 인정할 일은 없다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "동료",
+          "label": "사고 동업자",
+          "text": "같이 술을 마시고 내기를 하고 사고를 치는 사이. 보가 제 사람으로 여기는 몇 안 되는 동료다. 재러가 무슨 짓을 벌이든 굳이 말리지 않는다. 내기에서 지면 웃으며 돈을 내주고는 그 자리에서 판돈을 두 배로 올려 재경기를 청한다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "챙김",
+          "label": "연애 특강 수강생",
+          "text": "칭찬이야 돈 드는 일도 아니니 후하게 해 줬더니 졸졸 따라다닌다. 귀찮긴 해도 싫지는 않다. 제 말을 곧이곧대로 믿는 마일로를 앉혀 놓고 연애 코치를 자처하며 온갖 엉터리 조언을 늘어놓는다"
+        },
+        {
+          "to": "OCELOT",
+          "kind": "동료",
+          "label": "지휘권 다툼",
+          "text": "지상에서는 데즈가, 기체에 오르면 보가 결정권을 쥐고 있어 작전마다 의견이 부딪친다. 데즈가 자신을 못 견뎌 한다는 사실을 알고 일부러 더 살갑게 군다. 정작 일이 틀어지면 누구보다 먼저 테이퍼를 찾는 것도 데즈인지라 두고두고 생색을 낸다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "성가심",
+          "label": "로지 도둑",
+          "text": "로지에 이상한 물건을 붙여 놓거나 멀쩡한 부품을 뜯어 가는 왓싯 때문에 격납고 출입 금지를 몇 번이나 거론했다. 왓싯이 격납고에 다녀갔다는 소리를 들으면 로지부터 살핀다. 노는 데에는 제법 죽이 잘 맞아서, 왓싯이 파티를 열면 초대하지 않아도 좋은 술을 들고 나타나 주인공 행세를 한다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "동료",
+          "label": "말 잘 통하는 놈",
+          "text": "예의 바르고 머리도 좋은 데다 부탁까지 곧잘 들어주는 괜찮은 녀석. 로런스가 자신을 경멸하리라고는 꿈에도 생각하지 못한다. 호의를 받는 데 익숙한 보인지라 고맙다는 인사는 요란하게도 하지만 딱히 보답할 생각까지는 하지 않는다."
+        }
+      ],
+      "promptEnc": "e+lE1zoA/Z3nW9BrdOuCzGInu2SIf257Z6x7sFSGCk206YdJVtlRav1JQQdvtTYDWnU7kybsA49fOO7bH9u50wEegG5LGcvkg8R2jb1xY/dYB21ixh1i0+8HAyN/Qx0qGtv+ys4Qn36AVxLBVJKxaCNA6Rdyr95qATQgdHcUf+0b80ic+f8QeC6POtpk3zdi1UVCpfNf4VnQQErOdGiJvsECJzGfMfd0X6OZ7CcxIKQpu1yiIgewTp+k/xUiI7d2VgQihaZyBzVyYmEFBq9BmaQW6xTRV4pZgf5xPKsg3ITOSXFvJGP8XgkfVgSKIGIfZM2LDigJRcFQiN4VZH7yVe3xG34gzNNHRaWvuuXk1t9bo7xg4r32PXoPJ/3TeLeUHOPjTbEmIkE/uzmgTu07J9d4p+b5GFakhg3+kZVtE8TlyU273nwpu/46K1YLrdWPWRw/0e60qQRuRS88uIXmVHJPumjBLJKRTlCnXj9wlI4jbmVKnqb8rilBuiUDpR+rpsyvTBloyLCpuKuqgfVt+uZttktkOGNCQtPuEiqaGwqpFsfG9jHt2JB/wwo5WIUIbzk3Z1+kmHRMbgEqCgIQ7VJGaWlqvjLE4ty1DYVjEyjt3rmC0WzAWh7rjeW05XY4aNZ+ZXp565V8lGFfcnYUIZvPHZqn/H7P9qflFa0p7Jgd6InSMikSbebY10KxocBoNE4ajH/qcYY9KWjl2D8WvQaxSQxHzOIgIePi4Fj/mVN/sXArwhEogX5gkVq7q/TGUdVYgFswmsD5n34ItrsfIoaizJdlZ/6a650IU8osXQv0Z2+beKZC5E7DOP/pciEP2Fh9wOLGgl+h5rPp+7NxR6Mbc9YUMAolsrRVRMQJYBjkvDWYm2yZkKPZ/WeHsGQsvqh3xWoR806u16KtZkxBAnMirH64GU42OCccWa6Otdv6OZ8wZFRTQNysMY0LZ2njXfwA38cedHgKrZ9MsNR1",
       "tracks": [
         {
           "title": "My Man on Willpower",
@@ -497,7 +534,12 @@ window.ROSTER_DATA = {
           "url": "https://youtu.be/ebk15gYi8Dg?si=khFkKrXx1z9At4mb"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
+        }
+      ]
     },
     {
       "callsign": "POSSUM",
