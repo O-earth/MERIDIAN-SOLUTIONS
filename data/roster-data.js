@@ -766,6 +766,28 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "우비",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/25606u2i6235.webp",
+            "gallery/0k5t1m2a6p02.webp",
+            "gallery/452y600l1v1a.webp",
+            "gallery/0q4f034p3x6v.webp",
+            "gallery/4o0r02583g3b.webp",
+            "gallery/6a5j462g2m0i.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "오메데또-!",
       "desc": "",
       "hidden": false,
