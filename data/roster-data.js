@@ -775,12 +775,13 @@ window.ROSTER_DATA = {
           "type": "slide",
           "cap": "",
           "imgs": [
-            "gallery/25606u2i6235.webp",
-            "gallery/0k5t1m2a6p02.webp",
-            "gallery/452y600l1v1a.webp",
-            "gallery/0q4f034p3x6v.webp",
-            "gallery/4o0r02583g3b.webp",
-            "gallery/6a5j462g2m0i.webp"
+            "gallery/0j62194l3z2x.webp",
+            "gallery/2f511r6s261w.webp",
+            "gallery/6q6x6z4g0u5i.webp",
+            "gallery/130v0s3y4s2f.webp",
+            "gallery/0v1k1y3t1r6y.webp",
+            "gallery/572v3h1q351o.webp",
+            "gallery/1x32225t290l.webp"
           ]
         }
       ],
@@ -791,6 +792,8 @@ window.ROSTER_DATA = {
       "t": "오메데또-!",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -801,9 +804,7 @@ window.ROSTER_DATA = {
             "gallery/6650571j640r.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "좀아포",
