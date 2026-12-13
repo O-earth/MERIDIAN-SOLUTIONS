@@ -766,6 +766,23 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "인질?",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/2m304s6x3l6y.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "WHITE X-MAS",
       "desc": "",
       "hidden": false,
