@@ -766,6 +766,28 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "어엿한 군인",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/5g0r5n4y3b5w.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4y3w261l236h.webp",
+            "gallery/3g65160k1m0x.webp",
+            "gallery/3r0i6o3h2g0x.webp",
+            "gallery/5g0r5n4y3b5w.webp",
+            "gallery/5i6p6o0w5y2l.webp",
+            "gallery/2t281o6i5947.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "인질?",
       "desc": "",
       "hidden": false,
