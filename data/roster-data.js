@@ -766,6 +766,25 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "사랑인가봐",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/2d4r5z163n1x.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/183v2l0b4e0c.webp",
+            "gallery/320n252z282x.webp",
+            "gallery/2d4r5z163n1x.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "어엿한 군인",
       "desc": "",
       "hidden": false,
