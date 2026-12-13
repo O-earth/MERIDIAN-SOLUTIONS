@@ -766,6 +766,28 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "WHITE X-MAS",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/0m3j571i3u5q.webp",
+            "gallery/5e1j5l5m4n5f.webp",
+            "gallery/2v2x121t6e63.webp",
+            "gallery/4b0h6b6c2u63.webp",
+            "gallery/481a4w0y106w.webp",
+            "gallery/3857110q2m36.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "GATCHA!",
       "desc": "",
       "hidden": false,
