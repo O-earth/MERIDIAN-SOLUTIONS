@@ -766,6 +766,64 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "GATCHA!",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/1m5i202y5l25.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/655f1p04576d.webp",
+            "gallery/0e0i396x3k0i.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/1l1v511z3n3h.webp",
+            "gallery/6w6t544n5u1n.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/2s5m41346m1d.webp",
+            "gallery/1m5i202y5l25.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/583q4y2q5r2b.webp",
+            "gallery/6n581n0y3j6h.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/5t1j332t7368.webp",
+            "gallery/4h6f4p0w0o70.webp"
+          ]
+        },
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/296x6836613q.webp",
+            "gallery/5f3u68113267.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "우비",
       "desc": "",
       "hidden": false,
