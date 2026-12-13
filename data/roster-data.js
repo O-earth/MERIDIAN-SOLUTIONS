@@ -1510,7 +1510,7 @@ window.ROSTER_DATA = {
       "t": "n0K 🎉",
       "desc": "",
       "hidden": false,
-      "pin": false,
+      "pin": true,
       "cw": "",
       "cover": "gallery/5k640i32402f.webp",
       "blocks": [
