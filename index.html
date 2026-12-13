@@ -2259,24 +2259,49 @@ async function clean(f){ const bm = await createImageBitmap(f, { imageOrientatio
  let blob = await new Promise(r => c.toBlob(r, "image/webp", .9));
  if(!blob || blob.type !== "image/webp") blob = await new Promise(r => c.toBlob(r, "image/jpeg", .9));
  return blob; }
+/* GIF: 다시 그리면 움직임이 사라지므로 원본 그대로 두고, 그림이 아닌 부가 블록(주석·XMP·색 프로필 등)만 빼고 다시 엮음.
+   남기는 것: 헤더·팔레트·프레임·프레임 지연 정보·반복 재생(NETSCAPE) 정보 */
+const GIF_MAX = 5 * 1024 * 1024;
+async function cleanGif(f){
+ const b = new Uint8Array(await f.arrayBuffer()), out = [];
+ const sig = String.fromCharCode(...b.subarray(0, 6)); if(sig !== "GIF87a" && sig !== "GIF89a") throw new Error("형식");
+ let i = 13; const flags = b[10]; if(flags & 0x80) i += 3 * (1 << ((flags & 7) + 1));
+ out.push(b.subarray(0, i));
+ const subs = j => { while(j < b.length && b[j]) j += b[j] + 1; return j + 1; };
+ while(i < b.length){
+  const t = b[i];
+  if(t === 0x3B){ out.push(new Uint8Array([0x3B])); break; }
+  if(t === 0x2C){ let j = i + 10; const lf = b[i + 9]; if(lf & 0x80) j += 3 * (1 << ((lf & 7) + 1)); j = subs(j + 1); out.push(b.subarray(i, j)); i = j; continue; }
+  if(t === 0x21){ const lab = b[i + 1], j = subs(i + 2);
+   if(lab === 0xF9) out.push(b.subarray(i, j));
+   else if(lab === 0xFF){ const id = String.fromCharCode(...b.subarray(i + 3, i + 14)); if(id === "NETSCAPE2.0" || id === "ANIMEXTS1.0") out.push(b.subarray(i, j)); }
+   i = j; continue; }
+  throw new Error("형식");
+ }
+ if(out[out.length - 1][0] !== 0x3B || out[out.length - 1].length !== 1) out.push(new Uint8Array([0x3B]));
+ const blob = new Blob(out, { type:"image/gif" });
+ if(blob.size > GIF_MAX) throw new Error("용량");
+ return blob;
+}
 const blobB64 = b => new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = rej; fr.readAsDataURL(b); });
 function galCanSave(){ if(CFG.preview || store.get(TOKEN_KEY)) return true; toast("저장소가 연결되지 않았습니다 — STAFF MODE의 '저장소 연결'을 먼저 해 주세요"); return false; }
 let uploading = 0;
 function upStatus(m){ $("#gx-upst").textContent = m || ""; $("#gx-edSave").disabled = uploading > 0; }
 $("#gx-fileIn").onchange = async e => {
  const t = upTarget, files = [...e.target.files], blk = E && E.blocks[t]; if(!blk) return;
- uploading++; let n = 0, bad = 0;
+ uploading++; let n = 0, bad = 0, big = 0;
  for(const f of files){
   upStatus(`사진 올리는 중… ${n + 1} / ${files.length}`);
   try{
-   const blob = await clean(f), url = await blobB64(blob), ext = blob.type === "image/webp" ? "webp" : "jpg";
+   const isGif = f.type === "image/gif" || /\.gif$/i.test(f.name);
+   const blob = isGif ? await cleanGif(f) : await clean(f), url = await blobB64(blob), ext = isGif ? "gif" : blob.type === "image/webp" ? "webp" : "jpg";
    const name = "gallery/" + [...crypto.getRandomValues(new Uint8Array(8))].map(x => x.toString(36).padStart(2,"0")).join("").slice(0, 12) + "." + ext;
    if(CFG.preview){ blk.imgs.push(url); }
    else { await ghPut("images/" + name, url.split(",")[1], "갤러리 사진 업로드"); LOCALIMG[name] = URL.createObjectURL(blob); blk.imgs.push(name); }
    n++; if(E) renderEd();
-  }catch(err){ bad++; }
+  }catch(err){ if(err && err.message === "용량") big++; else bad++; }
  }
- uploading--; upStatus(bad ? `${bad}장을 올리지 못했습니다 (용량·형식 확인)` : ""); if(E) renderEd();
+ uploading--; upStatus([big ? `GIF ${big}개는 5MB를 넘어서 올리지 못했습니다` : "", bad ? `${bad}장을 올리지 못했습니다 (형식 확인)` : ""].filter(Boolean).join(" · ")); if(E) renderEd();
 };
 async function galSave(msg){
  const backup = JSON.stringify(DATA);
