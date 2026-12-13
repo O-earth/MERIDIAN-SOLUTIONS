@@ -769,7 +769,9 @@ window.ROSTER_DATA = {
       "t": "GATCHA!",
       "desc": "",
       "hidden": false,
-      "cover": "gallery/1m5i202y5l25.webp",
+      "pin": false,
+      "cw": "",
+      "cover": "gallery/5t1j332t7368.webp",
       "blocks": [
         {
           "type": "slide",
@@ -819,14 +821,14 @@ window.ROSTER_DATA = {
             "gallery/5f3u68113267.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "우비",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -842,9 +844,7 @@ window.ROSTER_DATA = {
             "gallery/1x32225t290l.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "오메데또-!",
