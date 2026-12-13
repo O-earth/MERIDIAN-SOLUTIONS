@@ -1520,14 +1520,16 @@ window.ROSTER_DATA = {
           "imgs": [
             "gallery/7336435h1e6w.webp",
             "gallery/0x1j270n1k2e.webp",
-            "gallery/5k640i32402f.webp"
+            "gallery/5k640i32402f.webp",
+            "gallery/6p593j121o5w.webp"
           ]
         },
         {
           "type": "slide",
           "cap": "20K",
           "imgs": [
-            "gallery/4s2v3y0e706k.webp"
+            "gallery/4s2v3y0e706k.webp",
+            "gallery/4n004a5d323n.webp"
           ]
         }
       ]
