@@ -1512,7 +1512,7 @@ window.ROSTER_DATA = {
       "hidden": false,
       "pin": true,
       "cw": "",
-      "cover": "gallery/5k640i32402f.webp",
+      "cover": "gallery/6p593j121o5w.webp",
       "blocks": [
         {
           "type": "slide",
