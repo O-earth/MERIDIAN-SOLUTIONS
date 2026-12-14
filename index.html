@@ -403,7 +403,7 @@ body.zap .mg{animation:zap .18s steps(2) 1}
 .wt-wrap{transition:translate .38s cubic-bezier(.3,.8,.3,1)}
 .wt-wrap.folded{pointer-events:none}
 .wt-wrap.folded > *{pointer-events:none}
-.wt-fold{position:fixed;z-index:16;right:0;top:0;width:24px;height:66px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border:1px solid #31543B;border-right:0;background:#060B07;color:#00FF5A;font:800 13px/1 Consolas,monospace;letter-spacing:-.12em;cursor:pointer;box-shadow:-6px 6px 18px rgba(0,0,0,.55);transition:right .38s cubic-bezier(.3,.8,.3,1),background .15s,border-color .15s}
+.wt-fold{position:fixed;z-index:16;right:0;top:0;width:24px;height:58px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border:1px solid #31543B;border-right:0;background:#060B07;color:#00FF5A;font:800 13px/1 Consolas,monospace;letter-spacing:-.12em;cursor:pointer;box-shadow:-6px 6px 18px rgba(0,0,0,.55);transition:right .38s cubic-bezier(.3,.8,.3,1),background .15s,border-color .15s}
 .wt-fold:hover{background:#0B2412;border-color:#00FF5A}
 .wt-fold[hidden]{display:none}
 .wt-fold i{display:block;width:5px;height:5px;background:#1E3524;box-shadow:0 0 0 1px #31543B}
@@ -1950,7 +1950,7 @@ function placeFold(){
   if(!wrap || !btn || wrap.hidden) return;
   const r = wt.getBoundingClientRect(), shift = parseFloat(getComputedStyle(wrap).translate) || 0;
   const left = r.left - shift, top = r.top, h = r.height;
-  btn.style.top = Math.round(top + h * .42 - 33) + "px";
+  btn.style.top = Math.round(top + h - btn.offsetHeight - Math.max(6, h * .04)) + "px";
   if(wtFolded){
     wrap.style.translate = Math.ceil(innerWidth - left + 6) + "px 0";
     btn.style.right = "0px";
