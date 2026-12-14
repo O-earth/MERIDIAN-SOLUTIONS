@@ -168,7 +168,7 @@ footer .staff:hover{opacity:1}
 .fl input:focus,.fl textarea:focus,.fl select:focus,.ed-link input:focus{outline:1px solid #00FF5A;outline-offset:-1px}
 .fl select option{background:#080D09}
 .ed{display:grid;grid-template-columns:200px 1fr;gap:20px}
-.ed-img{display:flex;flex-direction:column;gap:8px}
+.ed-img{display:flex;flex-direction:column;gap:8px;align-self:start;position:sticky;top:0}
 .ed-th{aspect-ratio:832/1216;background:#0B130D;border:1px solid #263A2D;display:flex;align-items:center;justify-content:center;overflow:hidden;font:800 10px Consolas,monospace;color:#45614C;letter-spacing:.12em}
 .ed-th img{width:100%;height:100%;object-fit:cover}
 .navlink.file{text-align:center}
@@ -178,7 +178,7 @@ footer .staff:hover{opacity:1}
 .ed-none{font-size:12px;color:#45614C;margin-bottom:8px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#00FF5A;color:#031008;padding:9px 16px;font:800 11px/1.4 Consolas,monospace;letter-spacing:.06em;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
 .toast.on{opacity:1}
-@media(max-width:700px){ .ed{grid-template-columns:1fr} .ed-img{max-width:220px} .ed-row,.ed-row.three{grid-template-columns:1fr 1fr} }
+@media(max-width:700px){ .ed{grid-template-columns:1fr} .ed-img{max-width:220px;position:static} .ed-row,.ed-row.three{grid-template-columns:1fr 1fr} }
 
 /* ---------- static / glitch fx ---------- */
 .fx-scan{position:fixed;inset:0;pointer-events:none;z-index:50;
@@ -494,6 +494,36 @@ body.zap .mg{animation:zap .18s steps(2) 1}
 .cdx.playing .n::after{content:"  ● NOW PLAYING";color:#ff7a5a}
 
 /* profile track */
+.pf-kit{display:flex;flex-direction:column;gap:22px;padding:8px 18px 24px}
+.chipc{display:block;align-self:flex-start;width:170px;margin:6px 0 4px;padding:0;border:0;background:#FFFFFF;color:#111;font:inherit;text-align:left;cursor:pointer;box-shadow:0 14px 26px rgba(0,0,0,.55);transition:transform .2s ease}
+.chipc:hover{transform:translateY(-3px)}
+.chipc .cc{display:block;height:178px}
+.chipc .cl{display:block;padding:11px 12px 13px}
+.chipc .cl b{display:block;font:900 15px/1 Arial,Helvetica,sans-serif;letter-spacing:-.03em;color:#111}
+.chipc .cl b sup{font-size:7px;vertical-align:top;margin-left:1px}
+.chipc .cl i{display:block;margin-top:9px;font:700 12px/1.25 Arial,Helvetica,sans-serif;font-style:normal;letter-spacing:.01em;color:#111}
+.chipc .cl em{display:block;font:400 12px/1.3 Arial,Helvetica,sans-serif;font-style:normal;color:#111;word-break:keep-all}
+.chipc .cp{display:block;position:absolute;left:0;right:0;top:-24px;text-align:center;font:800 9px/1 Consolas,monospace;letter-spacing:.14em;color:#00FF5A;opacity:0;transition:opacity .15s}
+.chipc{position:relative}.chipc:hover .cp,.chipc.ok .cp{opacity:1}
+@media(max-width:640px){
+  .pf-kit{padding:4px 18px 20px}
+  .chipc{display:flex;width:100%;max-width:340px;margin:0;box-shadow:0 8px 18px rgba(0,0,0,.45)}
+  .chipc:hover{transform:none}
+  .chipc .cc{flex:0 0 92px;height:auto;min-height:84px}
+  .chipc .cl{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:12px 14px}
+  .chipc .cl i{margin-top:8px}
+  .chipc .cp{display:none}
+}
+.ed-col{display:grid;grid-template-columns:40px 110px 1fr auto auto;gap:6px;margin-bottom:6px;align-items:center}
+.ed-colhint{min-height:18px;margin:0 0 10px;font-size:12px;color:#97AC9B}
+.ed-th.picking{cursor:crosshair;outline:2px solid #00FF5A;outline-offset:2px;touch-action:none}
+.ed-th.picking img{cursor:crosshair}
+#edPick.on{background:#00FF5A;color:#031008;border-color:#00FF5A}
+.ed-col input[type=color]{width:40px;height:39px;padding:2px;border:1px solid #31543B;background:#031008;cursor:pointer}
+.ed-col input:not([type=color]){font:400 13.5px/1.6 Pretendard,'Apple SD Gothic Neo',sans-serif;color:#EDF4EE;background:#080D09;border:1px solid #31543B;padding:8px 10px;width:100%;min-width:0}
+.ed-col [data-k=color]{font-family:Consolas,monospace;letter-spacing:.04em}
+.ed-col input:focus{outline:1px solid #00FF5A;outline-offset:-1px}
+@media(max-width:620px){ .ed-col{grid-template-columns:40px 1fr auto auto} .ed-col [data-k=colorName]{grid-column:1/-1;grid-row:2} }
 .pf-track{display:flex;gap:16px;align-items:center;border:1px solid #263A2D;background:#060B07;padding:12px 14px}
 .pf-track .cdx{flex:0 0 150px;gap:0}
 .pf-track .meta2{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
@@ -1093,7 +1123,7 @@ const CFG = Object.assign({ adminId:"", passHash:"", repo:"", branch:"main", pre
 const PREVIEW_KEY = "mng-roster-preview";
 const TOKEN_KEY = "mng-roster-token";
 const ADMIN_KEY = "mng-roster-admin";
-const FIELDS = ["callsign","name","nameKo","type","position","age","height","birthday","origin","tenure","intro","personality","history","status","image","bgmTitle","bgmArtist","bgmUrl","radio"];
+const FIELDS = ["callsign","name","nameKo","type","position","age","height","birthday","origin","tenure","intro","personality","history","status","image","bgmTitle","bgmArtist","bgmUrl","radio","color","colorName"];
 
 const store = {
   get(k, s){ try{ return (s?sessionStorage:localStorage).getItem(k); }catch(e){ return null; } },
@@ -1101,6 +1131,11 @@ const store = {
   del(k, s){ try{ (s?sessionStorage:localStorage).removeItem(k); }catch(e){} },
 };
 
+function normHex(v){
+  let h = String(v || "").trim().replace(/^#/, "");
+  if(/^[0-9a-f]{3}$/i.test(h)) h = h.split("").map(x => x + x).join("");
+  return /^[0-9a-f]{6}$/i.test(h) ? "#" + h.toUpperCase() : "";
+}
 function normalize(d){
   d = JSON.parse(JSON.stringify(d || {}));
   d.typeOrder = Array.isArray(d.typeOrder) && d.typeOrder.length ? d.typeOrder : ["인외","반인간","개조인간","인간"];
@@ -1112,6 +1147,7 @@ function normalize(d){
   }));
   d.roster = (Array.isArray(d.roster) ? d.roster : []).map(r => {
     const o = {}; FIELDS.forEach(k => o[k] = r[k] == null ? "" : String(r[k]));
+    o.color = normHex(o.color);
     o.relations = (Array.isArray(r.relations) ? r.relations : []).filter(x => x && x.to).map(x => ({ to: String(x.to), kind: String(x.kind || ""), label: String(x.label || ""), text: String(x.text || "") }));
     o.promptEnc = r.promptEnc ? String(r.promptEnc) : "";
     o.tracks = (Array.isArray(r.tracks) ? r.tracks : []).map(t => ({ title: String((t && t.title) || ""), artist: String((t && t.artist) || ""), url: String((t && t.url) || "").trim() })).filter(t => t.title || t.url);
@@ -1798,7 +1834,7 @@ function rdPaint(){
 function syncPlaying(){
   const on = RD.on ? nowPlaying : null;
   document.querySelectorAll("[data-cd]").forEach(el => el.classList.toggle("playing", el.dataset.cd === on));
-  const b = document.querySelector("#pfPlay"); if(b) b.textContent = on && on === b.dataset.play ? "❚❚ PAUSE" : "▶ PLAY SIDE B";
+  document.querySelectorAll(".pfPlay").forEach(b => b.textContent = on && on === b.dataset.play ? "❚❚ PAUSE" : "▶ PLAY SIDE B");
 }
 /* CD 뒷면 — 트랙 목록 */
 let backOf = null;
@@ -1847,12 +1883,60 @@ function rdBind(){
   });
   $("#allBtn").onclick = () => { const L = rdList(); if(!L.length) return; RD.shuf = false; RD.mode = "all"; rdLoad(L[0].callsign, 0); };
 }
-function trackHTML(r, soon){
+function chipHTML(r){
+  if(!r.color) return "";
+  return `<button class="chipc" type="button" data-hex="${r.color}" title="${r.color} 복사"><span class="cp">CLICK TO COPY</span><span class="cc" style="background:${r.color}"></span><span class="cl"><b>MENAGERIE<sup>®</sup></b><i>${r.color}</i><em>${esc(r.colorName || r.callsign)}</em></span></button>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("[data-hex]"); if(!b) return;
+  const hex = b.dataset.hex;
+  const done = () => { toast(hex + " 복사했습니다"); b.classList.add("ok"); setTimeout(() => b.classList.remove("ok"), 900); };
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(hex).then(done, () => { if(fallbackCopy(hex)) done(); });
+  else if(fallbackCopy(hex)) done();
+});
+function fallbackCopy(t){ try{ const a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select(); const ok = document.execCommand("copy"); a.remove(); return ok; }catch(e){ return false; } }
+/* 편집 화면 사진에서 색 뽑기 */
+function setupColorPick(){
+  const btn = $("#edPick"), th = $("#edTh"), hint = $("#edColHint");
+  let on = false, cv = null, ctx = null, keep = "";
+  const setHex = h => { $("#edColH").value = h; $("#edColP").value = h.toLowerCase(); };
+  const stop = (msg) => { on = false; btn.classList.remove("on"); btn.textContent = "사진에서 뽑기"; th.classList.remove("picking"); hint.textContent = msg || ""; };
+  const prep = img => {
+    try{
+      cv = document.createElement("canvas"); cv.width = img.naturalWidth; cv.height = img.naturalHeight;
+      ctx = cv.getContext("2d", { willReadFrequently: true }); ctx.drawImage(img, 0, 0); ctx.getImageData(0, 0, 1, 1); return true;
+    }catch(e){ cv = ctx = null; return false; }
+  };
+  const at = (img, e) => {
+    const r = img.getBoundingClientRect(), nw = img.naturalWidth, nh = img.naturalHeight;
+    const sc = Math.max(r.width / nw, r.height / nh), ox = (r.width - nw * sc) / 2, oy = (r.height - nh * sc) / 2;
+    const x = Math.floor((e.clientX - r.left - ox) / sc), y = Math.floor((e.clientY - r.top - oy) / sc);
+    if(x < 0 || y < 0 || x >= nw || y >= nh) return "";
+    const d = ctx.getImageData(Math.max(0, x - 1), Math.max(0, y - 1), 3, 3).data; let R = 0, G = 0, B = 0, n = 0;
+    for(let i = 0; i < d.length; i += 4){ R += d[i]; G += d[i + 1]; B += d[i + 2]; n++; }
+    return "#" + [R, G, B].map(v => Math.round(v / n).toString(16).padStart(2, "0")).join("").toUpperCase();
+  };
+  btn.onclick = () => {
+    if(on){ setHex(keep); stop(); return; }
+    const img = th.querySelector("img");
+    if(!img){ hint.textContent = "먼저 사진을 넣어 주세요."; return; }
+    if(!img.complete || !prep(img)){ hint.textContent = "이 사진에서는 색을 뽑을 수 없습니다. 색 네모를 눌러 직접 골라 주세요."; return; }
+    on = true; keep = $("#edColH").value; btn.classList.add("on"); btn.textContent = "취소"; th.classList.add("picking");
+    hint.textContent = "왼쪽 사진 위에서 마우스를 움직이면 색이 바뀝니다. 마음에 드는 곳을 누르세요.";
+  };
+  th.onpointermove = e => { if(!on || !ctx) return; const img = th.querySelector("img"); const h = img && at(img, e); if(h) setHex(h); };
+  th.onclick = e => {
+    if(!on || !ctx) return; const img = th.querySelector("img"); const h = img && at(img, e);
+    if(h){ setHex(h); keep = h; stop(h + " 로 정했습니다."); }
+  };
+  th.onpointerleave = () => { if(on) setHex(keep); };
+}
+function trackHTML(r, soon, cls){
   if(!hasTrack(r) && !admin) return "";
-  if(soon) return `<div class="pf-track">${cdHTML(r)}<div class="meta2"><span class="k">THEME / 테마곡</span><span class="t">${redact(150)}</span>${redact(80)}</div></div>`;
-  return `<div class="pf-track">${cdHTML(r)}<div class="meta2"><span class="k">THEME / 테마곡</span>
+  if(soon) return `<div class="pf-track ${cls||""}">${cdHTML(r)}<div class="meta2"><span class="k">THEME / 테마곡</span><span class="t">${redact(150)}</span>${redact(80)}</div></div>`;
+  return `<div class="pf-track ${cls||""}">${cdHTML(r)}<div class="meta2"><span class="k">THEME / 테마곡</span>
     <span class="t">${r.bgmTitle?esc(r.bgmTitle):"NO TRACK"}</span><span class="a">${esc(r.bgmArtist||"")}${tracksOf(r).length > 1 ? ` · 외 ${tracksOf(r).length - 1}곡` : ""}</span>
-    ${r.bgmUrl?`<button class="navlink on" id="pfPlay" data-play="${esc(r.callsign)}">${nowPlaying===r.callsign&&RD.on?"❚❚ PAUSE":"▶ PLAY SIDE B"}</button>`:`<span class="a" style="color:#45614C">링크 없음</span>`}</div></div>`;
+    ${r.bgmUrl?`<button class="navlink on pfPlay" data-play="${esc(r.callsign)}">${nowPlaying===r.callsign&&RD.on?"❚❚ PAUSE":"▶ PLAY SIDE B"}</button>`:`<span class="a" style="color:#45614C">링크 없음</span>`}</div></div>`;
 }
 let view = "roster";
 function renderView(){
@@ -1904,6 +1988,7 @@ function openProfile(cs){
           <div class="pf-mhead"><div class="pf-cs">${esc(r.callsign)}</div><div class="pf-nm" style="margin-top:6px">${nm}</div></div>
           <div class="pf-img">${imgHTML(r, true)}${isLocked(r)?`<span class="stamp">CLASSIFIED</span>`:""}</div>
           <div class="rows">${rows.map(([k,v],i) => `<div class="row"><span>${k}</span><b>${soon ? redact(widths[i]) : dash(v)}</b></div>`).join("")}</div>
+          ${!soon && r.color ? `<div class="pf-kit">${chipHTML(r)}</div>` : ""}
         </div>
         <div class="pf-m">
           <div class="pf-cs">${esc(r.callsign)}</div>
@@ -2089,6 +2174,9 @@ function openEdit(index){
         ${field("intro","한 줄 소개",{area:true,rows:2})}
         ${field("personality","성격",{area:true,rows:4})}
         ${field("history","과거",{area:true,rows:4})}
+        <div class="fl">대표색 <em>하나만 정할 수 있습니다. 색을 고르거나 코드(#1F3BFF)를 넣으세요. 이름을 비우면 콜사인이 들어갑니다. 비워 두면 프로필에 안 나옵니다.</em></div>
+        <div class="ed-col"><input type="color" id="edColP" value="${esc((edit.r.color || "#00FF5A").toLowerCase())}" aria-label="색 고르기"><input data-k="color" id="edColH" value="${esc(edit.r.color)}" placeholder="#1F3BFF" spellcheck="false"><input data-k="colorName" value="${esc(edit.r.colorName)}" placeholder="색 이름 (선택) · 예: Kakapo Red"><button class="navlink" id="edPick" type="button" title="왼쪽 사진에서 색 뽑기">사진에서 뽑기</button><button class="navlink" id="edColX" type="button">빼기</button></div>
+        <div class="ed-colhint" id="edColHint"></div>
         <div class="fl">관계 <em>다른 대원과 어떤 사이인지 적으면 프로필에 얼굴과 함께 나옵니다. 누르면 그 대원 프로필로 넘어갑니다.</em></div>
         <div id="edRels"></div>
         <button class="navlink" id="edAddRel" type="button" style="margin-bottom:14px">+ 관계 추가</button>
@@ -2108,6 +2196,10 @@ function openEdit(index){
     <div class="dlg-f">${isNew ? "" : `<button class="navlink danger" id="edDel">삭제</button>`}<span class="sp"></span>
       <button class="navlink" data-close2>취소</button><button class="navlink on" id="edSave">저장</button></div>`, "wide");
   renderLinkRows(); renderRelRows(); renderPrSection(); renderTrkRows();
+  $("#edColP").oninput = () => { $("#edColH").value = $("#edColP").value.toUpperCase(); };
+  $("#edColH").oninput = () => { const h = normHex($("#edColH").value); if(h) $("#edColP").value = h.toLowerCase(); };
+  setupColorPick();
+  $("#edColX").onclick = () => { $("#edColH").value = ""; document.querySelector('#layer2 [data-k="colorName"]').value = ""; };
   $("#edAddTrk").onclick = () => { collectTrks(); edit.r.tracks.push({ title:"", artist:"", url:"" }); renderTrkRows(); };
   $("#edAddRel").onclick = () => { collectRels(); edit.r.relations.push({ to:"", text:"" }); renderRelRows(); };
   $("#edFile").onchange = async e => {
@@ -2143,6 +2235,7 @@ async function saveEdit(){
   const err = $("#edErr"), btn = $("#edSave");
   document.querySelectorAll("#layer2 [data-k]").forEach(el => edit.r[el.dataset.k] = el.value.trim());
   collectLinks(); collectRels(); collectPrs(); collectTrks();
+  edit.r.color = normHex(edit.r.color);
   edit.r.tracks = edit.r.tracks.filter(t => t.title || t.url);
   { const t0 = edit.r.tracks[0] || { title:"", artist:"", url:"" }; edit.r.bgmTitle = t0.title; edit.r.bgmArtist = t0.artist; edit.r.bgmUrl = t0.url; }
   edit.r.callsign = edit.r.callsign.toUpperCase();
@@ -2479,7 +2572,7 @@ document.addEventListener("keydown", e => {
 });
 $("#shelf").addEventListener("click", e => { const c = e.target.closest("[data-cd]"); if(c) openBack(c.dataset.cd); });
 $("#shelf").addEventListener("keydown", e => { if(e.key !== "Enter") return; const c = e.target.closest("[data-cd]"); if(c) openBack(c.dataset.cd); });
-$("#layer").addEventListener("click", e => { const b = e.target.closest("#pfPlay"); if(b){ playTrack(b.dataset.play); return; } const c = e.target.closest(".pf-track [data-cd]"); if(c) openBack(c.dataset.cd); });
+$("#layer").addEventListener("click", e => { const b = e.target.closest(".pfPlay"); if(b){ playTrack(b.dataset.play); return; } const c = e.target.closest(".pf-track [data-cd]"); if(c) openBack(c.dataset.cd); });
 rdBind();
 initRel();
 document.getElementById("myLinkBtn").addEventListener("click", e => { e.currentTarget.href = "mylink.html" + (relCenter ? "?cs=" + encodeURIComponent(relCenter) : ""); });
