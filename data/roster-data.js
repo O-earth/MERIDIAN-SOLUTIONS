@@ -29,6 +29,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "Djo",
       "bgmUrl": "https://youtu.be/-I-ahx4lGuM?si=YRas8rLOa30L6LmY",
       "radio": "폭약 붙였다. 3초 뒤에 귀 막아, 예쁜이들아.\n여기 카카포. 길 열렸으니까 내 궁둥이만 따라와.\n1층 클리어. 누가 내 껌 가져갔냐? 아, 찾았다.\n내 쪽으로 쏘지 마라, 새 팬티 안 챙겨 왔으니까.\n카카포 수신. 방금 벽 뚫었는데 안쪽이 아주 개판이야.\n아직 살아있냐, 자기야? 대답 없으면 뽀뽀하러 간다.\n목표 확보. 이제 집에 가서 맥주나 까자고, 오버.\n여기 카카포. 문 열었어. 문짝은 좀 많이 열렸고. 수리비는 슬로스 앞으로 달아 둬.\n¿Me oyes? 들리면 대답해. 안 하면 지금부터 노래한다.\n브리칭 완료. 참고로 거긴 문이 아니라 벽이었어.",
+      "color": "#8B7765",
+      "colorName": "",
       "relations": [
         {
           "to": "SLOTH",
@@ -82,8 +84,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
@@ -107,6 +109,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "AC/DC",
       "bgmUrl": "https://youtu.be/UIE4UjBtx-o?si=P_Im8tfU5aCRu-g-",
       "radio": "슬로스. 어, 아직 살아 있어. 실망했지, darl?\n3번 출구로 누가 먼저 나오는지 걸 사람. 정답은 나야.\n보고할 거 없음. 아, 하나 있다. 담배 떨어졌어.\n여기는 슬로스. 아직 숨은 붙어 있다.\n타깃 사살 완료. 담배 한 대가 급하다.\n폭탄 배선 누가 짰냐? 완전 날림이네.\n자기야, 지금 당장 대가리 숙여.\n탈출 헬기 늦네. 내기 돈이나 내놔.\n피 좀 흘리는 중. 바지 다 버렸네.\n통신 보안 점검. 나 아직 섹시하냐, 자기야?",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -194,6 +198,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "The Beatles",
       "bgmUrl": "https://youtu.be/czw8eqepir8?si=CNymyT8_rSNrgC2c",
       "radio": "목표 발견했습니다. 엄청 깨끗한 냄새가 납니다. 계속 따라다녀도 되는지 허가 요청합니다.\n여기는 램. 제가 물었어요. 오버.\n이거 지금 먹어도 돼요? 오버.\n문이 없어졌어요. 제 발이 그랬어요.\n타깃한테서 양파 냄새 나요.\n비명 안 질러요. 잘했죠?\n이 아저씨 팔 찾았어요. 필요해요?\n꼬리가 인계철선 쳤어요. 죄송해요.\n대기 중. 아직도 대기 중. 오버.\n저거 쫓아가도 돼요? 엄청 빨라요.\n제 입이 이걸 안 놔줘요. 오버.\n어디 계세요? 냄새가 안 나요.\n정리 끝. 와서 쓰다듬어 주세요. 오버.\n저 이제 착한 애 맞죠? 오버.",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -276,6 +282,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "Metallica",
       "bgmUrl": "https://youtu.be/uPfmlpiBEk8?si=2pj6d0Xb3czDJ4yz",
       "radio": "내 왼쪽 빈다. 거기 메워.\n다들 입 다물어. 숨소리까지 다 들린다, 이 새끼들아.\n내 밀크티 마신 새끼 무전으로 자백해. 지금.\n바람 동쪽 3. 한마디만 더 하면 너부터 맞춘다.\n표적 사살. 소리 좀 그만 질러.\n정보가 개판이네. 내가 들어간다.\n씨발, 섬광탄 누가 던졌냐?\n재장전 중. 5초만 벌어.\n브리핑 개소리네. 난 빠진다.\n문 두드리지 마라. 자는 중이니까.\n공용 채널에서 징징대지 마.\n차 출발한다. 뛰어라, 굼벵아.",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -358,6 +366,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "Iggy Pop",
       "bgmUrl": "https://youtu.be/vYZ-n8L0AaI?si=MDaISZwXnZaWSUwM",
       "radio": "너 씨발 무전기 껐냐? 대답해.\n네 작전 존나 지루해. 난 창문으로 들어간다.\n들려? 안 들려도 상관없어, 할 말만 하고 끊을 거니까.\n26일에 파티 한다. 안 오면 니 트레일러 문짝 떼다가 장식한다.\n휴게실에 내 푸딩 누가 처먹었냐. 자수해라.\n거기 쏘지 마, 그 새끼 내 거야.\n어디냐. 나 심심해. 나 좀 봐.\n야, 이 새끼 재킷 내가 가져도 되냐?\n돌아오는 길에 단것 좀 사 와.\n대기하라고 지랄하지 마, 이 씹새끼야.\n야, 이 노래 들리냐? 존나 좋지.\n내 파티 전에 뒤지기만 해봐, 죽여버릴 거야.",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -441,6 +451,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "Nick Cave & The Bad Seeds",
       "bgmUrl": "https://youtu.be/XCUkmW8fu4Y?si=cunCp0HVNY-rawox",
       "radio": "여긴 우리뿐이니까, 네가 하고 싶은 대로 해도 돼.\n드론 보고 좀 웃어 봐, 표정이 너무 살벌하잖아.\n난 바로 네 뒤에 있어. 아주 저 뒤쪽, 모니터 너머에 말이지.\n거기서 죽지는 말아 줘, 서류 작업이 끔찍하거든.\n멋진 사격이었어. 이제 왼쪽에도 똑같이 한 번 더 해볼까.\n그만 좀 뾰로통해 있어, 오늘 저녁 첫 잔은 내가 살게.\n수류탄 안전핀 다시 꽂아 두자, 착하지.\n당번표는 내가 정리해 뒀으니 넌 늦잠 자도 돼.\n의무반에서 너 찾더라. 얌전히 다녀와.\n발전기는 건드리지 마, 내가 정비반 보낼게.\n휴게실에 물 올려뒀으니까 와서 몸 좀 녹여.\n휴게실로 오면 따뜻한 홍차 한 잔 줄게.\n아직 자고 있어? 밖은 벌써 영하야.\n휴게실로 와봐. 네 몫으로 챙겨둔 게 하나 있거든.",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -519,6 +531,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "Sabrina Carpenter",
       "bgmUrl": "https://youtu.be/KbzNB2sRnVQ?si=L6GbP1I6OmeF7JKa",
       "radio": "내가 왔어. 차 탈 사람?\n테이퍼 도착. 다들 대가리 숙여.\n30초 뒤 도착. 지금 연막 터뜨려.\n이 전쟁터 최고의 항공사지, 베이비.\n피격 중. 이제 로지도 열받았어.\n마지막 호출! 타든가 거기서 죽든가!\n착륙 완료. 내릴 때 조종사 팁 잊지 마.\n본부, 진정해. 다 태웠으니까.\n다들 숨은 쉬냐? 좋아. 술은 너희가 산다.\n내 기체 바닥에 피 흘리지 마.\n보인다, 허니. 꼼짝 말고 기다려.",
+      "color": "",
+      "colorName": "",
       "relations": [
         {
           "to": "KAKAPO",
@@ -597,6 +611,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -622,6 +638,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -647,6 +665,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -672,6 +692,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -697,6 +719,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -722,6 +746,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -747,6 +773,8 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
+      "color": "",
+      "colorName": "",
       "relations": [],
       "promptEnc": "",
       "tracks": [],
@@ -769,6 +797,8 @@ window.ROSTER_DATA = {
       "t": "HARRY POTTER",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -783,14 +813,14 @@ window.ROSTER_DATA = {
             "gallery/5d5c0s643w20.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "사랑인가봐",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/2d4r5z163n1x.webp",
       "blocks": [
         {
@@ -802,14 +832,14 @@ window.ROSTER_DATA = {
             "gallery/2d4r5z163n1x.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "어엿한 군인",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/5g0r5n4y3b5w.webp",
       "blocks": [
         {
@@ -824,14 +854,14 @@ window.ROSTER_DATA = {
             "gallery/2t281o6i5947.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "인질?",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -841,14 +871,14 @@ window.ROSTER_DATA = {
             "gallery/2m304s6x3l6y.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "WHITE X-MAS",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -863,9 +893,7 @@ window.ROSTER_DATA = {
             "gallery/3857110q2m36.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "GATCHA!",
