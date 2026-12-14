@@ -665,7 +665,7 @@ window.ROSTER_DATA = {
       "bgmArtist": "",
       "bgmUrl": "",
       "radio": "",
-      "color": "",
+      "color": "#FFC014",
       "colorName": "",
       "relations": [],
       "promptEnc": "",
