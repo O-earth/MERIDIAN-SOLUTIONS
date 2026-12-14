@@ -531,7 +531,7 @@ window.ROSTER_DATA = {
       "bgmArtist": "Sabrina Carpenter",
       "bgmUrl": "https://youtu.be/KbzNB2sRnVQ?si=L6GbP1I6OmeF7JKa",
       "radio": "내가 왔어. 차 탈 사람?\n테이퍼 도착. 다들 대가리 숙여.\n30초 뒤 도착. 지금 연막 터뜨려.\n이 전쟁터 최고의 항공사지, 베이비.\n피격 중. 이제 로지도 열받았어.\n마지막 호출! 타든가 거기서 죽든가!\n착륙 완료. 내릴 때 조종사 팁 잊지 마.\n본부, 진정해. 다 태웠으니까.\n다들 숨은 쉬냐? 좋아. 술은 너희가 산다.\n내 기체 바닥에 피 흘리지 마.\n보인다, 허니. 꼼짝 말고 기다려.",
-      "color": "",
+      "color": "#4BC35F",
       "colorName": "",
       "relations": [
         {
@@ -586,8 +586,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
