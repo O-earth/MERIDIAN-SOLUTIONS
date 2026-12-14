@@ -400,6 +400,15 @@ body.zap .mg{animation:zap .18s steps(2) 1}
 .bchip.today{border-color:#00FF5A;background:#0B2412;color:#00FF5A;animation:blink 1.2s steps(1) infinite}
 .wt-wrap{position:fixed;right:14px;bottom:10px;top:auto;z-index:15;align-items:flex-end;transform:scale(.72);transform-origin:bottom right;font-family:Pretendard,'Apple SD Gothic Neo',Arial,sans-serif;color:#EDF4EE;pointer-events:none}
 .wt-wrap > *{pointer-events:auto}
+.wt-wrap{transition:translate .38s cubic-bezier(.3,.8,.3,1)}
+.wt-wrap.folded{pointer-events:none}
+.wt-wrap.folded > *{pointer-events:none}
+.wt-fold{position:fixed;z-index:16;right:0;top:0;width:24px;height:66px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border:1px solid #31543B;border-right:0;background:#060B07;color:#00FF5A;font:800 13px/1 Consolas,monospace;letter-spacing:-.12em;cursor:pointer;box-shadow:-6px 6px 18px rgba(0,0,0,.55);transition:right .38s cubic-bezier(.3,.8,.3,1),background .15s,border-color .15s}
+.wt-fold:hover{background:#0B2412;border-color:#00FF5A}
+.wt-fold[hidden]{display:none}
+.wt-fold i{display:block;width:5px;height:5px;background:#1E3524;box-shadow:0 0 0 1px #31543B}
+body.rdo-on .wt-fold i{background:#00FF5A;box-shadow:0 0 6px #00FF5A;animation:blink 1.2s steps(1) infinite}
+.wt-fold:not(.out) i{display:none}
 .wt-wrap,.wt-wrap *{text-align:left}
 .wt-say{margin:0 0 150px;box-shadow:0 10px 30px rgba(0,0,0,.7);width:230px}
 .wt-say:not(.on){pointer-events:none}
@@ -1090,6 +1099,7 @@ body.sub .tabs{border-top:0}
 <div id="layer"></div>
 <div id="layer2"></div>
 <div class="toast" id="toast"></div>
+<button class="wt-fold" id="wtFold" type="button" hidden aria-label="무전기 접기"><b>&gt;&gt;</b><i></i></button>
 <div class="wt-wrap" id="wtWrap" hidden>
   <div class="wt-say" id="wtSay"><div class="k" id="wtK"></div><div class="who" id="wtWho"></div><div class="line" id="wtLine"></div></div>
   <div class="wt" id="wt">
@@ -1278,6 +1288,7 @@ function renderHud(){
 function renderRadio(){
   const has = radioPool().length > 0;
   $("#wtWrap").hidden = !has;
+  $("#wtFold").hidden = !has; placeFold();
   if(has && !$("#wtLcd").innerHTML) lcd("--.--", "STANDBY", "▂");
 }
 let lastSig = "";
@@ -1931,6 +1942,35 @@ function setupColorPick(){
   };
   th.onpointerleave = () => { if(on) setHex(keep); };
 }
+/* 무전기 옆으로 접기 */
+var wtFolded = false;
+try{ wtFolded = localStorage.getItem("wtFold") === "1"; }catch(e){}
+function placeFold(){
+  const wrap = $("#wtWrap"), wt = $("#wt"), btn = $("#wtFold");
+  if(!wrap || !btn || wrap.hidden) return;
+  const r = wt.getBoundingClientRect(), shift = parseFloat(getComputedStyle(wrap).translate) || 0;
+  const left = r.left - shift, top = r.top, h = r.height;
+  btn.style.top = Math.round(top + h * .42 - 33) + "px";
+  if(wtFolded){
+    wrap.style.translate = Math.ceil(innerWidth - left + 6) + "px 0";
+    btn.style.right = "0px";
+  }else{
+    wrap.style.translate = "0px 0";
+    btn.style.right = Math.round(innerWidth - left + 4) + "px";
+  }
+  wrap.classList.toggle("folded", wtFolded);
+  btn.classList.toggle("out", wtFolded);
+  btn.querySelector("b").innerHTML = wtFolded ? "&lt;&lt;" : "&gt;&gt;";
+  btn.setAttribute("aria-label", wtFolded ? "무전기 펴기" : "무전기 접기");
+}
+document.addEventListener("click", e => {
+  if(!e.target.closest || !e.target.closest("#wtFold")) return;
+  wtFolded = !wtFolded;
+  try{ localStorage.setItem("wtFold", wtFolded ? "1" : "0"); }catch(x){}
+  placeFold();
+});
+addEventListener("resize", placeFold);
+setInterval(() => { if(!document.hidden) placeFold(); }, 700);
 function trackHTML(r, soon, cls){
   if(!hasTrack(r) && !admin) return "";
   if(soon) return `<div class="pf-track ${cls||""}">${cdHTML(r)}<div class="meta2"><span class="k">THEME / 테마곡</span><span class="t">${redact(150)}</span>${redact(80)}</div></div>`;
