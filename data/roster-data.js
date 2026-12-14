@@ -451,7 +451,7 @@ window.ROSTER_DATA = {
       "bgmArtist": "Nick Cave & The Bad Seeds",
       "bgmUrl": "https://youtu.be/XCUkmW8fu4Y?si=cunCp0HVNY-rawox",
       "radio": "여긴 우리뿐이니까, 네가 하고 싶은 대로 해도 돼.\n드론 보고 좀 웃어 봐, 표정이 너무 살벌하잖아.\n난 바로 네 뒤에 있어. 아주 저 뒤쪽, 모니터 너머에 말이지.\n거기서 죽지는 말아 줘, 서류 작업이 끔찍하거든.\n멋진 사격이었어. 이제 왼쪽에도 똑같이 한 번 더 해볼까.\n그만 좀 뾰로통해 있어, 오늘 저녁 첫 잔은 내가 살게.\n수류탄 안전핀 다시 꽂아 두자, 착하지.\n당번표는 내가 정리해 뒀으니 넌 늦잠 자도 돼.\n의무반에서 너 찾더라. 얌전히 다녀와.\n발전기는 건드리지 마, 내가 정비반 보낼게.\n휴게실에 물 올려뒀으니까 와서 몸 좀 녹여.\n휴게실로 오면 따뜻한 홍차 한 잔 줄게.\n아직 자고 있어? 밖은 벌써 영하야.\n휴게실로 와봐. 네 몫으로 챙겨둔 게 하나 있거든.",
-      "color": "",
+      "color": "#FFFA70",
       "colorName": "",
       "relations": [
         {
@@ -506,8 +506,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
