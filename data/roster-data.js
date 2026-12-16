@@ -84,8 +84,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -169,12 +169,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
         }
       ]
     },
@@ -253,12 +253,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9"
         }
       ]
     },
@@ -337,12 +337,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
         }
       ]
     },
@@ -426,8 +426,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -506,8 +506,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -586,8 +586,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -614,7 +614,7 @@ window.ROSTER_DATA = {
       "color": "#9F7AB8",
       "colorName": "",
       "relations": [],
-      "promptEnc": "",
+      "promptEnc": "Xavhl23vxrCJuo31xwj1Kj2F6aJqV+4ivEteG6xvCFr/snNNsveZstPCjsdyAwkXFhRiZZuN6g9mpUiN4NL2WXAaSwBYNQxT830xpGh7A8lIQWF8BQEtSUpIc8ddPZaoQuMYxd5gZf0qqF6Ptpm4xA91T28+vL7diXdGk678eUiqo6VcCUeMrwcC3PcTLB6ONMgQbH6DL7yKLxKJ+Dwxptj6iFGGOSQ2RVZ64+wr7cCxSaGD2XgNDkybNVEAnJ4PvE+LwO2yZtr1gGRzY07O/RGhQ4Th1dTwoWYTBE+hnCROPsDG6fqwZ+p2imoJ5DrwU0Y5e5oLFCOSfRW0ovYs4oCP8yTo80DmSLo68YqahE+1WAsZygP77rhjG6d5fFIMydDyeW02YmjK3T429iHO7Fiquk1QJ8/Pe/jZVfF6X0LbN2fzG3rLL4j9AEptI5v/ysFBXlsLMtqGxgVCybj6Lj2RehW7UdKa2gNkhUe8VPpCR1PLMMmKYih6FahEwHYnvQ86Ub99Y5lA/W2YIfJPLhvH05JP8+mzdSpt5FudZMf7fZVsY0dEvt4D+0RMEdtR3+3qo/STotFGEUA69V35ALjQ0QLuM1XSW0mPQi12EPNLAzc9G3AiIamiShbXLYHwgw==",
       "tracks": [],
       "links": []
     },
