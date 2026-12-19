@@ -801,7 +801,7 @@ window.ROSTER_DATA = {
       "t": "모에화",
       "desc": "",
       "hidden": false,
-      "cover": "",
+      "cover": "gallery/3k1s0o6s4r3w.webp",
       "blocks": [
         {
           "type": "slide",
