@@ -798,6 +798,28 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "SOON!",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/6u250f2x701k.webp",
+            "gallery/6f12114p276b.webp",
+            "gallery/5q1y1j5h4s29.webp",
+            "gallery/003w13163d56.webp",
+            "gallery/1e3q3z0v4e1d.webp",
+            "gallery/1o621x3p710l.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "ENGEL?",
       "desc": "",
       "hidden": false,
