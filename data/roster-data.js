@@ -346,7 +346,7 @@ window.ROSTER_DATA = {
         },
         {
           "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f",
-          "label": ""
+          "label": "유니챗"
         }
       ]
     },
