@@ -634,15 +634,21 @@ window.ROSTER_DATA = {
       "history": "",
       "status": "준비 중",
       "image": "caracal-mwxo71hj.jpg",
-      "bgmTitle": "",
-      "bgmArtist": "",
-      "bgmUrl": "",
+      "bgmTitle": "Ain't No Rest for the Wicked",
+      "bgmArtist": "Cage The Elephant",
+      "bgmUrl": "https://youtu.be/e2Z0sON2UPc?si=75zBdjYti8WuJrYs",
       "radio": "",
       "color": "#FF9214",
       "colorName": "",
       "relations": [],
       "promptEnc": "mmEVo4qD+fBdjKo3f9zZUgMtpCZiKsnxWWHJwfo7bfjEstaU8GOQ/FE4PwS6eBNuJoOZM3Ok569z4hjBFOybG3jpeHG41+9wKbyZvZBPQ3UBOpCynCL3FrqNiIPOdVagT2jeckFBV6B5uoRWmR1KMhkM5Baxoei42zPAq/Vh60486TrzXgxJl15yzVIuwMVBOImknNHpjjDK4fnuAQuIIUMcaMnPH3cj3sWhjJzKx9dXCXdrRFyIr8NOf4gvA+d00tobQ3n8upR5C8wcXhrwcBCrjAv/UaEiUkrOxpiQI1Rz3YFQd5y7uicQEhznd2vHfhnw6iTefzNMndOSDQZ+6l8rNZhogI9ECoNuKPFLAY+HX0fyugeZaYllsFNkFd/l6GFiwWj4HDEFzra5rjKp96UlvsrlSC2/tvROrf07EFf7KEfNgVMTXA+qypzWnztYm/sVySKPSrBzQCSrHKPIg957PFQatgQENx5zhe4IbVzW97jeouiZA9JOHbXXHRLytCjrrxYUBZ7XsveI46mvteff29OrdJ0Dlk31rCmfAKBCqKaAg5uvyKsknPT6ME6sJLIjKng1geHsXVk6ekcDl6I2a33+k68I8zYY1WBMYRL1t6gMy90K34r3+reKrESZjx/kP/+RY1YrTN1Erd91uLemoxmkumP2Hiptoi4ptgXDW+GW2lD6GCI4cFkL78P1kbmMDAhZXqn5duwJ5ZOk61FrnRE+fUeEOq+u7SxcU8fuMXP95dtcZS3DdXIilcsW5TcVXGYWjk0oxp2hJ83m+lFDPZRCwlY+h2qP+FGO9JOCSJbyGTJMHSiD3ywZfSJY+OI2aFsL8pRWdkCldqoGM9kww659tE/YoS6aj2CniPColgLQjWMGDjMSk5j0bx+XB/z3iG8H7cSKtcgqGpg+dpKaxADcaY28Yp2w",
-      "tracks": [],
+      "tracks": [
+        {
+          "title": "Ain't No Rest for the Wicked",
+          "artist": "Cage The Elephant",
+          "url": "https://youtu.be/e2Z0sON2UPc?si=75zBdjYti8WuJrYs"
+        }
+      ],
       "links": []
     },
     {
@@ -801,6 +807,8 @@ window.ROSTER_DATA = {
       "t": "너 혹시 나 좋아하냐?",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -823,14 +831,14 @@ window.ROSTER_DATA = {
             "gallery/23356146343v.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "✌️",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/4t1n463k7068.webp",
       "blocks": [
         {
@@ -841,14 +849,14 @@ window.ROSTER_DATA = {
             "gallery/4i5z6y0j4950.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "면도를 해요",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -860,14 +868,14 @@ window.ROSTER_DATA = {
             "gallery/1j3j443q4f3k.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "SOON!",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -882,14 +890,14 @@ window.ROSTER_DATA = {
             "gallery/1o621x3p710l.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "ENGEL?",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/0g0s0f471k0d.webp",
       "blocks": [
         {
@@ -905,14 +913,14 @@ window.ROSTER_DATA = {
             "gallery/560p5g2p1g2g.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "모에화",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "gallery/3k1s0o6s4r3w.webp",
       "blocks": [
         {
@@ -971,9 +979,7 @@ window.ROSTER_DATA = {
             "gallery/3k4a3y6p316h.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "HARRY POTTER",
