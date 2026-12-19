@@ -667,15 +667,21 @@ window.ROSTER_DATA = {
       "history": "",
       "status": "준비 중",
       "image": "fossa-mwxo6rmq.jpg",
-      "bgmTitle": "",
-      "bgmArtist": "",
-      "bgmUrl": "",
+      "bgmTitle": "Ain't No Rest for the Wicked",
+      "bgmArtist": "Cage The Elephant",
+      "bgmUrl": "https://youtu.be/e2Z0sON2UPc?si=G7LhFbXxz13A7yhg",
       "radio": "",
       "color": "#FFC014",
       "colorName": "",
       "relations": [],
       "promptEnc": "rrCzPfmMgFCgkhSLRMvdGvUe8VxKW15d+B9UFSkz8iPcOzFvs/YlMUr0su2mV0z76z4gr9n+vzZafV4/upRta+XK6UQSQyRVKyvbk23z8Rry33NKA0/75ejYkBWWUzTILjteM5A4QuxDtCdwZ91AbmDtJ/Oe0JtfNliLtXG5l9uLQ+dK6JirxbaLiN666r0GeY75Agwhbdso0By5NyilYo2MSQSrp3gCxrdmxSSlBjkRBFzO1rhz2aR5v74DwTu2O6rjWWZ/mTgifaiZWpmpIh7eZt46Fl7foot78XFFoWtlEMkvO7PRZ7SfAzEhSpJk+LQ1SWXgT4/BRovjfEO475GhTXVeMXDxcDiGMyQT6brs9mMHbvtUnKuNCHoUlKlyVr9npL2lb+/INuQxwmKB31fgCtRFpndXtY3/63F0ptG4LSUJoyp/47mshqr8tl39G2y/kgvv6n4QbDq7mG1ezrn4bqM+Kj50XnXz8/ZD6KW7LOM3mgO1gdks8gvCR0X3nC9VM2D7O5tWPWvwoJi+pszGCyn/EX+HCzESNX1g94qf3HckyN9RmAbSjfHJRaXZpgAuyRreQcnCh2IVR00z3DwKT68ATC7980D3fPPSpQMRxFwAas+VZPsQIH9UmxKY00hebWcJbZ5pc3GKq311khM6Ebyd59ygMy2ES0qY2/vrpjE5d0wfIQD7M7K4dknAGuPZeT6VVNqNOHzJkspVfxb6pgPaKSLL0lHoWNdxo2VIcwrukgApt68kRuT9djoeEBjTgZZgyFK9EjpbYkFbPYMI6zP681SiGsdOv4y8vkvcU/tmEzBthNEAHjwLxjKofVmE0cj703cOk2wiWKEeaP795SWaEWOl",
-      "tracks": [],
+      "tracks": [
+        {
+          "title": "Ain't No Rest for the Wicked",
+          "artist": "Cage The Elephant",
+          "url": "https://youtu.be/e2Z0sON2UPc?si=G7LhFbXxz13A7yhg"
+        }
+      ],
       "links": []
     },
     {
