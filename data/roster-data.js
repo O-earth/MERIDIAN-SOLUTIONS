@@ -798,6 +798,24 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "✌️",
+      "desc": "",
+      "hidden": false,
+      "cover": "gallery/4t1n463k7068.webp",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/4t1n463k7068.webp",
+            "gallery/4i5z6y0j4950.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "면도를 해요",
       "desc": "",
       "hidden": false,
