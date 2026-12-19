@@ -337,12 +337,16 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
+          "label": ""
+        },
+        {
+          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f",
+          "label": ""
         }
       ]
     },
