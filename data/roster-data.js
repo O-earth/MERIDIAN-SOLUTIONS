@@ -1700,7 +1700,8 @@ window.ROSTER_DATA = {
             "gallery/7336435h1e6w.webp",
             "gallery/0x1j270n1k2e.webp",
             "gallery/5k640i32402f.webp",
-            "gallery/6p593j121o5w.webp"
+            "gallery/6p593j121o5w.webp",
+            "gallery/5e5u650j4b00.webp"
           ]
         },
         {
