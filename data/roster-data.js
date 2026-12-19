@@ -798,6 +798,36 @@ window.ROSTER_DATA = {
   ],
   "gallery": [
     {
+      "t": "너 혹시 나 좋아하냐?",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "slide",
+          "cap": "",
+          "imgs": [
+            "gallery/304x0c4j1q2s.webp",
+            "gallery/3p5z5d420g07.webp",
+            "gallery/1f4r584i653q.webp",
+            "gallery/5o471o451w3r.webp",
+            "gallery/0v0g5w476q31.webp",
+            "gallery/2h1g0u3d0j1n.webp",
+            "gallery/1t0e044s5i5b.webp"
+          ]
+        },
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/23356146343v.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
+    {
       "t": "✌️",
       "desc": "",
       "hidden": false,
