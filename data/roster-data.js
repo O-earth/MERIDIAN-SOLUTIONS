@@ -337,16 +337,16 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
         },
         {
-          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f",
-          "label": "유니챗"
+          "label": "유니챗",
+          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f"
         }
       ]
     },
@@ -813,6 +813,29 @@ window.ROSTER_DATA = {
     }
   ],
   "gallery": [
+    {
+      "t": "MERRY MERRY MENAGERIE!",
+      "desc": "",
+      "hidden": false,
+      "cover": "",
+      "blocks": [
+        {
+          "type": "stack",
+          "cap": "",
+          "imgs": [
+            "gallery/482i6g225h53.webp",
+            "gallery/4h29523d1e6n.webp",
+            "gallery/3s4a4o482r1j.webp",
+            "gallery/03715r1v4d73.webp",
+            "gallery/6w0y3j3i5h6m.webp",
+            "gallery/402s2q6o5o4e.webp",
+            "gallery/5b5t406w3k52.webp"
+          ]
+        }
+      ],
+      "pin": false,
+      "cw": ""
+    },
     {
       "t": "너 혹시 나 좋아하냐?",
       "desc": "",
