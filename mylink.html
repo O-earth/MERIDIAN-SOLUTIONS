@@ -262,4 +262,9 @@ function exportPng(){
 (async () => { await loadAll(); bind(); render(); })();
 
 document.getElementById("legend").innerHTML = ["연인","썸","짝사랑","전 애인","소꿉친구","파트너","앙숙","원수","단짝","동료","성가심","가족"].map(k => `<span><i style="background:${KINDS[k].c}"></i>${k}</span>`).join("");
-</script></body></html>
+</script><script>
+/* 로스터 화면 위에 떠 있을 때는 페이지를 바꾸지 않고 닫기만 함 (노래가 안 끊기게) */
+if(parent !== window){ const b = document.querySelector(".hd .back"); if(b) b.addEventListener("click", e => { e.preventDefault(); parent.postMessage("mylink-close", "*"); });
+  addEventListener("keydown", e => { if(e.key === "Escape") parent.postMessage("mylink-close", "*"); }); }
+</script>
+</body></html>
