@@ -611,15 +611,21 @@ window.ROSTER_DATA = {
       "history": "",
       "status": "준비 중",
       "image": "possum-mx1k5uhs.jpg",
-      "bgmTitle": "",
-      "bgmArtist": "",
-      "bgmUrl": "",
+      "bgmTitle": "Where Is My Mind?",
+      "bgmArtist": "Pixies",
+      "bgmUrl": "https://youtu.be/OJ62RzJkYUo?si=cgdw8_KiqihdGmwK",
       "radio": "",
       "color": "#9F7AB8",
       "colorName": "",
       "relations": [],
-      "promptEnc": "BIdBIP0pBz0H459evym9Ee89x+hyX/1uPfEbluS51CvqegUtJ79dhCmGYDtq+wsSnkLor3OMxoexTRRa+p8TC9LtHIT0DNBWS8YXBXVGuZerqmU2up9/7bbh07qZGw+kXQoSc2eHTAFCsnX+bwrV7QP/bsDFll2rfTS9+27tFC2e+N4/hy0LbpDlDH9tFyKBsVOvZuv2G8O2hI6FgRMKHTOTCDCQDM2cQ4ZQAO/2XaJ/tYfOzm5OCb4aAX57tg6PgILLev9tCMbaEGTAvWW/Kxzg3gpTB9SPjNDTQuwAxGiWs6I2n8lLCODS/OZLjDLVn6hjwMkTT743YUbTy33ZEFD8M1jPMgUSikcx4FoIIdLHncHYUh30EMftToruQFk/xSvIuiK1vJ4hFAQFmuQvqsbKF9Vw+6dg0oqmoHVdSBrmCUZkMBKd2npmZ9UZBl2RgQCumjylRikINyJjySYxoq4CcbukfJU7Gte/NZnW+xETCp3CF0o7gRWvx8GnBP4/GF6y8fJHCa4HnjQW7vWq5S60ldWjAu0B8BMSCPAk6t/w3joq+5KYEhP7GCch0HLWx37SF5WLJpZ3ySrnJQf6pxvQFe/VeM56+OEB2bbhxRUN0Xiru4jK6M4f9rStWkogS/iLhPK2IVmKvX1lEnWlagrNwK8ZaleuF5MLcSWeM8XphhIpsszDeKWIHLk08j5BtmQt5/0++TuYW4TPt46L3z6Z4KVVf918ILXA5voLVtgFZrX63+kzx+CNEkh9TcG0dFZCy+zUQR/uKXLPN+n27HZDXR3i3HqXu8iqJthMmyYnoQ4Ya27j6/A5cxx5JRRCbreWlGyz3BOfXv3iTj9SrKxRCJuyN03NAuDyFvRLtoJVndQI+MbHvPz2AFAKJgRtiiPlBtnLi2M7xCBhgfV+wZZMSDI/g4eDGnU4hGbYfJnWSdvVKFENmrCXUNybj6NzMampIACZ",
-      "tracks": [],
+      "promptEnc": "ZNnRsXe9ZnE4/hhIX9Z8ad1Zwakki0snVQJp7hIynjtp+t11CHblgW4S9unkNRQHJZEtan3/DC9dlS6YqBgjAgFkXskn2cn2w9E4+wp+ApXAK9pZ/bi0yJzp0h3YZ84aRUcjunX4fN+lU3KKP0GMb6GLd9MEYj7ffzO1q0Sb1HUH1k0PWTAfZ93RZjpSGH6S2HWQ8X+1q3OrLNrZ8vxYAulXq4zAH8aORNPU82nK5Wgv55TBhg+tae+4DsuXc5c/Tfgj96e35RCzJ/21HUqF/cLTPqTEjv0EjB1aq9QL5uPOd0j3qxZQdMBS4rgB0aKySJCjbI27ZV0PKmyqkMKQAghqYlg7MvTYmIKZ6TRstlbQvVsEUuqxG79a+5EQ3XAzuy5Pmgckn5ZgCl88av2LWw/FgnYDByMAjLw6dD6JZxg8HrGGwmM0lchcI4ftSMc/yjuO0A09FszgD3v+QF7cSvzi6zeBq61LNOmdAgeDme2XtqBiF7DJt0ZaElXduxnXASluP5QhppDLlfGgxnLj0zCECrs/nlivNPEk4Lmk9wiV1ZBiftpBBr/djp9cXB9xw0Tt9SxoGUhbaYOQB+rwMa9CLXTH/T9pzB/HBr/272vJqnMV4aEzoZ2qXRXrb8LOcesxoIskHGKTXXASFjwpaoreojNOjQAqxXiLrFri+mzpwBBxHLh3Uxqa6fsGxwTB0bYkyS/ucBYDsREsk/ZQOGKWpVL5Ao91BCpVf/NENSKRPTi6cH0rjyjFP3L1NtCszaRmLTpuYerXJ4W4o/iH6S1zGHoRo/CaVLP69kF+bjT34Gj1ll6HqQ6pPbuFRolT91sar+5Q7CPcDYTIvNEi9/wN4NUHOFmcGPee/v4Xy0moOas9mBGeXo9haNurirT6Zi1YavTQW/nEYlg0EUnWutKfJHX3Xr4AwKsFMKBQpYn+wiikS4WK2XWC1iuwICTFy9kTi9wh",
+      "tracks": [
+        {
+          "title": "Where Is My Mind?",
+          "artist": "Pixies",
+          "url": "https://youtu.be/OJ62RzJkYUo?si=cgdw8_KiqihdGmwK"
+        }
+      ],
       "links": []
     },
     {
@@ -817,6 +823,8 @@ window.ROSTER_DATA = {
       "t": "MERRY MERRY MENAGERIE!",
       "desc": "",
       "hidden": false,
+      "pin": false,
+      "cw": "",
       "cover": "",
       "blocks": [
         {
@@ -832,9 +840,7 @@ window.ROSTER_DATA = {
             "gallery/5b5t406w3k52.webp"
           ]
         }
-      ],
-      "pin": false,
-      "cw": ""
+      ]
     },
     {
       "t": "너 혹시 나 좋아하냐?",
