@@ -3201,7 +3201,7 @@ const petOf=cs=>CREW_PETS.find(p=>p.cs===cs);
 
 /* ---------- 5. 수신기 위에 얼굴·앞발 걸친 동물 (정면 얼굴) ---------- */
 const PEEK={
- raccoon:{fur:'#7d8088',dk:'#2a2c33',lt:'#c4c7cf',ear:'round'},
+ raccoon:{fur:'#7d8088',dk:'#2a2c33',lt:'#c4c7cf',ear:'round',mask:'band',muzzle:1},
  piglet:{fur:'#eaa4a6',dk:'#b86c70',lt:'#f6c9ca',ear:'pig',snout:'#c97f84'},
  collie:{fur:'#353a45',dk:'#242831',lt:'#eef0f2',rim:'#7a8496',ear:'fold',muzzle:1},
  blackcat:{fur:'#3b404d',dk:'#272b34',lt:'#4d5363',rim:'#8a95aa',ear:'cat',eye:'#9fffc4',nose:'#3a2a30'},
@@ -3229,13 +3229,14 @@ function drawPeek(g,pet,o){const p=PEEK[pet.ani];if(!p)return;const W=g.canvas.w
   /* 머리 */
   for(let j=-5;j<=4;j++)for(let i=-6;i<=6;i++){if((i*i)/38+(j*j)/24>1)continue;let c=p.fur;
     if(p.muzzle&&j>=1&&Math.abs(i)<=2)c=p.lt;
+    if(p.mask==='band'){if((j===-1||j===0)&&Math.abs(i)>=1&&Math.abs(i)<=5)c=p.dk;if(j===-2&&Math.abs(i)>=2&&Math.abs(i)<=4)c=p.lt;}
     P(cx+i,cy+j,c);}
   if(p.rim)for(let i=-6;i<=6;i++){for(let j=-5;j<=4;j++)if((i*i)/38+(j*j)/24<=1){P(cx+i,cy+j,p.rim);break;}}
   if(p.ear==='long')both([[-7,-2],[-7,-1],[-7,0],[-7,1],[-7,2],[-6,-3],[-6,3]],'#ebe3d3');
   if(p.top){P(cx,cy-6,p.fur);P(cx,cy-7,p.fur);P(cx+1,cy-7,p.dk);}
   /* 눈 */
   const ey=cy-1;
-  const EB=p.mask==='band'?'#e9ebef':BL,browC=dark?'#9aa3b5':BL,E=o.eyes||'normal';
+  const EB=p.mask==='band'?'#c4c7cf':BL,browC=dark?'#9aa3b5':BL,E=o.eyes||'normal';
   for(const s of[-1,1]){const ex=cx+s*3;
     if(s<0&&pr.includes('patch')){R(ex-1,ey,3,2,'#120c09');P(ex-2,ey-1,'#120c09');P(ex-3,ey-2,'#120c09');continue;}
     const happyEye=()=>{P(ex-1,ey+1,EB);P(ex,ey,EB);P(ex+1,ey+1,EB);};
@@ -3243,7 +3244,7 @@ function drawPeek(g,pet,o){const p=PEEK[pet.ani];if(!p)return;const W=g.canvas.w
     else if(E==='happy')happyEye();
     else if(E==='wink'&&s<0)happyEye();
     else if(E==='half'||E==='smug'||pr.includes('lazyeye')){R(ex-1,ey,2,1,p.dk===p.fur?EB:p.dk);P(ex,ey+1,eyeC);P(ex-1,ey+1,eyeC);}
-    else{R(ex,ey,1,2,eyeC);if(eyeC!==EB&&!dark)P(ex,ey+1,EB);}
+    else{R(ex,ey,1,2,eyeC);if(eyeC!==EB&&!dark&&p.mask!=='band')P(ex,ey+1,EB);if(p.mask==='band')P(ex,ey,'#ffffff');}
     if(E==='stern'){P(ex-s,ey-1,browC);P(ex,ey-2,browC);P(ex+s,ey-2,browC);}}
   if(o.mouth==='smirk')P(cx+1,cy+2,p.dk===p.fur?BL:p.dk);
   if(o.blush&&!dark){P(cx-4,cy+1,'#f3a3b3');P(cx+4,cy+1,'#f3a3b3');}
