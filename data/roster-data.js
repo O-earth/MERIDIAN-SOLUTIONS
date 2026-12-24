@@ -828,6 +828,33 @@ window.ROSTER_DATA = {
       "promptEnc": "",
       "tracks": [],
       "links": []
+    },
+    {
+      "callsign": "MAMBA",
+      "name": "",
+      "nameKo": "",
+      "type": "인외",
+      "position": "",
+      "age": "",
+      "height": "",
+      "birthday": "",
+      "origin": "",
+      "tenure": "",
+      "intro": "",
+      "personality": "",
+      "history": "",
+      "status": "준비 중",
+      "image": "mamba-my1s9o8n.jpg",
+      "bgmTitle": "",
+      "bgmArtist": "",
+      "bgmUrl": "",
+      "radio": "",
+      "color": "",
+      "colorName": "",
+      "relations": [],
+      "promptEnc": "",
+      "tracks": [],
+      "links": []
     }
   ],
   "lock": {
