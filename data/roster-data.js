@@ -709,7 +709,7 @@ window.ROSTER_DATA = {
       "personality": "",
       "history": "",
       "status": "준비 중",
-      "image": "tiger-my1n3jdk.jpg",
+      "image": "tiger-my1n42ns.jpg",
       "bgmTitle": "",
       "bgmArtist": "",
       "bgmUrl": "",
