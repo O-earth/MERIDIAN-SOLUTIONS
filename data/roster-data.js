@@ -495,7 +495,7 @@ window.ROSTER_DATA = {
           "text": "시끄럽고 허영심도 많으나 조종 실력만큼은 나무랄 데가 없다. 세상이 자신에게 친절한 것을 당연하게 여기는 인간이라 다루기도 어렵지 않다. 다만 호의를 베풀어 봐야 요란한 감사 인사 외에는 돌아오는 것이 없다는 점이 못마땅하다. 그럼에도 여전히 웃는 얼굴로 보의 부탁을 들어준다."
         }
       ],
-      "promptEnc": "36+feDB+Jx+BbuN4osoVgDh1htpDuE1wnpwc2PUklZ2lQ899G1zeO+1KTSSTLQ6a1N6+IKNxZw1HWOpZFHdJ3J0GCakzxZtuZPPHexs0vAxoAl1QQbnY7NK+FjuTGvCj9pb/DdjGAx91O3nA4yUvLN9yZrYTmf6TS4eGCS0TObgLxpV+B12yFA4joA2ADnGQPIef7EB9+3iLX20icDMKHxtJ6+Hzi6O8LAN7cEiekFHnhsWnIeo8mYrsm5Q22Eh4jnkdVF5aLcZk32Th6UDz3wmvc0FH7pwfaBb3f9wxPnAqUYJttttYSaErda2xr4wYjHnreaRNWJfRY6+6UJ9rjXsUPaBpbjkWKVRsqIEZOQokgBJTBZiS09DyGvWyQm+YWabsFLHRlYAQ3ZKL5DJNsWEEKo+5/inM26FlItdIIGcJ9Lk7HYmwggEGT21Z2hfrq8Q3+PpZgexlo/pTd/7SLRVfP7v0Im3hYMkDy7K5L2xuJuKsjXue6zuoTOTlwRsc57nlCmgGdEHl2qom058LCUCJoxivpeuRnCK+iLpvw6ZtyuHh4haxqzSJkj8W6FwIFV0SleBS825RzQofzFYTS2BQxMg2ohk2OyPxTVEgXWFToP5eGa5Fg/7hsJjn12yityJ3v0AMnbD2boGEqUiOb3IVF+IGuH0jJqPQHqizizSyco6H+OWw14J1lPvK6FGABeF/sznVlkOkWCDSyHY9IS1Ju0bvXykQG+j4QkPIfhMv4j4A/0fXLiu3kqFBgluaS7ji9l+j/k/6CMAO5D3XqTdDuw+98LhnQovvKkql+59gvrVpC0KkF7d7JAdZHXr7tTqbkverZnzVy4qTq43oez+8",
+      "promptEnc": "Q/Z/Bt+T2UKqVyADAtbY/xlgLdWuwQ7cBt/t5Cz5OeUfFytLwPJvQa2718pP4OT9qNrMEigLjmuf5Te+uDJQNcZT/jmXEp9UlGK6C6UnrZbnzMgwc8am1Pbg69R+k4oOpDphC10jXnqqS0dPd/yX6IzBmQWWYaJtnlgokqXNlG2ndQnOJSxrlPvxOwMZKSc8AMGT+/FtYhClVQe8uKyBPQ3waWpOT0v2LCRhVMhw0W71XTb7vTDhgJsP/5dsct6EKBjAHZJPcR8fVtQEF460xbGcZdo6KzHRY88BVTiaWQuF7LJlfBmg4qC2V9r1rtqsUcj197p9zRdnGwsTkhUKxIp7EO+c5GOELSSVpySDRB6JkJrRDjxvDu+mRMAz6yXA9lA//s9gzjnERZq77Mow/tZrYt9CrMS0h6fkzqUz3SlkHAx5gJZGdr97pLnO/B1F+U5DZbH4THrPecQb697irEEbcHTmQpA60kMDwo5hezvYPtUCx9nU4TTJrSyLIbtJfJE+vucLqsrtF2COQkoDuuv1k4Zee/CAg9XJXMv+To9cL0Em48fFUg4K3qo3HqTHHFzXcvSNU8MVe8N+ypML9Vrob6pBI9UVk2nBinSYpjPVbIdh+yEW/S+h0QXZVym5eeCwEKGORwSfuSEG9kKDvKuoV7r0TxMCNZaVBGVEzgzTfNIjNLpkccW0GmLYd2yNq+ObALsNS/CgIjptvFQzq0qds0DxvDaBXPDMpnblgMz9UdhBCWcmcp72hTG/1VyeA+GULLoL3Wc8+J4s8uZEQl1i8krTMGzsRgX555sOM3ROu3n52CJ3v8+HOGt2NVQG3dDLml3eyJwzGKtuA8QqCPl4",
       "tracks": [
         {
           "title": "Red Right Hand",
@@ -506,12 +506,17 @@ window.ROSTER_DATA = {
           "title": "Just",
           "artist": "Radiohead",
           "url": "https://youtu.be/-vHW137ikbk?si=ayiIylPbESnR9egI"
+        },
+        {
+          "title": "Here's Where the Story Ends",
+          "artist": "The Sundays",
+          "url": "https://youtu.be/FHsip5xOenQ?si=MbEiq40fVOlvjaGN"
         }
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
