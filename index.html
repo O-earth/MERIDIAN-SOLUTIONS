@@ -1905,13 +1905,23 @@ let ytWatchIv = null;
 function ytReveal(){ }
 function ytWatch(cs, t){
   clearInterval(ytWatchIv);
-  let last = -1, stuck = 0;
+  let last = -1, stuck = 0, nudged = 0, retried = 0;
   ytWatchIv = setInterval(() => {
     if(RD.cs !== cs || RD.t !== t || !ytPlayer || !ytPlayer.getPlayerState){ clearInterval(ytWatchIv); return; }
     if(!RD.on){ stuck = 0; return; }
-    let st, now; try{ st = ytPlayer.getPlayerState(); now = ytPlayer.getCurrentTime(); }catch(_){ return; }
-    if(st === 1 && now > last + 0.2) stuck = 0;
-    else { stuck += .7; if(stuck >= 5){ clearInterval(ytWatchIv); toast("광고가 붙어 재생이 끊겼어요. 다시 눌러 주세요"); rdKill(); RD.on = false; rdPaint(); return; } }
+    let st, now; try{ st = ytPlayer.getPlayerState(); now = ytPlayer.getCurrentTime() || 0; }catch(_){ return; }
+    if(st === 1 && now > last + 0.2){ stuck = 0; nudged = 0; }
+    else {
+      stuck += .7;
+      if(now > 1){
+        /* 노래가 이미 나오던 중: 버퍼링·잠깐 멈춤이라 끊지 않고 다시 재생만 눌러 봄 */
+        if(stuck >= 3 && nudged < 4){ nudged++; stuck = 0; try{ ytPlayer.playVideo(); }catch(_){} }
+      } else if(stuck >= 8){
+        /* 시작도 못 한 채 멈춤 = 앞광고. 한 번은 다시 불러 보고, 그래도 안 되면 멈춤 */
+        if(!retried){ retried = 1; stuck = 0; try{ const v = ytPlayer.getVideoData().video_id; ytPlayer.loadVideoById(v); }catch(_){} }
+        else { clearInterval(ytWatchIv); toast("광고가 붙어 재생이 끊겼어요. 다시 눌러 주세요"); rdKill(); RD.on = false; rdPaint(); return; }
+      }
+    }
     last = now;
   }, 700);
 }
