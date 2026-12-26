@@ -619,8 +619,8 @@ window.ROSTER_DATA = {
       "origin": "",
       "tenure": "2099earth2026",
       "intro": "",
-      "personality": "",
-      "history": "",
+      "personality": "주드 원더의 말은 적당히 걸러 들을 필요가 있다. 딱히 거짓말을 할 필요가 없는 상황에서도 곧잘 거짓말을 한다. 그러나 정작 본인이 무슨 말을 했는지는 잘 기억하지 못한다. 자신이 남을 속이는 데에는 별다른 거리낌이 없으면서도 남이 자신을 속이는 것은 무척 싫어한다. 악의가 있다기보다는 자신을 있는 그대로 드러내는 일보다 적당히 꾸며 내는 일이 익숙한 모양이다. 자존심도 제법 세다. 말수가 많지는 않으나 놀림을 받거나 억울한 일이 생기면 부쩍 말이 많아진다. 안타깝게도 그가 억울해하는 일의 상당수는 본인이 자초한 것이다.\n\n사랑받고 예쁨받는 것을 무척 좋아한다. 좋아하는 사람에게는 받고 싶은 것도 바라는 것도 많다. 입으로는 제법 대담한 요구를 하면서 막상 상대가 응해 주면 어쩔 줄을 모른다. 평생 그럴듯한 거짓말을 늘어놓으며 살아왔으나, 정작 좋아하는 사람에게만큼은 있는 그대로의 자신을 알아주었으면 한다. 다만 마음의 크기도 키에 비례하는 모양인지, 아무리 사랑하는 사람이라도 사과 파이의 큰 조각까지 양보할 만큼 마음이 넓지는 못하다.",
+      "history": "주드는 스코틀랜드 모팻에서 자랐다. 다른 종의 양육 본능을 자극하여 보호받는 의태종으로, 인간 아기의 외형과 울음소리를 흉내 내며 성장했다. 지금은 그 이전의 모습을 기억하지 못한다. 어린 시절에 관해서는 대원들마다 아는 이야기가 다르다. 출처는 모두 주드 원더다.\n\n열다섯 살 때에는 국도변 식당에서 일했다. 그러다 식당에 들른 메리디안 요원들을 노린 총격 사건에 휘말렸다. 당시 입사 일 년 차였던 재러 도일은 그날 살아남은 유일한 메리디안 요원이었다. 수습팀이 도착했을 때 주드는 피투성이가 된 채 카운터에 앉아 남은 파이를 먹고 있었다. 재러가 들려준 이야기에 메리디안은 어린 식당 종업원의 재능을 눈여겨보았다. 메리디안은 그날 여러 요원을 잃었고, 새로운 요원을 하나 얻었다. 주드는 열다섯 살에 직장을 옮겼다.\n\n그 뒤로는 용병들 사이에서 자랐다. 싸우는 법은 눈동냥으로, 세상 돌아가는 이야기는 귀동냥으로 배웠다. 사람의 움직임을 따라 하는 데 재주가 있었던 만큼 남의 걸음걸이와 몸짓, 말버릇도 자연스레 익혔다. 어려운 군사 용어는 척척 알아듣는데 정작 글을 써 놓은 것을 보면 철자가 엉망이다. 누구 하나 붙잡고 맞춤법을 가르쳐 준 사람은 없었던 모양이다.\n\n주드를 가르쳤던 사람들 중에는 이제 기지에 없는 이들이 많다. 죽은 사람도 있고, 은퇴한 사람도 있다. 오래 근무한 대원들은 주드의 몸짓이나 말버릇에서 간혹 옛 동료를 발견한다. 사람은 떠났는데 그 사람의 버릇은 아직 기지에 남아 있는 셈이다. 주드는 사람이 오고 가는 일에 익숙하다. 본인도 원한다면 언제든 회사를 떠날 수 있으나, 아직까지는 그런 생각을 해 본 적이 없다. 주드에게는 별다른 장래희망이 없고, 그렇다고 지금의 생활에 별다른 불만이 있는 것도 아니다.",
       "status": "예고",
       "image": "possum-mx1k5uhs.jpg",
       "bgmTitle": "Where Is My Mind?",
@@ -630,7 +630,7 @@ window.ROSTER_DATA = {
       "color": "#9F7AB8",
       "colorName": "",
       "relations": [],
-      "promptEnc": "WESLwDYxJdk1nHne0OhmelONEOW3Z/gVx1SyYyf0ozsp90HoFQ/pNNJAGzrkIY4hkUnLuB50mXB6bmEdPm9TDi+Mp5KhQSC9dJzlvaeqMqn2dePD44kvd4x6HwyEADfYg6nntuqbHEN0vsBfYHIWSEXOtrP6DBlWovcv6NKSrACGFaeTqcKIdwBbCaJa6vp3wM3ty1gWG7EbZOBrQjuu23NgLZ0fOSbk0lVgjyxbskXF65XgDgC8hGKPHCELvXORv5mqNYQm1ucZZ8amPmB5fSwerunl/kHCc2l6BosRQNt3tNs/Ndvb4n4XikmoehfC79R0qu/SDKRhS6KTmGO2liv4lp4kLoNlCBcc6gCV+SeJe5smbiM98ZqpLADKF2Rx3bo81DFFBWiFgITF7NlnG2K516QdQUU6jrK4dg5URGj8BajIGFIga8hOxlvIEduqeFBjDFDULKwQCz4sxJU3aQ92zMdbBzzPwHSoyCGbmn3hLwudowEKWZ6U8Z886RCufyzX87bZp4I+XN4MlHu/DdRN5fdYj0QD7pOXcvg82CFL7QFMhcAMZQ1DMsBKMyNZ/XTF6p8oNwV+b2r5++teKpUvhf3qda7cUEOsSicT2HWSIlTKvodmOpvQALIPWkzzTMXjkXWy3mJNRdvf2qRmc05/EOqw9Bkc6+o1vI0pIfJ+aYL3fEliTL/9ftNfESXUDgWGFICodOM0HGlkkOCMNmunrsz3h9JeqKoG1E4jNVjRJpfDyOP1TQxHz7XhWgqh/oi/7hjT6G5uHRVqwYql/vitXMcgKRiTgjCOPjp4GNA9rXkJXLXtviGbayCdOd9qJ9jsVi5NeCiCxgpIBhB1XSCyO9djOuq3TWARp1cfSfrrq0wgY38eT83247lBJ5ZUkTLRiH9FWjvTu5wHeRb4gCcK4WSZotsHbQFVKGL4AMz6QvMebfjpUm2thqpr0mMXQNjdxBU/",
+      "promptEnc": "ULW76s9HHStYM9Tej7OrogtQuvDWh6+w27MeMn3ziH3kwV0tBwUWMZXC0PQFlDrU88NKCr4svejIDWAHBtWocnWoOjk9AKhj5COaoUoizEdiRuh3RC7bKB73HgR6uoPSWw0hcGeIUOYUqjhYOOuSUoGJg6nG9YbbYp2MGPRsuLXTAY2BjCKObGwf5sRpOPCQYkfywxxG7z4D4zF3OGtXJKbf56zUyF9Xe+SQw1ryUt4ofb28PyixT0wKNEdN1B4afZ9axIBRWt6A8b5O1tEImyDpjOuj5zFvEFFRuba+vf2s8ECwnHnhnSdhnMoFQAV3P4Kgm4Sb7w2CezsvKVizLPJ/Fyv7L9GAWxt5fb/UBDoozB2Gv4KscRGhcdvaFGBHbRwaD18CeIXuDHtimQPZvLtMsRgSL5z8NR095D6hzIwlACfPhHFp02WdvIYwGLNC/zXphmwO4oiki7uO3PMLYIZRi2jmEu4gNuNWjx6oPTN5AGupdLbHWnr91oVfi6mUgeTnlSC+SJ6fxpTvV9PWa//7GEkNNENqrIDWk09G/xnQbS9SyugvmYdVflm8kmeL3ZHB5hqkH+1NG6px1+xpGGk8hkHV5UXdJajeld0lH8AByxVjgtzSPhIjK5vqop6zExMZgIWIs1lFpy4H2yp8DJDQa46MEm6coviwU+CLp4y8uDP3epehGl5FNX8gF+QqjgAs5XI4v1IBhLuSB1phP0hVSWcec2KcWi2K2rdZV2D1A6icwPtS2WRFOu+BCFwSFWERoxWwT0zKfAmyUyb576Fnu9ownhYqN9feoA64PrbN8EgvM11lB65c0I9oIkR0OpDNwRvknuvBkCMpH3KdeupJMYe8JujvZ0uhGbW/4hBmnoRstYILN2ui29vapiwmcQ+oQmON3bNNCHJvlCPslEhcCETPk+KPrHKvzYTi/xt9/5cJJ2YO3r3OzqjioPBijGK8Z5Jr",
       "reveal": [
         "name",
         "photo"
