@@ -683,9 +683,9 @@ window.ROSTER_DATA = {
     },
     {
       "callsign": "FOSSA",
-      "name": "",
-      "nameKo": "",
-      "type": "인외",
+      "name": "Iver Wessel",
+      "nameKo": "이베르",
+      "type": "반인간",
       "position": "",
       "age": "",
       "height": "",
@@ -695,7 +695,7 @@ window.ROSTER_DATA = {
       "intro": "",
       "personality": "",
       "history": "",
-      "status": "준비 중",
+      "status": "예고",
       "image": "fossa-mwxo6rmq.jpg",
       "bgmTitle": "Ain't No Rest for the Wicked",
       "bgmArtist": "Cage The Elephant",
@@ -704,8 +704,11 @@ window.ROSTER_DATA = {
       "color": "#FFC014",
       "colorName": "",
       "relations": [],
-      "promptEnc": "rrCzPfmMgFCgkhSLRMvdGvUe8VxKW15d+B9UFSkz8iPcOzFvs/YlMUr0su2mV0z76z4gr9n+vzZafV4/upRta+XK6UQSQyRVKyvbk23z8Rry33NKA0/75ejYkBWWUzTILjteM5A4QuxDtCdwZ91AbmDtJ/Oe0JtfNliLtXG5l9uLQ+dK6JirxbaLiN666r0GeY75Agwhbdso0By5NyilYo2MSQSrp3gCxrdmxSSlBjkRBFzO1rhz2aR5v74DwTu2O6rjWWZ/mTgifaiZWpmpIh7eZt46Fl7foot78XFFoWtlEMkvO7PRZ7SfAzEhSpJk+LQ1SWXgT4/BRovjfEO475GhTXVeMXDxcDiGMyQT6brs9mMHbvtUnKuNCHoUlKlyVr9npL2lb+/INuQxwmKB31fgCtRFpndXtY3/63F0ptG4LSUJoyp/47mshqr8tl39G2y/kgvv6n4QbDq7mG1ezrn4bqM+Kj50XnXz8/ZD6KW7LOM3mgO1gdks8gvCR0X3nC9VM2D7O5tWPWvwoJi+pszGCyn/EX+HCzESNX1g94qf3HckyN9RmAbSjfHJRaXZpgAuyRreQcnCh2IVR00z3DwKT68ATC7980D3fPPSpQMRxFwAas+VZPsQIH9UmxKY00hebWcJbZ5pc3GKq311khM6Ebyd59ygMy2ES0qY2/vrpjE5d0wfIQD7M7K4dknAGuPZeT6VVNqNOHzJkspVfxb6pgPaKSLL0lHoWNdxo2VIcwrukgApt68kRuT9djoeEBjTgZZgyFK9EjpbYkFbPYMI6zP681SiGsdOv4y8vkvcU/tmEzBthNEAHjwLxjKofVmE0cj703cOk2wiWKEeaP795SWaEWOl",
-      "reveal": [],
+      "promptEnc": "3wUMLvwst8kN4mNujbdLcTkD8hBv3z6ZtotF7fbh12PBOgTgkcO7l523uG7/aAiGrswiPuEy12evQYGTFzK8XKfs6nmBLhW7rDiJS9W32HooISZ2kiJ1CDwLbMUc3JWHadnuWg0QKQJdORY7XLeG8/XZh6zPwoYm04C6I6qNasv2YV3fn0+R6qpa535hIw92K3zeMRhriC4DJ8xAPUxcT7wo3e9dhG3CH66VNHN+AelK3HfT9IkXqipM6L/7mgm1AHI/KuHbqv0nbXZP1aOLMN1ekqS0SikcR/7/tl9vkf+OBH7vRDNtQ2Qs4oUQJhlqHzu5oH8VsUTJpgvnhA7/j8hzemilTHlkkpSig343kWyxl/rVO1jEE7YtsP0MkEzxmPr2ot+5jRoUhlWG5r6eLC0hFFdRqM/BUltVNyaS6wNVpBWM0Xkg6Lgyv2juJnHNi6nv0tWHuLhbP2RldF06JHmfyeqeTyV5aNXOaZ+wvzjfkVEz5qey6/2nXsgtYpfaaNA1MDjwg74G4IoejNasOU/2tE67msDVwzw/4fDYXkOwZxzWy0j/cniKpjYhdh3Jh8Wnr/Bz//fyhaVy/5IlLpnXQspKQqyG92ZU28ZLZie/HT4mg5zo39DBAwlneVZ9gYevewTZrx6BoMSzyLrVGRzt9UB2Q9T7k4xDvc4R8UrsvvSaOj/7pNIjow7nPHWqIssho0LKsPd5bkwlab9C1tYp4l9UKdXRPk4+9ewNruXkuzUB45onrj4zeisj43U7gP6xLqtPhuNefsaS1hIfosyPc/plTkczBC/ELeM/l6FtOvuRbSNbe+hS74KP+aIclB62drkWeAiMC5axdXCOibVJNAKMJP+U",
+      "reveal": [
+        "name",
+        "photo"
+      ],
       "tracks": [
         {
           "title": "Ain't No Rest for the Wicked",
