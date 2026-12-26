@@ -70,6 +70,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "FpGlazn9qi5IdkSkoZoXFdeJDprQTUut3a3MdA+vy1342uNYRVKX9QNgoyTOmh+T+fd74ljmhli0NOKehj/nPjqF1hgJf+U81/RRpwYyRc9qss5wEqdens4ttdVrTpTfw7Bdk04gotxsO7gbUzNlyEYO/L1n4jboESxjUVi6JGs1+jPUCrzykuzHCEC0gW166XV9lYqN+F9AWN0ndFIXUPwJpWpks8hDcNiOGATZZUJZqFwsXOgHWBUG1sBs1SMXfTh0Ck9CJ/3+ctE/gGOngiQ4FKAv2n4ESGJiN1e8ZT2DuKCHByu+p7hCiw06A128oD0CCxkRU7ilkyOwfhNgLFJ3ybphnBqa8b7FVzdoIvy828G5EhxjLjip78SQCJRMx3Gj4m1K3Ta38KF98V6CNQqkWasGCfBAza7THLQH96tHgjzSCp7q78sWlUg9SEJUDBVUa/zvXNeJT0ZYjTZzSHVN2ChOFwIUfScMpwnu9FFLy/j0fvy2mXfhAoDxyrfZsQnfjq2+WRqWbk4nyXrZ0EMjIKVq4cS/6dmwg9OLsrkhA2zW03JGK8aIf8fUR95HUI7KPQCd4UfZRyh7tmcj4f0hI0XqzGaocsmvZPos20RaVJrJPOT/E/y7Kcp3Dcjo53Pq+sHZUDt1v05ZNU5phUDCMacWEtmnGJO/+UJ5RY5YL7liAbqXfHtyXAV2qL7yF8vDMPsbNdyzfXGqA9VwFgkj+32Mz9O5n+/MhdxBu8TjuphPLPbjXAe5Owr4BOabrD9xE2vzSX+DZzQf+R0ejBXshHLZMbK3KczekZWEeiuM4s4sv/7Cdf9xiZgOrnD6RP2w9W0p/s3lWuZnN6NQcIurnITHtRwstVLO839fZcoVLhrFfsMb4fpSelj9P+L9KKzAS35I5zkDoTaWtWg4BQE8aisad4bwsTnvHLAXgOiHOsCdKK/QOkpWD7wi8UfnCcxs7nPXtrK+bu+J/24FE4WqGSosdbLtgLifm2dvCad3+9zK4tDTx2fQMGbwEKfZ364TvtXK/hmdQk8rQhDZzPje7f/ATkA=",
+      "reveal": [],
       "tracks": [
         {
           "title": "Gap Tooth Smile",
@@ -150,6 +151,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "1wPO3EjnS2VO45Viz96gXsYUIFR8WGSzQpeKxSweNhdGWKjB3YittJUQVc/wH3RgOwVtAIl2jXrxSJMfiaemDn9orVcBmYQJud1ioXID6AIOcbqeupH9mgAQ9JRze9nh4T/Y24rNlcXqOzCXQXhlcmbOURRcTIIs5jDlrta084Broa+zQL+uUqG+LzfhbwOfFIdb6bCHqdp0e/eL77M8Dx2J3n2QuN6osADGCp6B8YbjzEvklZjtUVcRFOADgwO4v7ykUWFQiEjlzdsQP5+SON2hkgupDr4K0MG0WVhtIddBJYIu2t84eo7NS98TwkHGFrlGug+Lj5lytn9gORICVPYU2sE5iNESkX3vlv+WOW8940N/TfzZ6XzxXyClVM15lJegQiR9ZF28dHlQtBpiZRX6xjIxgXyO6TkEVg5yq2LcpAadiP7Oq8XBJ2Q+sNCrAAW0zchjfM0Cg5zZlaEKr3ZKFH+oZzrbp1M3BalNsSIRXIiWor72RSYU0gYa1gUzuahsnWy6EKBHdhw7zw77sotohioL9lHMUW4EvWFz4PG0R1AnbdQdQbJbPEnDlbw8tvTKSL/b3bPb/41hELSoQLBGfNwnXgkyc/681YPZDvzGSI6ysD/3lB07QCRT1RhkX1oiyX8m0kEGSzZyxTUjpA3B/0Ecu/n7XC/oO+088ropztbc56D7ECA8VYTVInGFidHE64Lpa1kKB23TmxIMr50TuNgyjFDbVwJBCF6rxKY8qCrXaHOGqgIbr2rQWIh+AucoWhAlySPXwDq5t3NuRVwJcRt5eo+IvM5+PQOc47UDOTZ3n4AdDkblXCiWed0=",
+      "reveal": [],
       "tracks": [
         {
           "title": "Dirty Deeds Done Dirt Cheap",
@@ -239,6 +241,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "DoewQ1LXbpBWOQzu7GLXWpqx+4WUIlvpeuDV8UlunKutH5nzAX2WT7w48dCUCoOh1ajS64lTQTj28+E/Ot2mZC/VnTMKfYY8wBdXunMszb9Zx2/v4e7pgXXgNIm9mqcUmqe7OiREGKKmMrhdzT0ob4GzKpVEWMtJFkcLI7fav/zfEO1QyNzLBlEO/41aiXnVq/8FtpRrsiIKBAR/8f2s86DXeXcAH3SodZ8/UOIeHYw2TpSDTqHnpbP6eAGMWKPPW/vY5a0aZGI57iDZ6yQXraedrT3LLfR/RUzPQWvpXs/ztb3xBwww7uhEPiEfBRtTUpqrh1XQP4jz/ImlzCrXbGcbkmloDihgUWr/NSACzJCKhNET54rCbnRguG4cBOpCFV6wegQDPG6TI36VyIX7Lm/CcImpH7HpYsumIdAW+dm7WXrEhICcBl36SOj/vv6C7TkH18kN1YirrFjHFSC2oXD5v5HCiRlDiQDVfVXVKLm0ApzunUxRspgRVJ8GhrpvCGlTjEe0ppVlHNxlA9YRybWG7S1ATC1pwoaUT1SuiiM2Cuq3HFXUqanPcwgvWo3GKk3VHTKjYjQyzbZy17A1uo0z/GUsY0quldGUP/+KwzJDKO7YPrADst8cfEq26fbegul3GfvtzAzBvARnnP6WGFMgrk0VhlWgZz2aCDXbzaB5ZIUka3Ie1EmsVhAF0dqGbH7zprAoiJk2Rhlc91oyt9LYpX0vNJmb2w1DD1LicuU/TJjtV8HyK/LaUoyzOz0yS70mgh3zFLWiT50n6AcAXql0UUnSX69iIMm2S0bL8UIYHYjTik/YhFGdPTtts84+EBgSMHCOzoqI4TTD9C6ILZeKjnmU/3n1essK6B/tZmvHAqzZDjhgDb3IdV08csmQ2DXOgUBawmPYVs0WerUvl0EO5ztq7q0EP3qn4NKTNvCHEkjdofha2xCQhd82fIp41Az2flwkR5OrTMPiD7ZKItMhRy9sq02u87AXgRisx09PSHm/nYuBNJyxzHPSH2rNKJRflZznuQd6iwFg0uazHMAY96VitTPT5IRBtZuzygd20SYpnNqAzw4Ut/7Ju94yu0e3xNBslCW1TUaB9Urp5k7DCqMea1OE3nmQ5YnKMXr1nst64x6/y7BIKNch2qLREWjNkyLLugk22Nn5E1KCjvKq1OSTcC5ix9gaJe2ZnUd5QkoZ3am3lTl0Gj7UoNOv5bBgQXPdJ7WKVCVGk3ObU/t8shr6em8OSVrgEKRHumjb",
+      "reveal": [],
       "tracks": [
         {
           "title": "Please Please Me",
@@ -323,6 +326,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "vlGj65BqMUfc5s65jrGaFEre4q5FEgAvjWs1qwV4he/wGgursPqR2irRwknScbV7aFK78rChVwL8GZsBfgV8PYDLuGS4xl02qII+utBrSDJIii4JpmiV3eODWX7DBuhYY3WhokbvxfCYjTFzxC2MoqkdiIiDnGP+Lo96pJuKJ7PJC7soSuZxq0MjF512cZw77n4QAA6EesmQGbc0irMTiLpjXB87Jfq8Tghd3x97/NwZlwZGdUQtaOBsqZ2w8Wz/woBTaewkI5nj8S8aXpvIHPwj/bIjIkX3bNIalH/gAwCoD6GaV7k+aD+WX0TFqk3TP4GQ1XZyNQT2GC2GnOhJY0vNkhTqtr1R/jTOsLZNxxNfGCe4NXvfmUoas/oKK8fFTKTBqqBo3mbsGklSZn3ALA8cVWr1GwsO3aXbhmiQducwUcBC5rzwD0N0cuV00YIXBgVX5zShngqhm/JxTtYpfplDGRormXdtQf5tU+BK1WGY6QeoQuAJ4kDM2UE8GPpWCmjYt7oENXGhE4pcnRY2Dc+qLizm2AHD37IjsIXYkGe0hp/WPjcjIA==",
+      "reveal": [],
       "tracks": [
         {
           "title": "Orion",
@@ -411,6 +415,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "YqcfZxC0BATHIuAQyazuEuWeN20BA0QWCyXOTNA222wfkOFKOfzzVGPJqmrlD7+A1ZlQJ4d7ZB8wC15qpnUoh6fqzLJG5t6JA5Fng938DE087Nj/1jUVwQd1tlbzS+lisFWS1w8aQGEQ0eR7dFRpDl4VAsm9nNKWQTHyGbdLU+owB5gnTdMJ/nj0TEePXgki9E5njzOOitkzNh+VbAR8ear/LrD/i8USUMPXxQUz1rEyOis5jlM5oLnNZ9OwJ7sFtPOKPU+PXKcI3l+SNXQsCnZ5sRODsSauI3f8/pW6W5hfYe+W46bMuI82D7zNWrTHQw3ntPDIWEa17lNC+WfDmniwd6VFk1jtvaYUnSY0KwdCAUGzUnyx03hSmwrH4RnlXLvYZQrqkVkV3kWRBZ0rb/HYdAioInjQZu4HsneaGe+0ny6QIhTjy52UwVLLy76Y6MpM3tfrqrqaw+qvCz+xu4PvsF5FDTyiehQtFVCIQxVhDsIBn8wwgnjUTvoFKqTc+JgAwTCXAe5Fl66U/trJEZ95uWpuqEt3qOMm4xrV/zflxJTT3vgZfWpSJj/OXv3fQg4Y6hqFNjdHyCjDndGK2KsZC2+OeG+z+baIyu5JNhMORS4878RwBoy7deDA/AFjZ3boPmmiGRIXLBTt7RFrtQk1R1uXHufTy5S1Pwht8hUYNMtYuhLxeWRaSsoflOM3RZ/U7c/lxQjF0jgdRqlrTli7Eoakn3iFi038QkMlIvrlDXIhvX1q+7USPzIryrsCCMJB/CTdfLa09TGgLUy8GNms7n/Hk4sWY/9V0kknGQbWgr7fo5hRY9r/MTZwFfg8kGomCuiBZnWOP05mpWNnHSMfr52MJejtSO/fYOXPGBlRT7qTb7kfBwnpM/DJX6K+pSRnA8CCVYR+y85+nmI9BJL5zh7rLi2TQqEdPJEwatyDnzL2bcIwk4P0s77YA8OpmXAlwM1FEXTCXpbF278SFS9lcEU9AtYbQdD4JODafZlWC7SHdmIRM+Mhxc32r8Mpn2yl5GUO2q5faglTiiLJ4L9TAoKH7DEuJIG0a/HgQLDyL0rGL+2LbKDyQ+FlQhffdAbblXsAd0btSZ3wGnAqiBG9Ol9Uwr9IPGpiOyXe0C5ZKwXr2Cq1IQVC23DfS/Wl63OwdqUFUD8iSUgEppAu4Aomz+2TWF8hrlrqedLbtcu1IQnGSrvpn54NixxaYqF8Q118WqEk9xka5NMYY2S1FGX5V3qEBCDGb+dw4N2VtM2RYO4CdY5FHff+YPTMjo9dG8Ve1GdAQ7GedDAdxBytqvorJwKOy5Q=",
+      "reveal": [],
       "tracks": [
         {
           "title": "Lust for Life",
@@ -496,6 +501,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "Q/Z/Bt+T2UKqVyADAtbY/xlgLdWuwQ7cBt/t5Cz5OeUfFytLwPJvQa2718pP4OT9qNrMEigLjmuf5Te+uDJQNcZT/jmXEp9UlGK6C6UnrZbnzMgwc8am1Pbg69R+k4oOpDphC10jXnqqS0dPd/yX6IzBmQWWYaJtnlgokqXNlG2ndQnOJSxrlPvxOwMZKSc8AMGT+/FtYhClVQe8uKyBPQ3waWpOT0v2LCRhVMhw0W71XTb7vTDhgJsP/5dsct6EKBjAHZJPcR8fVtQEF460xbGcZdo6KzHRY88BVTiaWQuF7LJlfBmg4qC2V9r1rtqsUcj197p9zRdnGwsTkhUKxIp7EO+c5GOELSSVpySDRB6JkJrRDjxvDu+mRMAz6yXA9lA//s9gzjnERZq77Mow/tZrYt9CrMS0h6fkzqUz3SlkHAx5gJZGdr97pLnO/B1F+U5DZbH4THrPecQb697irEEbcHTmQpA60kMDwo5hezvYPtUCx9nU4TTJrSyLIbtJfJE+vucLqsrtF2COQkoDuuv1k4Zee/CAg9XJXMv+To9cL0Em48fFUg4K3qo3HqTHHFzXcvSNU8MVe8N+ypML9Vrob6pBI9UVk2nBinSYpjPVbIdh+yEW/S+h0QXZVym5eeCwEKGORwSfuSEG9kKDvKuoV7r0TxMCNZaVBGVEzgzTfNIjNLpkccW0GmLYd2yNq+ObALsNS/CgIjptvFQzq0qds0DxvDaBXPDMpnblgMz9UdhBCWcmcp72hTG/1VyeA+GULLoL3Wc8+J4s8uZEQl1i8krTMGzsRgX555sOM3ROu3n52CJ3v8+HOGt2NVQG3dDLml3eyJwzGKtuA8QqCPl4",
+      "reveal": [],
       "tracks": [
         {
           "title": "Red Right Hand",
@@ -515,8 +521,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -581,6 +587,7 @@ window.ROSTER_DATA = {
         }
       ],
       "promptEnc": "ChafU4IFVDd5c+wehsmUiLwyATMpO48pi/FhmXNA3H0odtQSTK2WCAzCUW72/lhch4wgjHBcg7HJtCA2/Zr2Rd/gF29ckpfC1FxaM0aIXt84vDMTll0i953aMYWmTWS5DPLcN5mki4ddFpum+8mF1dmMUNO35ssjV2574vZhdAH/9bmMmyE/r93uZq1RKgSvrPvxpHPn8dfGhMx2A6eOO8i1EE8xy6lbvNe6e7i/7NMDy+kOZmhDktgyLuGpNdGUpK1VCdBpBXhkWOCn7at/e+CK5w+oMgQOX4z/6X1jfk9w8DAlFeE8jwtAgJrYrTGCCdkEeo2yWPWDoMP179bF16F8XFa9n7tRgkdfHX7NugLd8vCIrJn6124/6HqzUNF29Fe1Z3buB79SpQSkYtad7Ud1wYAAuCwfjrU1aCGDbQ6PymUXYVeg90oJIO75w+gg4r5ZWlVJ0DcD6iXRq370bElw9FKEHpXt/Ixqu6v9hQELypvRe/foJn/a2CFVABHSa3G8Cn4ILiQfCBL5Ya3SH+1NmThhJIN+3Pk3w+nzNClHcYGuZko4wGpTxr1n9dwMN17yy+Tkdq6KtcHCHAUF2MXdZ3be6TXr/R3bC5i3OWWbVTcz7oTsLFGo9AfjkPjOeOID6+fx4MZaTsGnPt5RuQdVOxhemTzMxhpCyT/q1lvBnPv73uaFUSsrqJYkOe3ePqVKEQzKudvZsexs0uzQzKPgZUheJ5+URoemmsruCnYioQUQw6nziAWmkPTqJrgUKMkrHdXE4AO9N2yxcO5BtyzWzGtK4OA414Qmrik9OPyoPe3yKBUzZYm+PcIwBQLqb5JTLgKSGB5QwUExr9CqshblOS77OLZ7NtT0amrnt8MoVcaSPuDTHTCaj04rCMQuAsemj3dI81M5ahlOqlllbmgF4iUEfUMiB+/oUi3dgyfP/Bq6IaN3u5C8FBUdTKHW9eqGIcfmeeTvLWOVfn8F",
+      "reveal": [],
       "tracks": [
         {
           "title": "My Man on Willpower",
@@ -602,8 +609,8 @@ window.ROSTER_DATA = {
     },
     {
       "callsign": "POSSUM",
-      "name": "",
-      "nameKo": "",
+      "name": "Jude Wonder",
+      "nameKo": "주드",
       "type": "인외",
       "position": "",
       "age": "",
@@ -614,7 +621,7 @@ window.ROSTER_DATA = {
       "intro": "",
       "personality": "",
       "history": "",
-      "status": "준비 중",
+      "status": "예고",
       "image": "possum-mx1k5uhs.jpg",
       "bgmTitle": "Where Is My Mind?",
       "bgmArtist": "Pixies",
@@ -623,7 +630,11 @@ window.ROSTER_DATA = {
       "color": "#9F7AB8",
       "colorName": "",
       "relations": [],
-      "promptEnc": "ZNnRsXe9ZnE4/hhIX9Z8ad1Zwakki0snVQJp7hIynjtp+t11CHblgW4S9unkNRQHJZEtan3/DC9dlS6YqBgjAgFkXskn2cn2w9E4+wp+ApXAK9pZ/bi0yJzp0h3YZ84aRUcjunX4fN+lU3KKP0GMb6GLd9MEYj7ffzO1q0Sb1HUH1k0PWTAfZ93RZjpSGH6S2HWQ8X+1q3OrLNrZ8vxYAulXq4zAH8aORNPU82nK5Wgv55TBhg+tae+4DsuXc5c/Tfgj96e35RCzJ/21HUqF/cLTPqTEjv0EjB1aq9QL5uPOd0j3qxZQdMBS4rgB0aKySJCjbI27ZV0PKmyqkMKQAghqYlg7MvTYmIKZ6TRstlbQvVsEUuqxG79a+5EQ3XAzuy5Pmgckn5ZgCl88av2LWw/FgnYDByMAjLw6dD6JZxg8HrGGwmM0lchcI4ftSMc/yjuO0A09FszgD3v+QF7cSvzi6zeBq61LNOmdAgeDme2XtqBiF7DJt0ZaElXduxnXASluP5QhppDLlfGgxnLj0zCECrs/nlivNPEk4Lmk9wiV1ZBiftpBBr/djp9cXB9xw0Tt9SxoGUhbaYOQB+rwMa9CLXTH/T9pzB/HBr/272vJqnMV4aEzoZ2qXRXrb8LOcesxoIskHGKTXXASFjwpaoreojNOjQAqxXiLrFri+mzpwBBxHLh3Uxqa6fsGxwTB0bYkyS/ucBYDsREsk/ZQOGKWpVL5Ao91BCpVf/NENSKRPTi6cH0rjyjFP3L1NtCszaRmLTpuYerXJ4W4o/iH6S1zGHoRo/CaVLP69kF+bjT34Gj1ll6HqQ6pPbuFRolT91sar+5Q7CPcDYTIvNEi9/wN4NUHOFmcGPee/v4Xy0moOas9mBGeXo9haNurirT6Zi1YavTQW/nEYlg0EUnWutKfJHX3Xr4AwKsFMKBQpYn+wiikS4WK2XWC1iuwICTFy9kTi9wh",
+      "promptEnc": "WESLwDYxJdk1nHne0OhmelONEOW3Z/gVx1SyYyf0ozsp90HoFQ/pNNJAGzrkIY4hkUnLuB50mXB6bmEdPm9TDi+Mp5KhQSC9dJzlvaeqMqn2dePD44kvd4x6HwyEADfYg6nntuqbHEN0vsBfYHIWSEXOtrP6DBlWovcv6NKSrACGFaeTqcKIdwBbCaJa6vp3wM3ty1gWG7EbZOBrQjuu23NgLZ0fOSbk0lVgjyxbskXF65XgDgC8hGKPHCELvXORv5mqNYQm1ucZZ8amPmB5fSwerunl/kHCc2l6BosRQNt3tNs/Ndvb4n4XikmoehfC79R0qu/SDKRhS6KTmGO2liv4lp4kLoNlCBcc6gCV+SeJe5smbiM98ZqpLADKF2Rx3bo81DFFBWiFgITF7NlnG2K516QdQUU6jrK4dg5URGj8BajIGFIga8hOxlvIEduqeFBjDFDULKwQCz4sxJU3aQ92zMdbBzzPwHSoyCGbmn3hLwudowEKWZ6U8Z886RCufyzX87bZp4I+XN4MlHu/DdRN5fdYj0QD7pOXcvg82CFL7QFMhcAMZQ1DMsBKMyNZ/XTF6p8oNwV+b2r5++teKpUvhf3qda7cUEOsSicT2HWSIlTKvodmOpvQALIPWkzzTMXjkXWy3mJNRdvf2qRmc05/EOqw9Bkc6+o1vI0pIfJ+aYL3fEliTL/9ftNfESXUDgWGFICodOM0HGlkkOCMNmunrsz3h9JeqKoG1E4jNVjRJpfDyOP1TQxHz7XhWgqh/oi/7hjT6G5uHRVqwYql/vitXMcgKRiTgjCOPjp4GNA9rXkJXLXtviGbayCdOd9qJ9jsVi5NeCiCxgpIBhB1XSCyO9djOuq3TWARp1cfSfrrq0wgY38eT83247lBJ5ZUkTLRiH9FWjvTu5wHeRb4gCcK4WSZotsHbQFVKGL4AMz6QvMebfjpUm2thqpr0mMXQNjdxBU/",
+      "reveal": [
+        "name",
+        "photo"
+      ],
       "tracks": [
         {
           "title": "Where Is My Mind?",
@@ -657,6 +668,7 @@ window.ROSTER_DATA = {
       "colorName": "",
       "relations": [],
       "promptEnc": "mmEVo4qD+fBdjKo3f9zZUgMtpCZiKsnxWWHJwfo7bfjEstaU8GOQ/FE4PwS6eBNuJoOZM3Ok569z4hjBFOybG3jpeHG41+9wKbyZvZBPQ3UBOpCynCL3FrqNiIPOdVagT2jeckFBV6B5uoRWmR1KMhkM5Baxoei42zPAq/Vh60486TrzXgxJl15yzVIuwMVBOImknNHpjjDK4fnuAQuIIUMcaMnPH3cj3sWhjJzKx9dXCXdrRFyIr8NOf4gvA+d00tobQ3n8upR5C8wcXhrwcBCrjAv/UaEiUkrOxpiQI1Rz3YFQd5y7uicQEhznd2vHfhnw6iTefzNMndOSDQZ+6l8rNZhogI9ECoNuKPFLAY+HX0fyugeZaYllsFNkFd/l6GFiwWj4HDEFzra5rjKp96UlvsrlSC2/tvROrf07EFf7KEfNgVMTXA+qypzWnztYm/sVySKPSrBzQCSrHKPIg957PFQatgQENx5zhe4IbVzW97jeouiZA9JOHbXXHRLytCjrrxYUBZ7XsveI46mvteff29OrdJ0Dlk31rCmfAKBCqKaAg5uvyKsknPT6ME6sJLIjKng1geHsXVk6ekcDl6I2a33+k68I8zYY1WBMYRL1t6gMy90K34r3+reKrESZjx/kP/+RY1YrTN1Erd91uLemoxmkumP2Hiptoi4ptgXDW+GW2lD6GCI4cFkL78P1kbmMDAhZXqn5duwJ5ZOk61FrnRE+fUeEOq+u7SxcU8fuMXP95dtcZS3DdXIilcsW5TcVXGYWjk0oxp2hJ83m+lFDPZRCwlY+h2qP+FGO9JOCSJbyGTJMHSiD3ywZfSJY+OI2aFsL8pRWdkCldqoGM9kww659tE/YoS6aj2CniPColgLQjWMGDjMSk5j0bx+XB/z3iG8H7cSKtcgqGpg+dpKaxADcaY28Yp2w",
+      "reveal": [],
       "tracks": [
         {
           "title": "Ain't No Rest for the Wicked",
@@ -690,6 +702,7 @@ window.ROSTER_DATA = {
       "colorName": "",
       "relations": [],
       "promptEnc": "rrCzPfmMgFCgkhSLRMvdGvUe8VxKW15d+B9UFSkz8iPcOzFvs/YlMUr0su2mV0z76z4gr9n+vzZafV4/upRta+XK6UQSQyRVKyvbk23z8Rry33NKA0/75ejYkBWWUzTILjteM5A4QuxDtCdwZ91AbmDtJ/Oe0JtfNliLtXG5l9uLQ+dK6JirxbaLiN666r0GeY75Agwhbdso0By5NyilYo2MSQSrp3gCxrdmxSSlBjkRBFzO1rhz2aR5v74DwTu2O6rjWWZ/mTgifaiZWpmpIh7eZt46Fl7foot78XFFoWtlEMkvO7PRZ7SfAzEhSpJk+LQ1SWXgT4/BRovjfEO475GhTXVeMXDxcDiGMyQT6brs9mMHbvtUnKuNCHoUlKlyVr9npL2lb+/INuQxwmKB31fgCtRFpndXtY3/63F0ptG4LSUJoyp/47mshqr8tl39G2y/kgvv6n4QbDq7mG1ezrn4bqM+Kj50XnXz8/ZD6KW7LOM3mgO1gdks8gvCR0X3nC9VM2D7O5tWPWvwoJi+pszGCyn/EX+HCzESNX1g94qf3HckyN9RmAbSjfHJRaXZpgAuyRreQcnCh2IVR00z3DwKT68ATC7980D3fPPSpQMRxFwAas+VZPsQIH9UmxKY00hebWcJbZ5pc3GKq311khM6Ebyd59ygMy2ES0qY2/vrpjE5d0wfIQD7M7K4dknAGuPZeT6VVNqNOHzJkspVfxb6pgPaKSLL0lHoWNdxo2VIcwrukgApt68kRuT9djoeEBjTgZZgyFK9EjpbYkFbPYMI6zP681SiGsdOv4y8vkvcU/tmEzBthNEAHjwLxjKofVmE0cj703cOk2wiWKEeaP795SWaEWOl",
+      "reveal": [],
       "tracks": [
         {
           "title": "Ain't No Rest for the Wicked",
@@ -723,6 +736,7 @@ window.ROSTER_DATA = {
       "colorName": "",
       "relations": [],
       "promptEnc": "0H9/lcaqEF9rSJh0MagTVsEzJrNXUn+VQWAy1Th/5expIPRKsHsFOS5/WvCgAX4yeAreBtNeZgub1ikzsvw1Sq6pdJENDF2Yo1CaYX5iGmVxAPMPbROgJxKjflFJslXpdr7KePrb1HSYAq6ZLXlMCdJolGOMSJxq8Zj0dnDQm9w7WwqIewT52BBtoEummYoarHfixtAN2uKPLPs3T+0xWEzh1YM5qNATSng2lbafWEBaAwJK8bftKZsKhMjWKBtyTFhGtaMlmvTjio76ulGwXX4KBLZH7CcWm1RSMRUo6twfMxMgGA7hHySbYP6gtiu3ENbERwggp80EfGn0RKN6jNwBTX6jqmjNnHKrfJOyMF+2x7vLwr+en1nVWAKwID926svFBB2O4qmxlA3r0tA59coesgCLQBYiNCwaS5DuNwiVIfm+ViTjRAq9Jq9EVtYteWVN+sVoiNMDCKlSC6lK/skb69pyLAIvkA3bcWB+9YKwbqc+wsk+2B8bWzEuuTvpfgJzOpaZXAYZ0kwAT9UW4vQo5VV1ES4ZFYJMvst/yn6701xs/j3g0q+ci/lTSUQyvfG2dwNf+rrYAjiHz+s+L/8e8Xb30oxQgaWbA04MC/0yk44bW7mWPl7nssk843ZNSwBzaBDGKj9mfe7nIR+h9xYBT6BlvQEZTgTl346WsKesa/1o+2MOAKdOOjl3ogH8GiRzxyvIHCs0s0Qn1fzJhWRqc90DoHNlG5JIpe5R209vnkr1A8hJtye8GiTUjAUy9d8ufNVVnI3Arx8fU/B/Ot9Ddd41jSQEhrS7+Gj0loFcyOwkp0canIpbR0B/E5pP8U8mCcJwwhSa2gGneSIQgS7bxVqJIeOwwZL7GlkxMLf3NpMMI+B/IS/5naQnQnxo9BUavMLfOBm9AW7tnVGQxQuwz21PY8xwMcTNAXB3wrRZHpDvApyoz44wBQuU86KhuA13VyQ6IRplj40jmJxIhIm3OTg3bfYjLCXs5OV02ORFjKi6kLKI1nJT6o5ODyNrhwq6OtCC4pb9yqBrtxo5o/rLCp6lSuAby+7P4kly4Gt82R/2k+biyV1icHz4PHGGNgCI9AgxDmpAKiQW8dQ3dJsZWGyLOp9D36Wf6TY3HuRsxzXfEeW98EwcscMbFc0pZHu1gCzBghC5rFm7hxeFVRXZu3IL04ef3QLh/1fzqtfbnR9PbcDNDjrqfl71h8wSjP8Z1Nxdg9qX/vf9nig0V5hJCvEj3MZn5vbSXdEyC8skVjNbnjPM8+cOgBYlecF7BtspOtZ1WdyZiIGh139/+yDKbDshzbeqDabg6DJkvDvzUMUKUOAFV9GlxF6I+g2ih0I7t0cBaMV19HXykUFUA2E4SK3kHXFEfDLXS9q+JWzR8d/DTr1EIJ4t9or7lkGCRF1xAGpUTAdxZSlRuA==",
+      "reveal": [],
       "tracks": [],
       "links": []
     },
@@ -750,6 +764,7 @@ window.ROSTER_DATA = {
       "colorName": "2099earth2026",
       "relations": [],
       "promptEnc": "",
+      "reveal": [],
       "tracks": [],
       "links": []
     },
@@ -777,6 +792,7 @@ window.ROSTER_DATA = {
       "colorName": "2099earth2026",
       "relations": [],
       "promptEnc": "",
+      "reveal": [],
       "tracks": [],
       "links": []
     },
@@ -804,6 +820,7 @@ window.ROSTER_DATA = {
       "colorName": "2099earth2026",
       "relations": [],
       "promptEnc": "",
+      "reveal": [],
       "tracks": [],
       "links": []
     },
@@ -831,6 +848,7 @@ window.ROSTER_DATA = {
       "colorName": "2099earth2026",
       "relations": [],
       "promptEnc": "",
+      "reveal": [],
       "tracks": [],
       "links": []
     }
