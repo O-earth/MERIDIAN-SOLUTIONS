@@ -966,6 +966,8 @@ body.rdo-on .wt-fold i{background:#00FF5A;box-shadow:0 0 6px #00FF5A;animation:b
 /* 기밀 카드는 한 단계 뒤로 */
 .card.soon{background:#050806}
 .card.soon .img img{filter:grayscale(.85) brightness(.5) contrast(1.05)}
+.card.soon.tz-photo .img img{filter:none}
+.pf.tz-photo .pf-img img{filter:none!important}
 .card.soon .cs{color:#5E7766}
 .card.soon .stamp{font-size:11px;padding:5px 10px;border-width:1px;transform:translateX(-50%) rotate(-4deg);letter-spacing:.24em;animation:none;opacity:.9}
 .card.soon:hover{border-color:var(--ln2);transform:none}
@@ -1077,6 +1079,11 @@ body.sub .tabs{border-top:0}
 .rdo-pet{position:absolute;left:30px;bottom:100%;width:72px;height:48px;margin-bottom:-4px;z-index:2;image-rendering:pixelated;pointer-events:none}
 #myLinkFrame{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:45;background:#000}
 #myLinkFrame[hidden]{display:none}
+.ed-rev{margin:-4px 0 14px;padding:10px 12px;border:1px dashed #31543B}
+.ed-rev .fl{margin:0 0 8px}
+.ed-rev-c{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#C9D6CC}
+.ed-rev-c label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.ed-rev-c input{accent-color:#00FF5A;width:16px;height:16px}
 /* 폰: 탭이 넘친다는 표시 + 글씨 살짝 작게 */
 @media(max-width:560px){
   .tabs{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:40px}
@@ -1251,6 +1258,7 @@ function normalize(d){
     o.color = normHex(o.color);
     o.relations = (Array.isArray(r.relations) ? r.relations : []).filter(x => x && x.to).map(x => ({ to: String(x.to), kind: String(x.kind || ""), label: String(x.label || ""), text: String(x.text || "") }));
     o.promptEnc = r.promptEnc ? String(r.promptEnc) : "";
+    o.reveal = (Array.isArray(r.reveal) ? r.reveal : []).map(String).filter(k => REVEAL.some(x => x[0] === k));
     o.tracks = (Array.isArray(r.tracks) ? r.tracks : []).map(t => ({ title: String((t && t.title) || ""), artist: String((t && t.artist) || ""), url: String((t && t.url) || "").trim() })).filter(t => t.title || t.url);
     if(!o.tracks.length && (o.bgmTitle || o.bgmUrl)) o.tracks = [{ title: o.bgmTitle, artist: o.bgmArtist, url: o.bgmUrl }];
     const t0 = o.tracks[0] || { title:"", artist:"", url:"" }; o.bgmTitle = t0.title; o.bgmArtist = t0.artist; o.bgmUrl = t0.url;
@@ -1270,6 +1278,10 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const dash = v => v ? esc(v) : "—";
 const isLocked = r => r.status !== "공개";
+/* 예고: 공개 전이지만 고른 항목만 보여 줌 */
+const REVEAL = [["name","이름"],["photo","컬러 사진"],["info","기본 정보"],["color","대표색"],["intro","한 줄 소개"],["personality","성격"],["history","과거"],["track","테마곡"]];
+const isTeaser = r => r.status === "예고";
+const canSee = (r, k) => !isLocked(r) || admin || (isTeaser(r) && (r.reveal || []).includes(k));
 const rank = t => { const i = DATA.typeOrder.indexOf(t); return i < 0 ? 99 : i; };
 const numOf = r => String(DATA.roster.indexOf(r) + 1).padStart(2, "0");
 const LOCALIMG = {};  // 방금 올린 사진: 사이트에 반영되기 전까지 브라우저에서 바로 보여 줌
@@ -1316,15 +1328,15 @@ function renderGrid(){
   const grid = $("#grid");
   if(!list.length){ grid.innerHTML = `<div class="empty nosig"><canvas class="px-nosig" width="90" height="34"></canvas><b>NO SIGNAL</b><span>${DATA.roster.length ? "해당하는 대원이 없습니다." : "등록된 대원이 없습니다."}</span></div>`; return; }
   grid.innerHTML = list.map(r => {
-    const soon = isLocked(r);
-    const showName = !soon || admin;
+    const soon = isLocked(r), tz = soon && isTeaser(r);
+    const showName = canSee(r, "name");
     return `
-    <article class="card ${soon?"soon":""}" data-open="${esc(r.callsign)}" tabindex="0">
+    <article class="card ${soon?"soon":""} ${tz?"tz":""} ${soon&&canSee(r,"photo")?"tz-photo":""}" data-open="${esc(r.callsign)}" tabindex="0">
       <div class="img">
         ${imgHTML(r)}
         <span class="no">NO.${numOf(r)}</span>
-        <span class="st">${soon?"CLASSIFIED":"ACTIVE"}</span>
-        ${soon?`<span class="stamp">CLASSIFIED</span>`:""}
+        <span class="st">${tz?"INCOMING":soon?"CLASSIFIED":"ACTIVE"}</span>
+        ${soon?`<span class="stamp">${tz?"INCOMING":"CLASSIFIED"}</span>`:""}
         ${isBdayToday(r)?`<span class="bdtag">HAPPY B-DAY</span>`:""}
         ${admin?`<button class="edit-btn" data-edit="${DATA.roster.indexOf(r)}" title="편집">EDIT</button>`:""}
       </div>
@@ -1332,11 +1344,11 @@ function renderGrid(){
         <div class="cs">${esc(r.callsign)}</div>
         <div class="nm">${showName ? nameHTML(r) : redact(110)}</div>
         <div class="chips">
-          ${soon && !admin
+          ${soon && !canSee(r, "info")
             ? `<span class="chip w">██████</span>`
             : `${r.type?`<span class="chip">${esc(r.type)}</span>`:""}${r.position?`<span class="chip w">${esc(r.position)}</span>`:""}`}
         </div>
-        <div class="more"><span>${soon?"ACCESS RESTRICTED":"PROFILE"}</span><span>→</span></div>
+        <div class="more"><span>${tz?"PREVIEW":soon?"ACCESS RESTRICTED":"PROFILE"}</span><span>→</span></div>
       </div>
     </article>`;
   }).join("");
@@ -1749,7 +1761,7 @@ const tracksOf = r => (r && r.tracks) || [];
 const hasTrack = r => tracksOf(r).length > 0;
 let nowPlaying = null;  // callsign
 function cdHTML(r, extra=""){
-  const sealed = isLocked(r) && !admin;
+  const sealed = !canSee(r, "track");
   return `<div class="cdx ${nowPlaying===r.callsign?"playing":""}" data-cd="${esc(r.callsign)}" tabindex="0" ${extra}>
     <div class="stage">
       <div class="disc" data-cs="${esc(r.callsign)}"><i></i></div>
@@ -1766,7 +1778,7 @@ function renderShelf(){
   if(!list.length){ $("#shelf").innerHTML = ""; return; }
   $("#mixCnt").textContent = `${DATA.roster.filter(r => !isLocked(r)).reduce((n, r) => n + tracksOf(r).length, 0)} TRACKS`;
   $("#shelf").innerHTML = list.map(r => {
-    const sealed = isLocked(r) && !admin;
+    const sealed = !canSee(r, "track");
     const info = sealed
       ? `<span class="n">NO.${numOf(r)} / ${esc(r.callsign)}</span><span class="t">${redact(120)}</span>${redact(70)}`
       : `<span class="n">NO.${numOf(r)} / ${esc(r.callsign)}</span><span class="t">${r.bgmTitle?esc(r.bgmTitle):"NO TRACK"}</span>${esc(r.bgmArtist||(hasTrack(r)?"":"편집에서 곡을 넣어 주세요"))}${tracksOf(r).length > 1 ? `<br><span class="c">${tracksOf(r).length} TRACKS</span>` : ""}`;
@@ -1787,7 +1799,7 @@ function embedFor(url){
 /* ---------- MR-26 RECEIVER: 대원별 여러 곡 / 전체 재생 ---------- */
 const RD = { mode:"one", shuf:false, rep:false, on:false, cs:null, t:0, kind:"", au:null };
 const rByCs = cs => DATA.roster.find(x => x.callsign === cs);
-const rdList = () => DATA.roster.filter(r => hasTrack(r) && (!isLocked(r) || admin));
+const rdList = () => DATA.roster.filter(r => hasTrack(r) && canSee(r, "track"));
 const fmtT = s => !isFinite(s) || s <= 0 ? "0:00" : `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2,"0")}`;
 function rdQueue(){
   if(RD.mode === "one"){ const r = rByCs(RD.cs); return r ? tracksOf(r).map((_, t) => ({ cs:RD.cs, t })) : []; }
@@ -1796,7 +1808,7 @@ function rdQueue(){
 /* 프로필·뒷면에서 부르는 입구: 같은 대원이 재생 중이면 일시정지/재개 */
 function playTrack(cs, t, mode){
   const r = rByCs(cs); if(!r) return;
-  if(isLocked(r) && !admin){ toast("RECORD SEALED — 공개 전입니다"); return; }
+  if(!canSee(r, "track")){ toast("RECORD SEALED — 공개 전입니다"); return; }
   if(!hasTrack(r)){ toast("등록된 곡이 없습니다"); return; }
   if(t == null && mode == null && RD.cs === cs && nowPlaying === cs){ rdToggle(); return; }
   RD.mode = mode || "one";
@@ -1966,7 +1978,7 @@ function syncPlaying(){
 let backOf = null;
 function openBack(cs){
   const r = rByCs(cs); if(!r) return;
-  if(isLocked(r) && !admin){ toast("RECORD SEALED — 공개 전입니다"); return; }
+  if(!canSee(r, "track")){ toast("RECORD SEALED — 공개 전입니다"); return; }
   if(!hasTrack(r)){ if(admin) toast("편집에서 곡을 넣어 주세요"); return; }
   backOf = cs; const T = tracksOf(r), no = numOf(r);
   $("#bk").innerHTML = `<div class="sp2"><span>${esc(r.callsign)}</span><small>MNG-SB-${no}</small></div>
@@ -2131,32 +2143,32 @@ function openProfile(cs){
   const rows = [["CLASS", r.type], ["POSITION", r.position], ["AGE", r.age], ["HEIGHT", r.height ? r.height + "cm" : ""],
     ["BIRTHDAY", r.birthday], ["ORIGIN", r.origin], ["SERVICE", r.tenure]];
   const widths = [64,88,40,56,72,96,52];
-  const nm = soon ? redact(140) : nameHTML(r);
+  const nm = canSee(r, "name") ? nameHTML(r) : redact(140), tz = soon && isTeaser(r);
   $("#layer").innerHTML = `
   <div class="ov" data-close>
-    <div class="pf ${isLocked(r)?"soon":""}" role="dialog" aria-label="${esc(r.callsign)}">
+    <div class="pf ${isLocked(r)?"soon":""} ${isLocked(r)&&canSee(r,"photo")?"tz-photo":""}" role="dialog" aria-label="${esc(r.callsign)}">
       <div class="pf-h"><span class="g">NO.${numOf(r)}</span><span>/ PERSONNEL FILE</span><span class="sp"></span>
-        <span class="g">● ${isLocked(r)?"CLASSIFIED":"ACTIVE"}</span>
+        <span class="g">● ${isLocked(r)?(isTeaser(r)?"INCOMING":"CLASSIFIED"):"ACTIVE"}</span>
         ${admin?`<button class="pf-x" data-edit="${DATA.roster.indexOf(r)}">EDIT</button>`:""}
         <button class="pf-x" data-close aria-label="닫기">×</button></div>
       <div class="pf-b">
         <div class="pf-side">
           <div class="pf-mhead"><div class="pf-cs">${esc(r.callsign)}</div><div class="pf-nm" style="margin-top:6px">${nm}</div></div>
-          <div class="pf-img">${imgHTML(r, true)}${isLocked(r)?`<span class="stamp">CLASSIFIED</span>`:""}</div>
-          <div class="rows">${rows.map(([k,v],i) => `<div class="row"><span>${k}</span><b>${soon ? redact(widths[i]) : dash(v)}</b></div>`).join("")}</div>
-          ${!soon && r.color ? `<div class="pf-kit">${chipHTML(r)}</div>` : ""}
+          <div class="pf-img">${imgHTML(r, true)}${isLocked(r)?`<span class="stamp">${isTeaser(r)?"INCOMING":"CLASSIFIED"}</span>`:""}</div>
+          <div class="rows">${rows.map(([k,v],i) => `<div class="row"><span>${k}</span><b>${canSee(r, "info") ? dash(v) : redact(widths[i])}</b></div>`).join("")}</div>
+          ${canSee(r, "color") && r.color ? `<div class="pf-kit">${chipHTML(r)}</div>` : ""}
           
         </div>
         <div class="pf-m">
           <div class="pf-cs">${esc(r.callsign)}</div>
           <div class="pf-nm">${nm}</div>
-          ${soon ? `<div class="pf-lock"><b>ACCESS RESTRICTED</b>공개 전 인사 기록입니다. 배치가 확정되면 열람할 수 있습니다.</div>` : ""}
-          ${!soon && r.intro?`<div class="pf-intro">${esc(r.intro)}</div>`:""}
-          ${!soon && r.personality?`<div class="pf-sec"><h3>PERSONALITY / 성격</h3><p>${esc(r.personality)}</p></div>`:""}
-          ${!soon && r.history?`<div class="pf-sec"><h3>HISTORY / 과거</h3><p>${esc(r.history)}</p></div>`:""}
+          ${soon ? `<div class="pf-lock"><b>${tz?"PARTIAL ACCESS":"ACCESS RESTRICTED"}</b>${tz?"일부만 공개된 인사 기록입니다. 나머지는 배치가 확정되면 열람할 수 있습니다.":"공개 전 인사 기록입니다. 배치가 확정되면 열람할 수 있습니다."}</div>` : ""}
+          ${canSee(r, "intro") && r.intro?`<div class="pf-intro">${esc(r.intro)}</div>`:""}
+          ${canSee(r, "personality") && r.personality?`<div class="pf-sec"><h3>PERSONALITY / 성격</h3><p>${esc(r.personality)}</p></div>`:""}
+          ${canSee(r, "history") && r.history?`<div class="pf-sec"><h3>HISTORY / 과거</h3><p>${esc(r.history)}</p></div>`:""}
           ${soon ? "" : relationsHTML(r)}
           ${soon ? "" : promptBoxHTML(r)}
-          ${trackHTML(r, soon)}
+          ${trackHTML(r, !canSee(r, "track"))}
           <div class="pf-l">${links.length
             ? links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")
             : `<span class="none">${soon?"CLASSIFIED":"LINK —"}</span>`}</div>
@@ -2323,7 +2335,9 @@ function openEdit(index){
         <label class="fl">번호(순서)<select id="edPos">${Array.from({length: total}, (_, i) => `<option value="${i+1}" ${i+1===pos?"selected":""}>NO.${String(i+1).padStart(2,"0")}</option>`).join("")}</select></label>
       </div>
       <div class="ed-f">
-        <div class="ed-row">${field("callsign","CALLSIGN *",{ph:"KAKAPO"})}${field("status","공개 상태",{select:["공개","준비 중"]})}</div>
+        <div class="ed-row">${field("callsign","CALLSIGN *",{ph:"KAKAPO"})}${field("status","공개 상태",{select:["공개","예고","준비 중"]})}</div>
+        <div class="ed-rev" id="edRev"><div class="fl">예고 때 보여 줄 것 <em>공개 상태가 '예고'일 때만 쓰입니다. 체크하지 않은 건 가려집니다. 관계·링크·프롬프트는 예고 때도 가려집니다.</em></div>
+          <div class="ed-rev-c">${REVEAL.map(([k,l]) => `<label><input type="checkbox" data-rev="${k}" ${(edit.r.reveal||[]).includes(k)?"checked":""}> ${l}</label>`).join("")}</div></div>
         <div class="ed-row">${field("name","이름",{ph:"Joaquín Ramón"})}${field("nameKo","애칭/한글",{ph:"키노"})}</div>
         <div class="ed-row">${field("type","분류",{select:types})}${field("position","포지션",{ph:"브리처"})}</div>
         <div class="ed-row three">${field("age","나이",{ph:"32"})}${field("height","키(cm)",{ph:"196"})}${field("birthday","생일",{ph:"6월 3일"})}</div>
@@ -2353,6 +2367,7 @@ function openEdit(index){
     <div class="dlg-f">${isNew ? "" : `<button class="navlink danger" id="edDel">삭제</button>`}<span class="sp"></span>
       <button class="navlink" data-close2>취소</button><button class="navlink on" id="edSave">저장</button></div>`, "wide");
   renderLinkRows(); renderRelRows(); renderPrSection(); renderTrkRows();
+  { const ss = document.querySelector('#layer2 [data-k="status"]'), rv = $("#edRev"); const tg = () => rv.style.display = ss.value === "예고" ? "" : "none"; ss.addEventListener("change", tg); tg(); }
   $("#edColP").oninput = () => { $("#edColH").value = $("#edColP").value.toUpperCase(); };
   $("#edColH").oninput = () => { const h = normHex($("#edColH").value); if(h) $("#edColP").value = h.toLowerCase(); };
   setupColorPick();
@@ -2392,6 +2407,7 @@ async function saveEdit(){
   const err = $("#edErr"), btn = $("#edSave");
   document.querySelectorAll("#layer2 [data-k]").forEach(el => edit.r[el.dataset.k] = el.value.trim());
   collectLinks(); collectRels(); collectPrs(); collectTrks();
+  edit.r.reveal = [...document.querySelectorAll("#layer2 [data-rev]:checked")].map(x => x.dataset.rev);
   edit.r.color = normHex(edit.r.color);
   edit.r.tracks = edit.r.tracks.filter(t => t.title || t.url);
   { const t0 = edit.r.tracks[0] || { title:"", artist:"", url:"" }; edit.r.bgmTitle = t0.title; edit.r.bgmArtist = t0.artist; edit.r.bgmUrl = t0.url; }
