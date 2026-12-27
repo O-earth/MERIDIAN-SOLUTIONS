@@ -250,9 +250,15 @@ window.ROSTER_DATA = {
           "kind": "동료",
           "label": "선생님",
           "text": "멋있고 좋은 말도 많이 해 주는 보를 졸졸 따라다닌다. 보에게 배운 것들을 한마디도 빠짐없이 기억해 두었다가 일단 아무한테나 써먹는데, 성공하는 일이 거의 없다. 자신이 제대로 배우지 못한 탓이라 여기고 다시 보를 찾아간다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "동료",
+          "label": "파이 주인님",
+          "text": "주드 냉장고에 든 파이는 주드 거라서 더 맛있다. 휴게실 화이트보드에는 주드 글씨로 적힌 마일로의 이름이 가득하다. 그래도 주드가 하는 말은 샤워실 귀신이든 보일러실 저주든 전부 믿는다."
         }
       ],
-      "promptEnc": "DoewQ1LXbpBWOQzu7GLXWpqx+4WUIlvpeuDV8UlunKutH5nzAX2WT7w48dCUCoOh1ajS64lTQTj28+E/Ot2mZC/VnTMKfYY8wBdXunMszb9Zx2/v4e7pgXXgNIm9mqcUmqe7OiREGKKmMrhdzT0ob4GzKpVEWMtJFkcLI7fav/zfEO1QyNzLBlEO/41aiXnVq/8FtpRrsiIKBAR/8f2s86DXeXcAH3SodZ8/UOIeHYw2TpSDTqHnpbP6eAGMWKPPW/vY5a0aZGI57iDZ6yQXraedrT3LLfR/RUzPQWvpXs/ztb3xBwww7uhEPiEfBRtTUpqrh1XQP4jz/ImlzCrXbGcbkmloDihgUWr/NSACzJCKhNET54rCbnRguG4cBOpCFV6wegQDPG6TI36VyIX7Lm/CcImpH7HpYsumIdAW+dm7WXrEhICcBl36SOj/vv6C7TkH18kN1YirrFjHFSC2oXD5v5HCiRlDiQDVfVXVKLm0ApzunUxRspgRVJ8GhrpvCGlTjEe0ppVlHNxlA9YRybWG7S1ATC1pwoaUT1SuiiM2Cuq3HFXUqanPcwgvWo3GKk3VHTKjYjQyzbZy17A1uo0z/GUsY0quldGUP/+KwzJDKO7YPrADst8cfEq26fbegul3GfvtzAzBvARnnP6WGFMgrk0VhlWgZz2aCDXbzaB5ZIUka3Ie1EmsVhAF0dqGbH7zprAoiJk2Rhlc91oyt9LYpX0vNJmb2w1DD1LicuU/TJjtV8HyK/LaUoyzOz0yS70mgh3zFLWiT50n6AcAXql0UUnSX69iIMm2S0bL8UIYHYjTik/YhFGdPTtts84+EBgSMHCOzoqI4TTD9C6ILZeKjnmU/3n1essK6B/tZmvHAqzZDjhgDb3IdV08csmQ2DXOgUBawmPYVs0WerUvl0EO5ztq7q0EP3qn4NKTNvCHEkjdofha2xCQhd82fIp41Az2flwkR5OrTMPiD7ZKItMhRy9sq02u87AXgRisx09PSHm/nYuBNJyxzHPSH2rNKJRflZznuQd6iwFg0uazHMAY96VitTPT5IRBtZuzygd20SYpnNqAzw4Ut/7Ju94yu0e3xNBslCW1TUaB9Urp5k7DCqMea1OE3nmQ5YnKMXr1nst64x6/y7BIKNch2qLREWjNkyLLugk22Nn5E1KCjvKq1OSTcC5ix9gaJe2ZnUd5QkoZ3am3lTl0Gj7UoNOv5bBgQXPdJ7WKVCVGk3ObU/t8shr6em8OSVrgEKRHumjb",
+      "promptEnc": "MHNNHpiU5Ianpa2diAa7wxMErOs4Toco23ZvdETUbl7ocas1f2tAQoZpO+dHGw2wQIaa0Q2XyV5vuox2RFyFopfiGzZdf+jEdlzVgpaxZwd72beA4xr7K2a+nDeA8NM9RyaLXVz5NasDa3dPNWcUPaceqpNZlRJlPrRSU9PK0yjnH/idveDQwIeKblWcsl4bf6lUqbJ/mhTooPpY/LfNvSluN49Bq7ueJZcN4eAVY+9E816/5zlDLqM5aGCROZXUOfC8WGN4Gc/Ek311g5WIohVVzINkDdJh5bgdEdi1z8Uh+rECyciY9PNPOqJqcHlqtNhpNqANELys+2GgFCmegv1DtYKgDFCjARcJaJLOJdVLqvE2gQ21Fz514sOMa3frw5lg6t4QYJuRlmKhcBII9XjZIbJXp8Q9OUlEXm89o8+e3G4pi8VxaDIDRorlkfOA+ZS4vK3JiRU6x/T81c87v5HebPBTDpd+tuepU4lahBuSwRDVXTTNAHPB3l3Hd2S5sL6fxZcyjHb2c5G7F2yZEbsgDo2vbk/Ix+g91gcF9EVpCaiVDkMSlBaO+CPxA2fpxN6YKaXEhqYJ6yuBaWaUTQkpXz6btCnf1BYfxoYCdwagTlyM9yi51Vt/lSSOrnRIClnjzkYu/MdyetN5tihf977lCobsS3b4PHkdVUjlOPux/V9cRgK5YDs6HeXnziuc12TEE/Vqvsgm9jTkr/+tQn7ArBw1x0356j5pJc9U8kN96GXyFGLjT+CzQjASMP/3buKFicyu8GgzwHGLEmB54mi5TxSrhvGqTmHeB41gYDmmi4tEfPZtpE1ZRCJkajUuIfVJ3p2IYhkTaKxmTh0tmJaGaUbhbiq4XfBYni73RLHJf4195eyTrsn9BSc8hURoGB5SeW3Uv3waAnY5vQ5yMYReNYCK8URPN0TjHa26UCJWg7UeWpdXFACq6IDoTBWkdGcgtCKTGDGAH5G9XVLdyjfGUKdB80nnfKAnZ0EIim+e9Hm3wU56YmEVqL7NJ1soXYPAfDrEY+fVt84bvwOEpxwGWtSqd3WykF+3kCK50a67NvX0e8bJe6k6e5kKbgcRkVwmv7pv427BOhYkmynA4gF4lN9o1ATJQLL9vburJPKvjEy7CBSkJP8nI1cxeolWekfkfvBYE95RLNp76RwGDcKyfbGGHbXvmenScLI79cdxG4XcjdnHJ+9VXErN2g5SvzgreysTahw+X0SjkGiNu3cchHgsp4OJfj3d96doI5Vu",
       "reveal": [],
       "tracks": [
         {
@@ -268,12 +274,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9"
+          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9",
+          "label": ""
         }
       ]
     },
