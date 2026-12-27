@@ -436,9 +436,15 @@ window.ROSTER_DATA = {
           "kind": "기타",
           "label": "로지 나 줘",
           "text": "시끄럽고 약 올리면 재미있는 소리까지 난다. 기지에서 가장 재미있는 기계인 로지를 조금 손봐 주었을 뿐인데 보가 왜 그렇게 화를 내는지는 모르겠다. 혼나면 다시는 안 그러겠다고 대답하고, 이튿날 밤이면 어김없이 격납고에 나타난다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "성가심",
+          "label": "시끄러워!",
+          "text": "어떻게 깨어났는지, 그때 기분이 어땠는지, 만든 잡동사니에 귀신이 붙었는지 질문이 끝이 없다. 매번 다른 이야기를 지어내 대답하고, 주드가 그걸 다 받아 적는 걸 구경한다."
         }
       ],
-      "promptEnc": "YqcfZxC0BATHIuAQyazuEuWeN20BA0QWCyXOTNA222wfkOFKOfzzVGPJqmrlD7+A1ZlQJ4d7ZB8wC15qpnUoh6fqzLJG5t6JA5Fng938DE087Nj/1jUVwQd1tlbzS+lisFWS1w8aQGEQ0eR7dFRpDl4VAsm9nNKWQTHyGbdLU+owB5gnTdMJ/nj0TEePXgki9E5njzOOitkzNh+VbAR8ear/LrD/i8USUMPXxQUz1rEyOis5jlM5oLnNZ9OwJ7sFtPOKPU+PXKcI3l+SNXQsCnZ5sRODsSauI3f8/pW6W5hfYe+W46bMuI82D7zNWrTHQw3ntPDIWEa17lNC+WfDmniwd6VFk1jtvaYUnSY0KwdCAUGzUnyx03hSmwrH4RnlXLvYZQrqkVkV3kWRBZ0rb/HYdAioInjQZu4HsneaGe+0ny6QIhTjy52UwVLLy76Y6MpM3tfrqrqaw+qvCz+xu4PvsF5FDTyiehQtFVCIQxVhDsIBn8wwgnjUTvoFKqTc+JgAwTCXAe5Fl66U/trJEZ95uWpuqEt3qOMm4xrV/zflxJTT3vgZfWpSJj/OXv3fQg4Y6hqFNjdHyCjDndGK2KsZC2+OeG+z+baIyu5JNhMORS4878RwBoy7deDA/AFjZ3boPmmiGRIXLBTt7RFrtQk1R1uXHufTy5S1Pwht8hUYNMtYuhLxeWRaSsoflOM3RZ/U7c/lxQjF0jgdRqlrTli7Eoakn3iFi038QkMlIvrlDXIhvX1q+7USPzIryrsCCMJB/CTdfLa09TGgLUy8GNms7n/Hk4sWY/9V0kknGQbWgr7fo5hRY9r/MTZwFfg8kGomCuiBZnWOP05mpWNnHSMfr52MJejtSO/fYOXPGBlRT7qTb7kfBwnpM/DJX6K+pSRnA8CCVYR+y85+nmI9BJL5zh7rLi2TQqEdPJEwatyDnzL2bcIwk4P0s77YA8OpmXAlwM1FEXTCXpbF278SFS9lcEU9AtYbQdD4JODafZlWC7SHdmIRM+Mhxc32r8Mpn2yl5GUO2q5faglTiiLJ4L9TAoKH7DEuJIG0a/HgQLDyL0rGL+2LbKDyQ+FlQhffdAbblXsAd0btSZ3wGnAqiBG9Ol9Uwr9IPGpiOyXe0C5ZKwXr2Cq1IQVC23DfS/Wl63OwdqUFUD8iSUgEppAu4Aomz+2TWF8hrlrqedLbtcu1IQnGSrvpn54NixxaYqF8Q118WqEk9xka5NMYY2S1FGX5V3qEBCDGb+dw4N2VtM2RYO4CdY5FHff+YPTMjo9dG8Ve1GdAQ7GedDAdxBytqvorJwKOy5Q=",
+      "promptEnc": "DhCZPn+4z3+Q89XjsbAn9MEidLjMws3lwC+p/IuCiC7YGWR0FSHtsIcR1gipv12b/F7yMQa0veqeGiJc9Z99W1GqkqK/LWonFnrE7zxL3QqLocTmK+NbtF6XEsK0j7KEBveXd5AWrUo/5JsTvlHCi7jBmDlkDtKYl2tYaSBiEjAv1C6ZUMG2z3mjWlXZxNatrZ+KSFWkhF9yCquzz1aSJClHZ0TkEDvPDD8VljH1+rZLwZJw+lhid+JXGuTO1J/PbgQdEK2vJzJy7XuFxw0Uwq53psIFnDIj2tXwB3bb5V3BPXklSpr627IorKrOthZAz2aK3st4+UWdmch1lFX0YatOyRPGherGtpVWkPAhkEeiot77rt93itS2abRbrH++HvyVAooxSORBQB1H9DO/ThA3DYgVTzYuA6CiUZ3ZYbGiNv9yokWsE4OT1yCnwKSsbQEQ9s390jdsNnpQiNwU6ZY243xYQ/p/JopvNe7EtdlV2kgic1k8giTO4f2zkcmVJmFDjSd82q9a5JQ9304silSAJ9gJkfWcD0ax3xfJ1YQDXhL3qh0upV4+srpVQ8/hE5QFeVBUqcbpqA/xrzPmZgSe0bkwN0QIgSvk6TP1DA+9L6D15Bhin4DyERFtLQzgNMeoXSk1V+ZroD97XX/p2zb+Xq7rdyBSrKljOJvrG0kck6ZHG2U7ug9cGxrCETMSszVhT+LrlpNK/DspPAJMYgrTr16ZHI9ovrQI6sbNxNqaO620IOmu0X+p/JxlgV2mnunAPt+iUeNz59bdGBoAbwYhdzAhY9Db0FaHoWlbelJlyG84iMhc8vxB3Tbjnu+MBwdp1SnfMqK585nazma6plJQx1MUNFpPFNNhmnJ/Iu+E6O6VJZZWf/tGGjuc+tudcl8cWKplyhtnnSa7C5fnrQJZdhB5P6YG1qZNi1KBCh6Ohy3yXz4L8Oyu12u1IDCG+ytbMq4Q55czyy24kN7IQzq+kNc54a+EaYJPyNQUMvMYAhQpJqbbmmPbHXNSWIp5Ew5k5/G1pFwh8xa9YR+LiYG6j3CLp9GCtXgj0pUGF/KBD4Mplk1/Y9vkHubXKr+dHDQwbShKKNIgwIgNw3VHFDXgm70Gla8C2l8MKoGuALnx7Imn3P85PCI3U7J9gMufW8CHkja4eGff1RqUlLChi9OElcdZiSgHPVRYF3s/4tIdZrUoHSOnZsUNNcdqvNXZ7/alLIvfOOrkNkFpbfbKUxH46WQdY8jphy8qRUayMagn6F8bcKN58LIXqwf/bLWkJZL4zTc3ddy8bn5wESEOiFk1reAnMYM=",
       "reveal": [],
       "tracks": [
         {
@@ -459,8 +465,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
