@@ -341,9 +341,15 @@ window.ROSTER_DATA = {
           "kind": "성가심",
           "label": "시끄러운 운전수",
           "text": "시끄럽고 허영심 많고 피곤한 놈. 보의 면전에서도 거리낌 없이 하는 말이다. 작전 중 결정권을 두고 실랑이를 벌이는 것도, 그 뻔뻔하게 웃는 낯짝도 질색이다. 그럼에도 철수할 때면 가장 먼저 테이퍼를 찾는다. 보 앞에서 그 사실을 인정하느니 남은 다리마저 잃는 편이 낫다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "성가심",
+          "label": "싸가지 없는 꼬맹이",
+          "text": "주드가 아무리 성질을 부려도 꼬마가 떼쓰는 걸로 보고 대충 넘긴다. 명령을 씹으면 뒷덜미를 잡아다 제자리에 세워 놓는다. 다만 자기 욕과 손버릇이 주드 입에서 존댓말로 되돌아오는 건 도저히 못 넘기겠다."
         }
       ],
-      "promptEnc": "vlGj65BqMUfc5s65jrGaFEre4q5FEgAvjWs1qwV4he/wGgursPqR2irRwknScbV7aFK78rChVwL8GZsBfgV8PYDLuGS4xl02qII+utBrSDJIii4JpmiV3eODWX7DBuhYY3WhokbvxfCYjTFzxC2MoqkdiIiDnGP+Lo96pJuKJ7PJC7soSuZxq0MjF512cZw77n4QAA6EesmQGbc0irMTiLpjXB87Jfq8Tghd3x97/NwZlwZGdUQtaOBsqZ2w8Wz/woBTaewkI5nj8S8aXpvIHPwj/bIjIkX3bNIalH/gAwCoD6GaV7k+aD+WX0TFqk3TP4GQ1XZyNQT2GC2GnOhJY0vNkhTqtr1R/jTOsLZNxxNfGCe4NXvfmUoas/oKK8fFTKTBqqBo3mbsGklSZn3ALA8cVWr1GwsO3aXbhmiQducwUcBC5rzwD0N0cuV00YIXBgVX5zShngqhm/JxTtYpfplDGRormXdtQf5tU+BK1WGY6QeoQuAJ4kDM2UE8GPpWCmjYt7oENXGhE4pcnRY2Dc+qLizm2AHD37IjsIXYkGe0hp/WPjcjIA==",
+      "promptEnc": "BksE0CqRdxtTxN88t41YjrIdd2lOfOlLVrl3AKjLqE88vHLlo2ERldb8O91YRGkXUbXeP0ZmfwgEbqQdxxOMUh6i9uTmMNq3SiI+bKItycEumrtKsxD0kh5+DOjVJuAl3s2E+/zarPlOhvEEaEdcTVdpdfiJZZDN54y/a6tEH0drNXM3p42xDCdsIwABH5UVETSgX8Fe10NngnS7dby07eVWkJQPykVJFYhoctLZbhoYn38X7WqhPb5D5buo3la84ksjTk6hQ/WQeVxNBtAZVKxAzo/FUVv83GCVzUp8j5WmY8WNThcKPs02fw55mdM0nIBrxlOsRGQNBWxtuZlqVjzzQhl1wBNLCxo0KcbHCikhhZts3G12KVmWs6NLrshqlcXEjKc312i27gV4pB5Y1+7xy0l491Hjhz/12IIWTiUsT2EmIeJ0cZkj8gnnazzE6Fk5Alm76bQTKb1O0+DA+SRfpx3jxZjWb92sjaeLPI/QFr4kVedd1vvNNJWWNpu2gUNNO+HekJWMWkT/U2LfPEnFpd3cfta+XtjqkTQVJSLpRGtM6UT6nw==",
       "reveal": [],
       "tracks": [
         {
@@ -359,16 +365,16 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
+          "label": ""
         },
         {
-          "label": "유니챗",
-          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f"
+          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f",
+          "label": "유니챗"
         }
       ]
     },
