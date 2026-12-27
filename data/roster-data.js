@@ -671,8 +671,51 @@ window.ROSTER_DATA = {
       "radio": "",
       "color": "#9F7AB8",
       "colorName": "",
-      "relations": [],
-      "promptEnc": "ONUbJBS26T8MkWC4Hc/TuD8DtW/H6hMinuJRHwmt6vWAVfvc5L/mu9lMtmM4dqW4tRBd2oIJlz62vvHR/ToF+/HKVSGom0vygRJaAtXX27QU/08HbFyXgGC6WTP8tUPU0Ia0BJ/lBFLZXQ78/lfH4ECCNbLvsQjIYMsgp99zpG4RGQ75rRtylAhrRA64/hKUOP3koi8dUwEpNgna4jinB8aOTZPx8bhNHRKU+cE4K6mBZsPoSZbiBvA8OU46f9o4T1bE8VDF/L+hoYdUUyfScXcvE3i8k+MeK0RMbwWJPWmHXRC08ln+ATIglszzx6qZEPCtWbW3JYhrEKLibcmUYxSRt7lcxDUhAPA5gFBTwNyuux434cjymKoRPIpzSJbDiwADMOuyPfWK6MvGZXEn2vlBuOMxdud4qierP0NU66LL/EnTS05KhhlwC+jzMk5xU/TIsPDpRjgLyT19dHTi+RkCn3x0Nc9VBq6k2qnW6hBS1l0pYeYTXKGmc7qc1VISRBQHRnjSiWcEnvTRbsahzU5VNQVLHCzGbuD/ME6ilRUgXZ9wWmPYrLJV8g0su7eJTCLnkcDe1M5kCGUh0CBbZugZxHh244ppjNoaHycZ+ImqgVCKF6irhRDYQIPY/I+xG9cxsdJiqo277cEit/my6oURkODPwSpoaiVhLAmVYOCsuNJC0efsUjq/dwW+4qoHgm9MG8Qsme8HJ7+ATASbSffTOsQdfGstU5RSGKAOz7TQ+F8kxlJzaj9WTMv14N0S9DOZGYL3wLrT6aTZuA0h1CjrKADksShqTHCZ5PVQXiJq2pg761SFOY2B3apWXamRejWpoVscq0R/2icGcqL1oTxYOcW5VTmqSm4HcinJ+T2TWtFQzgTTzHh+US2myyLdSiOaLDuXq5QsMG+LR/RANP/KQ26yupiLaSm0yxiadG3cZRDUETwGA+teL/MNVXOKU4TLnzvu",
+      "relations": [
+        {
+          "to": "KAKAPO",
+          "kind": "동료",
+          "label": "밥 줘.",
+          "text": "밥을 한 번 얻어먹은 뒤로 끼니마다 포크를 들고 나타난다. 애 취급하지 않는 몇 안 되는 사람이라 은근히 좋아한다. 키노가 들려주는 카디스 괴담은 하나도 빠짐없이 조사 목록에 적어 둔다. 그중 몇 개가 지어낸 얘기라는 건 아직 모른다."
+        },
+        {
+          "to": "SLOTH",
+          "kind": "성가심",
+          "label": "파이 얘기 좀 그만",
+          "text": "열다섯 살에 처음 만난 뒤로 단 한 번도 어른 대접을 받아 본 적이 없다. 머리를 꾹꾹 누르는 손도, 신입마다 붙잡고 하는 파이 얘기도 질색이다. 재러 앞에서는 거짓말이 하나도 안 먹힌다. 재러의 욕이 옮았다는 건 죽어도 인정하지 않는다."
+        },
+        {
+          "to": "LAMB",
+          "kind": "동료",
+          "label": "잠복 조수",
+          "text": "자기 말을 전부 믿어 주는 건 마일로뿐이라 잠복할 때마다 데려간다. 매번 마일로가 제일 먼저 놀라서 증거 영상을 망친다. 일주일 내내 탓하고 다음 잠복에 또 데려간다."
+        },
+        {
+          "to": "OCELOT",
+          "kind": "성가심",
+          "label": "성가신 아저씨",
+          "text": "데즈가 지휘하는 임무에서는 마음에 안 드는 명령을 공손하게 무시한다. 그런데 데즈는 화를 내기는커녕 애가 떼쓰는 걸 보듯 혀만 차고 넘어간다. 그게 제일 열받는다. 같이 다니다 보니 데즈의 욕과 손버릇이 옮았다."
+        },
+        {
+          "to": "MAGPIE",
+          "kind": "단짝",
+          "label": "증거물",
+          "text": "대놓고 좋아한다. 주드에게 왓싯은 대낮에 걸어 다니는 오컬트 그 자체다. 어떻게 깨어났는지 묻고, 캠코더로 증거를 찍고, 왓싯이 만든 잡동사니에 귀신이 붙었다고 우긴다. 부탁하지 않아도 파이를 나눠 주는 상대는 왓싯 하나뿐이다."
+        },
+        {
+          "to": "STOAT",
+          "kind": "동료",
+          "label": "돌연변이 친절남",
+          "text": "로런스가 기지에서 제일 다정한 사람이라고 진심으로 믿는다. 매일 책상 위 비스킷을 집어 가면서 빚졌다는 생각은 한 번도 안 하고, 답례로 저주 인형과 호러 테이프를 두고 간다. 거짓말을 들켜도 신경을 안 쓰니 로런스가 잡은 약점이 하나도 통하지 않는다."
+        },
+        {
+          "to": "TAPIR",
+          "kind": "기타",
+          "label": "하신다고 하셨잖아요",
+          "text": "보가 아무한테나 던지는 \"다음 주에 하자, Honey\"를 하나도 안 빼고 기억한다. 약속한 날이 되면 트레일러 문 앞에 서 있다. 보는 그런 말을 한 기억이 없어도 웃으면서 따라나선다. Honey라고 부를 때마다 하지 말라고 한다."
+        }
+      ],
+      "promptEnc": "+8AKazoAbsViOBj2/TZOno8ky7zmKlB9Rk49ZUwB17sGvIxsQBLQrH3g7DFd42Q6oMHb2CHrivM+wJWRl/OefKncdc+tOd3rIRSlctP+v/FyzMRGLUs66Y77bBvGk4SWSkPEqg3S6wwxQ0wHx0nUTvIsxbbTmT+gebCkiCuygB9D1YDn/hohTHG4aAPmyM3jJ5E3/k3tLGIOS4/RWPEfnKli9IbIyNX25zSH8trWCj7j3qbPWc/deyMNzlmUBhyJ7WS/sxQvmzwl//SIvgqhzaJXAagy/JQUbt5LPoNZZjjcNgkWXu+aOUAu+f+KpIq/j7OlXyHH1oA82zV3LZW96wRFHX+OgTs5M7VyK0TBpWWmt+jKeuJE+lmTE/tR7QcafHTAwd1ahSUREryKTyeGKqAGUgS6WDHtTc/JKROHySYFXNy6zjaJt4dGftud+DdCEv7Cj6w7Uyn3jc+nk5BnrSg5xp2xHT2ytx6jneEtCzBZh3B13VgsZmGoeHQ8W0ZXj2iE4khnC8pPyhNxdY4aTjwfRpuF5pKE7mn0O3b1atWQXxRxIiDybiAMVAZLee6PYsQFLPq+fuVuV+H0QLpuHNWdHCfHfnwsHnknjCdjUkdE5vMujOEXBEZ513AuLc0+FFX8voAL9nLW+iswTMf2a30Z6gD7eDwEX7ksYCq79Ca6GQDJNbcPXmcCmCGRl9NeDghYZE1Z0MT+86eDeYsE/tx6KWoQPMgX/MdGMnIPV/9mKjkrgJWaBrW0CcybjnzNGdhHFHLWpCHuy/R3KJSUKdXxWsrg9yPu19llcTH9QSu1WH0Ui1Axo4pRXY82RYSoGQAi9B3ME6dzF0QD9dai63CEIcjl6N3/ELBgo0CKX5LnvP/6blY0Rwa9zAgcdiaWxfDQDpQ9jxdK0Gq+G9RZhav4DcZbtDhNckJpjK8JS7OF0wQ6EVllD9Z3eYTJn2pQLIfIOSDZ",
       "reveal": [
         "name",
         "photo"
