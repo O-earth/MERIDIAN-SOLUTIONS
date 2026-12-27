@@ -715,7 +715,7 @@ window.ROSTER_DATA = {
           "text": "보가 아무한테나 던지는 \"다음 주에 하자, Honey\"를 하나도 안 빼고 기억한다. 약속한 날이 되면 트레일러 문 앞에 서 있다. 보는 그런 말을 한 기억이 없어도 웃으면서 따라나선다. Honey라고 부를 때마다 하지 말라고 한다."
         }
       ],
-      "promptEnc": "+8AKazoAbsViOBj2/TZOno8ky7zmKlB9Rk49ZUwB17sGvIxsQBLQrH3g7DFd42Q6oMHb2CHrivM+wJWRl/OefKncdc+tOd3rIRSlctP+v/FyzMRGLUs66Y77bBvGk4SWSkPEqg3S6wwxQ0wHx0nUTvIsxbbTmT+gebCkiCuygB9D1YDn/hohTHG4aAPmyM3jJ5E3/k3tLGIOS4/RWPEfnKli9IbIyNX25zSH8trWCj7j3qbPWc/deyMNzlmUBhyJ7WS/sxQvmzwl//SIvgqhzaJXAagy/JQUbt5LPoNZZjjcNgkWXu+aOUAu+f+KpIq/j7OlXyHH1oA82zV3LZW96wRFHX+OgTs5M7VyK0TBpWWmt+jKeuJE+lmTE/tR7QcafHTAwd1ahSUREryKTyeGKqAGUgS6WDHtTc/JKROHySYFXNy6zjaJt4dGftud+DdCEv7Cj6w7Uyn3jc+nk5BnrSg5xp2xHT2ytx6jneEtCzBZh3B13VgsZmGoeHQ8W0ZXj2iE4khnC8pPyhNxdY4aTjwfRpuF5pKE7mn0O3b1atWQXxRxIiDybiAMVAZLee6PYsQFLPq+fuVuV+H0QLpuHNWdHCfHfnwsHnknjCdjUkdE5vMujOEXBEZ513AuLc0+FFX8voAL9nLW+iswTMf2a30Z6gD7eDwEX7ksYCq79Ca6GQDJNbcPXmcCmCGRl9NeDghYZE1Z0MT+86eDeYsE/tx6KWoQPMgX/MdGMnIPV/9mKjkrgJWaBrW0CcybjnzNGdhHFHLWpCHuy/R3KJSUKdXxWsrg9yPu19llcTH9QSu1WH0Ui1Axo4pRXY82RYSoGQAi9B3ME6dzF0QD9dai63CEIcjl6N3/ELBgo0CKX5LnvP/6blY0Rwa9zAgcdiaWxfDQDpQ9jxdK0Gq+G9RZhav4DcZbtDhNckJpjK8JS7OF0wQ6EVllD9Z3eYTJn2pQLIfIOSDZ",
+      "promptEnc": "TbPF6AjX4kTJVYVS0BmZsx2m7S6drcKN+QFU6gvKbD+pjX1JoRLmUz8cBL5KL8NeGJmnOUFw2mmDKYq6V7RD19Lv2diUgqQdpgBV+n31q5uSQOu6FVuFdsdwsmqC2oVBrxCxN/1AjOE3MiNf7N4ECCrSGnbzQwHeE5d+04WApP9mtsM/G8YvhBwFD4KG4Otf43fJDMzj8OKpMOLwhtm4eu5LHD7yvyJ9C2Wf/JnO7nDaTDKZKdagAT23wwr+YDqxwTJ+s6n7GhmPMIBi1LSrZjR+foJuZ2LtkgbjQBGInsg/cTEhMxgtecgVXTMxrRJaFFYT99DmWLq3RmuKMIduFKniaURhw+y+cMGmETewxu8k+ywL/QLJo8QlKgm5y6x9eofpCjbrSusbrRG1WxAGW2DsbaM77M8n3olUaSC5s7+bDNuksIRkHE+ceulTeaUdj4rKEu5tAS4W+4QzZG2HJ2BWD/DrnyfaW/t/dj4sDQBFEhoKtonbsFOKBGAJJXsgmaVJqzHZkMzWohFjTG84LySNUSjzpkAsNG9ts7/+Mr3z8TvFtO35G8sMfEZl4kCnwInlZFE9u5Dsi3EsSH8a0MVs3Sc+69pCFtbPf7Hl+yEXc9Vwm0aeFsNpYXZAXUdE1FlH/ne+a8vQ6q+MI89vmxTM7ZiG/bZ4IiiXxEpDU+9PppLHyMSJU3KbFdRTVGRExuPXQk5SDMmRQIELPUUicAyOepVvVJQKWkShUfhnTA3lD9FMZpesqMn0ZpCREnFc+oLAPntP4FYxSpIZTukLeSK1Q8b+XSeA4tWWTBjq8k+RMqUfcdm6OLQ3uKRaNE+j6T4WKnJ37v6rDbKOjf8UeobGuCNnkCKIgtsGP7UsG6C/RzJR/8hmmro9zfb2/sAJljYcU46zAQCHeqXM0FWvsagKAf+0sjRNFJ9GQnaoGDPVrFfTa8JFxZF7CLj8Xs28fcZ2tiuI",
       "reveal": [
         "name",
         "photo"
@@ -727,7 +727,12 @@ window.ROSTER_DATA = {
           "url": "https://youtu.be/OJ62RzJkYUo?si=cgdw8_KiqihdGmwK"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "url": "https://caveduck.io/ko/share/characters/569a4bb4-4487-444d-aef2-e9901179a58d?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
+        }
+      ]
     },
     {
       "callsign": "CARACAL",
