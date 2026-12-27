@@ -794,7 +794,7 @@ window.ROSTER_DATA = {
       "color": "#FFC014",
       "colorName": "",
       "relations": [],
-      "promptEnc": "3wUMLvwst8kN4mNujbdLcTkD8hBv3z6ZtotF7fbh12PBOgTgkcO7l523uG7/aAiGrswiPuEy12evQYGTFzK8XKfs6nmBLhW7rDiJS9W32HooISZ2kiJ1CDwLbMUc3JWHadnuWg0QKQJdORY7XLeG8/XZh6zPwoYm04C6I6qNasv2YV3fn0+R6qpa535hIw92K3zeMRhriC4DJ8xAPUxcT7wo3e9dhG3CH66VNHN+AelK3HfT9IkXqipM6L/7mgm1AHI/KuHbqv0nbXZP1aOLMN1ekqS0SikcR/7/tl9vkf+OBH7vRDNtQ2Qs4oUQJhlqHzu5oH8VsUTJpgvnhA7/j8hzemilTHlkkpSig343kWyxl/rVO1jEE7YtsP0MkEzxmPr2ot+5jRoUhlWG5r6eLC0hFFdRqM/BUltVNyaS6wNVpBWM0Xkg6Lgyv2juJnHNi6nv0tWHuLhbP2RldF06JHmfyeqeTyV5aNXOaZ+wvzjfkVEz5qey6/2nXsgtYpfaaNA1MDjwg74G4IoejNasOU/2tE67msDVwzw/4fDYXkOwZxzWy0j/cniKpjYhdh3Jh8Wnr/Bz//fyhaVy/5IlLpnXQspKQqyG92ZU28ZLZie/HT4mg5zo39DBAwlneVZ9gYevewTZrx6BoMSzyLrVGRzt9UB2Q9T7k4xDvc4R8UrsvvSaOj/7pNIjow7nPHWqIssho0LKsPd5bkwlab9C1tYp4l9UKdXRPk4+9ewNruXkuzUB45onrj4zeisj43U7gP6xLqtPhuNefsaS1hIfosyPc/plTkczBC/ELeM/l6FtOvuRbSNbe+hS74KP+aIclB62drkWeAiMC5axdXCOibVJNAKMJP+U",
+      "promptEnc": "g0yR5PXpzU/knr+31RxPL+z/RSg8vVY5BUMHKAZwu6p9YMldCVLyRKGokarznJd4KFMXKdOAdPmlob+JsgkhkGYTMf1b56xXHX5Vbf5ilwIWTDWzzegAUJ7ZOeaD+4c5hPTV9FmzNg83lEeg9Nt958dpAHeMfXAS7ilLNWwnRtCc4CpguEsTlCg7XRxfgV2KlsIPUAgvoZ6TyElag9M1PhgipcS8lyT6tGG6FNWPbKj50KyIJ2pLUlXDaYlAWdktk0oScx2+XjNgzGKAJqv4ivzjbM6szNrbXbi2U/Lne2mIyVWzgr4U0tyzEdi2PxGgjstVcTrVyaJsenaFr4W5NFbupyEnq25zxYUYisCydrDpyPLMRxHYk7HCcDWxQnKj2Z5BC0ZvhMtIziFu114EivxKBVi3bft7S8+aKLoWmoCpip6pEyv9mY7iZg667BbPFX1PD5cudIiq0mKEIAOnkJm1VidIWARfVoa8gEj2yiFZE6QJGPzxoZyi2cYI2VlEk+S/qzZRQZsgvo5n07O6UH4zs8xQb/i88/YMgKYtxu+jFqVkGTcNyZmoc9+4BcAQTPN0hSp1dtu+hJYxKl2JM2ZeDgq+kfciL4DEgPHirWIH9Cag8vwkO0YkbKqyDendnfNo57KzktefUb6uN/C4cSuhFHbxRa6liad3IRqrL3yGK7u34K+nkpSZHkMEuUyMR2W69RWjhIdRIfAXe5Wk5oM8MNBnaUXNrM1UUefbpdyjAP47t6UQjnqYriyknVXcBkgH4v34uPIIDAE7Z3aBW2zcxp97iCIHWQskPgpKEQ83dSGGDHk7nBk0/YvzmTJBhR81JQCvRLhMhRWsxEqSwvWUVyJpeynI",
       "reveal": [
         "name",
         "photo"
@@ -804,6 +804,11 @@ window.ROSTER_DATA = {
           "title": "Ain't No Rest for the Wicked",
           "artist": "Cage The Elephant",
           "url": "https://youtu.be/e2Z0sON2UPc?si=G7LhFbXxz13A7yhg"
+        },
+        {
+          "title": "Chelsea Dagger",
+          "artist": "The Fratellis",
+          "url": "https://youtu.be/cHde73avRuQ?si=V6yE_dtA_7qLS4ll"
         }
       ],
       "links": []
