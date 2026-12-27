@@ -757,10 +757,11 @@ window.ROSTER_DATA = {
       "color": "#FF9214",
       "colorName": "",
       "relations": [],
-      "promptEnc": "bVZvpOiMTTvQE0brWfTIkDY4dNwnJOiKxfj6M2PUfg/3z5MAtRzwpe5Lfv6QBEL9Rku35DuhcNpzot7PrajGaA4MKYhxSmiQDnBbVubvB8IUxyblIQf7FRQkUcNJHCg2VHcrPPFBZpdroEJWb66olg8KohYz5ZttAzP3UsugoHEnXr05VKT6GpU+pFjfzBWwh/4NDs9SmtIHMj+7TF2GD3O+IrnMGpsHygJPMpX4JhoumEwFMM5dboH8lzKUBU0Tm1/4aVuczn1Hg3+tN4xIY34Yi4wHlkCzlkmQCNQjK8bxtjNUSoGR6k3/rnNAujqJ0Wujb4r5E1xPtg/jSCRlsNVClZaKNSaBPtlE+JRFoKnr6eHTGn9qeWwSIePcswWxf2YNDJEe+MfHMmtYTFN/unkq5ikyu+94Lya1Qj8Ja7HTGeOHj4rxZSxk+wx/dDQUFiL/xcyVIsAF5zFSH/apV3hpf/mS1V64jpN73DSuMNYHSAc0cPor8nuOY4HNfvrm/73QlGAlii4K557S+lsjIsmr49xjmQ4esy9Ei9QSvRdIkpwA5Kl2b1Os3zaMIYSOI3EgaHH8g9E450bDk7OIauf8bZu3WT4zXhL+gaKa9jjaE4beKdkE+FQU8FxzU5H4vLpaz5EIoMNjc0SsNUUk04a7oicwtYoJ89Prs7NO+PaxCKAAR6cfC7emUNp63AHDoGTZaR/1h2G5h5Q25hnlyViNEXgkmnZZV4xWhftjPKdCHAlmcTjvixpaKPoFHKPLcDPtFcvnoA2BEz4R22sNGRXwHpmeZwEy2U4XereRqWGzlfzwtww5AAL0SfK/s72k1nGxUYtogegTyg5JMLsDn0pM4kVN06I2Vvws3/Pg2a/iZOB1sriX1blVTnpYnw8RBQJwTsS6CUVNXJfG3JnyfWbYiDlbs731N0Xb",
+      "promptEnc": "W45hJeRbQYP587bBDpfkO//bXwk1xJGU6uAOJscgtI/rwoB7jtIudVUtK0/URtQzMl9X0gzvfZi1eXonqhxtUQ1DVCD+3/qLtjQk0nTbuvi+3Ef2DjrnhogEEOlfyUri4tJdMN4BsejtaWFXX402vmHdnXPywUMJ5lk+iMeOIH6YK/v8ni2VjJQ8pbrMu6nA/rHjyy/GVHiQmA4NZIc/gKJpjomlC2T8WJD5jemitR8cTmQw5sWNyewdk22GitDg2nq5wHw5VaIq/ol5Sny5DaPfMQ0MjhNVLFLQ4MtD6W5+H75ID3AcXsivPBZr8bdOz+pjojAtkDcB3O9t8XnGq/pilgJSLXJ7IAyuIVmzvd75e1YmF7E/zt5vAK9kMoTuz658mzI5aSp7Yj7g4zmdx+JBS1LpiSI0lF1nbAi8LLtpkrLHtLPlmFeRQUKl3Zz/E7RifkUaxIJN9Le/qcrnPjJcVLFzhQNq4WlCziyDAVsk6vnFlgckdN1Oat67JE1cuYp2VZlYeFOmR2oLkddoS279vSuUmGLpBTdhLBTJ5PLDmKgdHiMRudVGDBEVA55DZZbNi4yQfU7jQHUxCQdiAup4hJywoCpTxLc/HgdOJ33Sz27k8Z77CH7leE0ZFmo1PGcWjqRqc1gnCQZl+eosMg7KmQp/QnItL5ORRMo8QsxLOIkX0Ma7IZ+DBgI9ULhk6IXAW6mivBz5aZM+F8abwfhl69v/CaIX+DlzlvHiXt+bMlYSvm0I4r+wKWQybwpmanGXUBbcYjoPfRyvdCdLCiFxeh+jtKN9V+BBBLLjcNK7l7Pu1EffgzxFsmUnYAcq0qJnwVzRhy8F1jJjZ9s+1YmeEWNzLptQ6X3GNPEwuFXeqDFlAEqhTRz20+JeBZFKm1IuMbhMSGzVxkKYa3d+NcvqM1CBf6a6vyUr",
       "reveal": [
         "name",
-        "photo"
+        "photo",
+        "track"
       ],
       "tracks": [
         {
