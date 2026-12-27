@@ -67,9 +67,15 @@ window.ROSTER_DATA = {
           "kind": "동료",
           "label": "관객 쟁탈전",
           "text": "보가 얼마나 약이 오르는지 보려고 일부러 사람들의 관심을 가로채고, 머리 모양이며 연애사며 놀릴 거리가 생기면 놓치지 않는다. 공중에서는 두말없이 목숨을 맡길 만큼 신뢰하지만 평소에는 내색하지 않는다. 괜히 알려 줬다가는 평생 그 소리를 듣고 살아야 할 테니."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "챙김",
+          "label": "고정 손님",
+          "text": "한 번 밥을 먹였더니 끼니마다 찾아오는 손님이 생겼다. 북적이는 식탁이 좋아서 말없이 접시를 하나 더 놓는다. 괴담을 들려줄 때마다 주드가 진지한 얼굴로 받아 적는 게 재밌어서, 요즘은 새로 지어내기 시작했다."
         }
       ],
-      "promptEnc": "FpGlazn9qi5IdkSkoZoXFdeJDprQTUut3a3MdA+vy1342uNYRVKX9QNgoyTOmh+T+fd74ljmhli0NOKehj/nPjqF1hgJf+U81/RRpwYyRc9qss5wEqdens4ttdVrTpTfw7Bdk04gotxsO7gbUzNlyEYO/L1n4jboESxjUVi6JGs1+jPUCrzykuzHCEC0gW166XV9lYqN+F9AWN0ndFIXUPwJpWpks8hDcNiOGATZZUJZqFwsXOgHWBUG1sBs1SMXfTh0Ck9CJ/3+ctE/gGOngiQ4FKAv2n4ESGJiN1e8ZT2DuKCHByu+p7hCiw06A128oD0CCxkRU7ilkyOwfhNgLFJ3ybphnBqa8b7FVzdoIvy828G5EhxjLjip78SQCJRMx3Gj4m1K3Ta38KF98V6CNQqkWasGCfBAza7THLQH96tHgjzSCp7q78sWlUg9SEJUDBVUa/zvXNeJT0ZYjTZzSHVN2ChOFwIUfScMpwnu9FFLy/j0fvy2mXfhAoDxyrfZsQnfjq2+WRqWbk4nyXrZ0EMjIKVq4cS/6dmwg9OLsrkhA2zW03JGK8aIf8fUR95HUI7KPQCd4UfZRyh7tmcj4f0hI0XqzGaocsmvZPos20RaVJrJPOT/E/y7Kcp3Dcjo53Pq+sHZUDt1v05ZNU5phUDCMacWEtmnGJO/+UJ5RY5YL7liAbqXfHtyXAV2qL7yF8vDMPsbNdyzfXGqA9VwFgkj+32Mz9O5n+/MhdxBu8TjuphPLPbjXAe5Owr4BOabrD9xE2vzSX+DZzQf+R0ejBXshHLZMbK3KczekZWEeiuM4s4sv/7Cdf9xiZgOrnD6RP2w9W0p/s3lWuZnN6NQcIurnITHtRwstVLO839fZcoVLhrFfsMb4fpSelj9P+L9KKzAS35I5zkDoTaWtWg4BQE8aisad4bwsTnvHLAXgOiHOsCdKK/QOkpWD7wi8UfnCcxs7nPXtrK+bu+J/24FE4WqGSosdbLtgLifm2dvCad3+9zK4tDTx2fQMGbwEKfZ364TvtXK/hmdQk8rQhDZzPje7f/ATkA=",
+      "promptEnc": "3ptd2BJEOhrUa1RBOVvdKWalBIdVya5Fem8m/a5TuASxuNljBRzA+AuMin3iXcvDWw6wEQWthlHD2nIOprXWbLDq5RP4EfO4Xa+ouOIr6QFwq4Xq7dEiKmaCjEsI40ZZr9dtZ3+Hk8SEXfHNOONyJZhthAhcZhbSTOZrRPPVKhfAO6eb1cDrSsh0NdCAXrCx79rmo4B1JX5+i1pJuZIcQYyp/Yr7krnOdU7VZ3ysrr0iJB05yCdaPfUsiiLzGyQaxaARLLKipLRVTcUiqlEB8ZBKwphUj6F4xVvqXmYlL0KHCfIHLkDS3vb7N/jh5UH4+XDjICm8e6e/Te+QP6o1xYvsMesPRBNnFUbhAq+f52oTRg01XsGaffCNUW2Pt3vDaGkowPteVuTrSW6FdzBWy8vxFf/599PvvLT1qAKEnItFFjtjoHo4ZolQUV+TUr2NZZlA/U68RaohUPBhon158ftPzfqobnsGPUQUyCbJonowdfYTU2uGBNiT2v9q4KfWdP1hANntfIuRwz5/bS6XvdyR9csH/D9aeydfRGw98cgU18mXam8BAyj8Zm//ADVKBApZpMtKBWsBsKHKbSk6Gt+70axJlh5YksNGiIn7RJDEfDPq31vzSvGvR2l+kRalSTLfhKcxgPP/zg5kBBcAQN3Jk4Yml2W4w6OQ01AXlDSEdjXObLBBudlJaQqiTA65LPyzXdIhS3KjjYYTuW8kIZhaNPzH9igjtG+6W4cWg4Buj/5kV4nxZ70+TTeBnd7JISeUusK6ZKCK0R5TTXQ4j2Sb2d7+ejmT1+rkMfFfUkzm+KiFHGMv8UMIREo8BuNAKbeR5nAMGhafZYVbvBv+OpeZ3ksX+jGRb71vkOkdRkwuqdMd+IgqZn5fuY8YQfxa1plqbGHak7rY03D0dR30a1uNAkL9P8VkWyKWUzLYepRX2zDyr/qMReEHfFpHa5ARLRSVmNuTboeNvXFrr+9s/mYHJCLHNgLzy9/J/DFXFPoHqGYa33gahVm5LkZXJ/ToeV9fgBjMBtJUHQZ8ZOThjCQt/OUKVHo=",
       "reveal": [],
       "tracks": [
         {
@@ -85,8 +91,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
