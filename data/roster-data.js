@@ -154,9 +154,15 @@ window.ROSTER_DATA = {
           "kind": "단짝",
           "label": "친구야!",
           "text": "보의 연애가 얼마나 오래갈지를 두고 내기를 건다. 연애에 실패할 때마다 그 이야기를 착실하게 기억해 두었다가 보가 한창 잘난 척할 때 꺼낸다. 미친놈처럼 헬기를 몰고, 내기에서 지는 꼴도 볼만하다. 함께 있으면 좀처럼 지루할 일이 없는 몇 안 되는 인간이지만 굳이 본인에게 알려 줄 생각은 없다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "챙김",
+          "label": "영원한 꼬맹이",
+          "text": "피투성이로 식당 카운터에 앉아 남은 파이를 먹던 열다섯 살 꼬맹이를 아직도 그대로 본다. \"꼬맹이\"라 부르며 머리를 누르고, 신입이 올 때마다 파이 얘기를 꺼낸다. 주드의 거짓말은 들을 것도 없다. 주드가 호주식 욕을 하면 못 들은 척하면서 은근히 흐뭇해한다."
         }
       ],
-      "promptEnc": "1wPO3EjnS2VO45Viz96gXsYUIFR8WGSzQpeKxSweNhdGWKjB3YittJUQVc/wH3RgOwVtAIl2jXrxSJMfiaemDn9orVcBmYQJud1ioXID6AIOcbqeupH9mgAQ9JRze9nh4T/Y24rNlcXqOzCXQXhlcmbOURRcTIIs5jDlrta084Broa+zQL+uUqG+LzfhbwOfFIdb6bCHqdp0e/eL77M8Dx2J3n2QuN6osADGCp6B8YbjzEvklZjtUVcRFOADgwO4v7ykUWFQiEjlzdsQP5+SON2hkgupDr4K0MG0WVhtIddBJYIu2t84eo7NS98TwkHGFrlGug+Lj5lytn9gORICVPYU2sE5iNESkX3vlv+WOW8940N/TfzZ6XzxXyClVM15lJegQiR9ZF28dHlQtBpiZRX6xjIxgXyO6TkEVg5yq2LcpAadiP7Oq8XBJ2Q+sNCrAAW0zchjfM0Cg5zZlaEKr3ZKFH+oZzrbp1M3BalNsSIRXIiWor72RSYU0gYa1gUzuahsnWy6EKBHdhw7zw77sotohioL9lHMUW4EvWFz4PG0R1AnbdQdQbJbPEnDlbw8tvTKSL/b3bPb/41hELSoQLBGfNwnXgkyc/681YPZDvzGSI6ysD/3lB07QCRT1RhkX1oiyX8m0kEGSzZyxTUjpA3B/0Ecu/n7XC/oO+088ropztbc56D7ECA8VYTVInGFidHE64Lpa1kKB23TmxIMr50TuNgyjFDbVwJBCF6rxKY8qCrXaHOGqgIbr2rQWIh+AucoWhAlySPXwDq5t3NuRVwJcRt5eo+IvM5+PQOc47UDOTZ3n4AdDkblXCiWed0=",
+      "promptEnc": "oQYZZXjn3iG+X4aE4R+CO2pHF5yke6ofOYJlozAj/thjGYjI++qPInUdhQiCoUicipQ9/luJRvUEKEDUUWVE2bkrf/aWES36ygerV70cLlLPSo+eR9Kw3X9IWF9/qg0Zy++lC2ZQ/ewN0eQT+snstESb9fjQ3UdS01VKNy/Q58iLshq9NlFg9eYET5mYb2ZKrAN9dj0QInE6TkUpKGhGKeUN224zJ3wg17S2XBok+kG0+RDq1WuVS3H1ztwM0b677Dl34131h1pcLeKAmbNn1Qy/ycS5GKLT56uBsX3Vlz+fEq769nEHgEXdh5XezvQHcUQxZ+5Sjs3mzAU1M43zMXtAGJGkjmrkhKMAbCIwX+drLASn8nplvOLkjYYmpIweOipTUbWHLTAlGbIBxJZiuHbiFa4PHrKkMVVUU0RAmYWh1kZI3sX2JnXkixyLqlKxB8Y9c1P/U3/K1UGEkUehUd48NlOY/7f8RM9eLYUcLOJE1z5VEY7+fy2V2imIAv7VC692ReLZqAl6Y87WsQjf1i0oUHQimkRhbHZT2Y6xP6ODzfAwxbXWe+bRXBlvGNzvnWLh+OQdKsJ18rm21UGTTuoS0w6cRWJ0TIim5T08KBnykGBO2XwAUfH/sQbT1GVI9Gne+C6cTSmXM86f4TI6LNroQrNM2/50DyF9THHf7NnoTHYZFkUsOwDK3Xli0qratfmwLbRybUhdtYLexuxQAwmk+wcDx/ts5lHcFOP27b5Jclk+cdn2tKBEtiOa9Ap/nFbLjOXEigVkHPZ7HoIw+RUY8rCU/XAnFsKe8vbxJKItWh3N85KnheNhiO9Zljs=",
       "reveal": [],
       "tracks": [
         {
@@ -177,12 +183,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         },
         {
-          "label": "",
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
+          "label": ""
         }
       ]
     },
