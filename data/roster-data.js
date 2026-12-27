@@ -620,9 +620,15 @@ window.ROSTER_DATA = {
           "kind": "동료",
           "label": "말 잘 통하는 놈",
           "text": "예의 바르고 머리도 좋은 데다 부탁까지 곧잘 들어주는 괜찮은 녀석. 로런스가 자신을 경멸하리라고는 꿈에도 생각하지 못한다. 호의를 받는 데 익숙한 보인지라 고맙다는 인사는 요란하게도 하지만 딱히 보답할 생각까지는 하지 않는다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "동료",
+          "label": "기억력 좋은 인외",
+          "text": "아무한테나 \"다음 주에 하자, Honey\"를 던지고 점심때면 잊어버린다. 그런데 주드는 그걸 하나도 안 잊고 그날 트레일러 문 앞에 나타난다. 그런 말을 했는지는 기억이 안 나지만, 일단 웃으면서 따라간다."
         }
       ],
-      "promptEnc": "ChafU4IFVDd5c+wehsmUiLwyATMpO48pi/FhmXNA3H0odtQSTK2WCAzCUW72/lhch4wgjHBcg7HJtCA2/Zr2Rd/gF29ckpfC1FxaM0aIXt84vDMTll0i953aMYWmTWS5DPLcN5mki4ddFpum+8mF1dmMUNO35ssjV2574vZhdAH/9bmMmyE/r93uZq1RKgSvrPvxpHPn8dfGhMx2A6eOO8i1EE8xy6lbvNe6e7i/7NMDy+kOZmhDktgyLuGpNdGUpK1VCdBpBXhkWOCn7at/e+CK5w+oMgQOX4z/6X1jfk9w8DAlFeE8jwtAgJrYrTGCCdkEeo2yWPWDoMP179bF16F8XFa9n7tRgkdfHX7NugLd8vCIrJn6124/6HqzUNF29Fe1Z3buB79SpQSkYtad7Ud1wYAAuCwfjrU1aCGDbQ6PymUXYVeg90oJIO75w+gg4r5ZWlVJ0DcD6iXRq370bElw9FKEHpXt/Ixqu6v9hQELypvRe/foJn/a2CFVABHSa3G8Cn4ILiQfCBL5Ya3SH+1NmThhJIN+3Pk3w+nzNClHcYGuZko4wGpTxr1n9dwMN17yy+Tkdq6KtcHCHAUF2MXdZ3be6TXr/R3bC5i3OWWbVTcz7oTsLFGo9AfjkPjOeOID6+fx4MZaTsGnPt5RuQdVOxhemTzMxhpCyT/q1lvBnPv73uaFUSsrqJYkOe3ePqVKEQzKudvZsexs0uzQzKPgZUheJ5+URoemmsruCnYioQUQw6nziAWmkPTqJrgUKMkrHdXE4AO9N2yxcO5BtyzWzGtK4OA414Qmrik9OPyoPe3yKBUzZYm+PcIwBQLqb5JTLgKSGB5QwUExr9CqshblOS77OLZ7NtT0amrnt8MoVcaSPuDTHTCaj04rCMQuAsemj3dI81M5ahlOqlllbmgF4iUEfUMiB+/oUi3dgyfP/Bq6IaN3u5C8FBUdTKHW9eqGIcfmeeTvLWOVfn8F",
+      "promptEnc": "v6xAEACXe/hENBeB3oSk098vU/lgYU0O3K9RVQ3zCC0O4DFa5Er4cQLRQiTvQrf2/ihCLni/LXLR4LNztbKt2fODdrZOK1J7MbkBNSbf7cV7nTdw3m52efZaZde5Lj1/1IASZG7woJMe6Mwtn8bHZGfhsy0lhSDMoDQGGncsmGYh7B9XZzYNJiDBUV7MIv9bM0Yqlqnm9HZ/QnCNKUWkpurGLEKzZztX31lfV3II98NEfAiPW0ib6Omlmg66YqaC0gK+kPnVZ2TBxkzZPuFwL+BVtm+Ot98PVjMn43oLIqjLv02sD7OWvnahdXxNBpkSwL1/H2CoPwV9N3ZW/kdYF3US1NGwjeCDJzN/SvnGWeUnDKV9DeMqOCBqyHqLtQn74MfMHxrEMy7LTTZFnzVoMxxOz1w99BgCO5vA5yzEOAB2id5n5WbrxmC/ZKPfbpYsN7Ou5g77cyCxFtfpqrCet50bOJDJV4rjBlgK5UQB2LQ7bx3r/yAAK2d/EWX1OqKCwbn5J4Bq/z6IDApG1tcEpv/jwoHohxqS/Vv5tcMG7ZG1prvadXqQBb74n7ONuttqUxOwsOPhQ+b8K9kcMpe90CWOLkrG9cti4F9HvPpM3ZFXCFsyb/GGzZNhgxzVx1jbn6Brn3XfxOCoVXGvY83L8wC13kqEMmsNdSFBxCX+fAphKtfSGrAgIMyhoaZ6WWbAKIT9giWmV1i++4+0S3BV7jHUU89wIYsdP7WvEDUxp+lmyCHpIDB9B7ZBRZT8r2th7yP/r3aeRi1HwN2p3aVcvsoBjPg+hC7hG5EXkSBsGRt7e+ysj1a0dH92NwFFkAmsoaFrkj5wZiNxJP8ieEztEkbNfS+Jh1Y10wjdf02ohCVe9T0fy/ZgBWTg93OY6uc0oFAkuzdqrFaioHpkbsSJad1vYbX3XuRx+d86J/Urlp09+LM1VVXydPT4dnQdSuDBsp6mryjSjaA4Dd6vUTQK",
       "reveal": [],
       "tracks": [
         {
@@ -638,8 +644,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
