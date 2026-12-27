@@ -528,9 +528,15 @@ window.ROSTER_DATA = {
           "kind": "기타",
           "label": "공짜 손님",
           "text": "시끄럽고 허영심도 많으나 조종 실력만큼은 나무랄 데가 없다. 세상이 자신에게 친절한 것을 당연하게 여기는 인간이라 다루기도 어렵지 않다. 다만 호의를 베풀어 봐야 요란한 감사 인사 외에는 돌아오는 것이 없다는 점이 못마땅하다. 그럼에도 여전히 웃는 얼굴로 보의 부탁을 들어준다."
+        },
+        {
+          "to": "POSSUM",
+          "kind": "성가심",
+          "label": "알 수 없는 인외",
+          "text": "비스킷을 두는 건 언젠가 돌려받기 위해서인데, 주드는 매일 먹기만 하고 답례로 저주 인형과 호러 테이프를 두고 간다. 거짓말은 전부 기억해 두지만, 약점은 들키는 걸 신경 쓰는 상대한테나 쓸모가 있다."
         }
       ],
-      "promptEnc": "Q/Z/Bt+T2UKqVyADAtbY/xlgLdWuwQ7cBt/t5Cz5OeUfFytLwPJvQa2718pP4OT9qNrMEigLjmuf5Te+uDJQNcZT/jmXEp9UlGK6C6UnrZbnzMgwc8am1Pbg69R+k4oOpDphC10jXnqqS0dPd/yX6IzBmQWWYaJtnlgokqXNlG2ndQnOJSxrlPvxOwMZKSc8AMGT+/FtYhClVQe8uKyBPQ3waWpOT0v2LCRhVMhw0W71XTb7vTDhgJsP/5dsct6EKBjAHZJPcR8fVtQEF460xbGcZdo6KzHRY88BVTiaWQuF7LJlfBmg4qC2V9r1rtqsUcj197p9zRdnGwsTkhUKxIp7EO+c5GOELSSVpySDRB6JkJrRDjxvDu+mRMAz6yXA9lA//s9gzjnERZq77Mow/tZrYt9CrMS0h6fkzqUz3SlkHAx5gJZGdr97pLnO/B1F+U5DZbH4THrPecQb697irEEbcHTmQpA60kMDwo5hezvYPtUCx9nU4TTJrSyLIbtJfJE+vucLqsrtF2COQkoDuuv1k4Zee/CAg9XJXMv+To9cL0Em48fFUg4K3qo3HqTHHFzXcvSNU8MVe8N+ypML9Vrob6pBI9UVk2nBinSYpjPVbIdh+yEW/S+h0QXZVym5eeCwEKGORwSfuSEG9kKDvKuoV7r0TxMCNZaVBGVEzgzTfNIjNLpkccW0GmLYd2yNq+ObALsNS/CgIjptvFQzq0qds0DxvDaBXPDMpnblgMz9UdhBCWcmcp72hTG/1VyeA+GULLoL3Wc8+J4s8uZEQl1i8krTMGzsRgX555sOM3ROu3n52CJ3v8+HOGt2NVQG3dDLml3eyJwzGKtuA8QqCPl4",
+      "promptEnc": "xq6zg5veJU1NMmhgQsznSnDmpDRruW4oEffum2nXZ4Rl6eEC7mqA+SF5Dt+IvhpJ1CkZ2NiXGmvVkHhgr0DfWpHiow39YOPFxGHKoh7ajH4FsJFPw2h6FldEHPmG7jeSBOtwdd8dUwG639VWnIYTkEiRwyowV99UTKmqSy5MMMiIvVjP//iuPnD9n1PoBV9ICGN9T1eB6/XUV6RoupsW/Q1epa6ASv0+pg6HyprpZcjcFRPg4aUeWQDEJ4g8bv/m9AxsHEywP2C3YOeSPjcDx76G2gkMxHPQGaAYJMUmqqyJ/TQnekzoZ6urBooxVIgE4D3kJGYc8HHdpAcVo9L61fbPU8/iQWvTna3ELfMmnftgZJ2sicweMCuKoEBZh6Fd6vlXgfwOsgJhM9/Ov1mrWZzimoQ7Q3G1o0icK8adeEEupf0NSTfv+V/2HhM5yfw9ZAByVAi5FVMxEOTdyqZZQseQmD4jvLjiXSEs5lGS3ok9iMgN0Fm/Fq2mwO+cIK/G/8MRcYMpfslERdcyRm1JJ3G0hMZWYy+hlBD8gr143Wek5La+Rb98JhD7aGXJdwbeLYSzMuVD/oXTAHkR9GcX7srSlKO0emz5uq52QFLrWxVv6vkOMMMQK+fxBUA7YRzYkmZdviGzrC2Inm06Pk3faZQ70ji6KvsOe/5tEBhzB/98yk/O4J4xElEwG81N3G0lSIiAcirSfwba5g+gCBhz6BWLfN+gstANXsGNpYC4scN0sRX2q2JbWgLljEk5g7MpekqoB2EV6wy9G0SgYpGAoCsRm6fA4KbUKCBgCHz4IrEbMrVZLkD9oXs/8wAE8+MO5RY+uIKOXn860HFcHWwRUQNd",
       "reveal": [],
       "tracks": [
         {
@@ -551,8 +557,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "label": "",
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
+          "label": ""
         }
       ]
     },
