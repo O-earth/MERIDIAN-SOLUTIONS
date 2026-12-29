@@ -91,8 +91,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/09b61a01-1756-4067-94d1-7237cc3914a4?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -183,12 +183,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/6682a10d-e370-4b46-b773-6ae55350a486?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/POQSNuSyg9NPpLtVKMjA"
         }
       ]
     },
@@ -274,12 +274,12 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/83d4e56a-3678-48e3-ba74-48dfbadad0b3?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/nW2yc7FLGbdniaVR78a9"
         }
       ]
     },
@@ -365,16 +365,16 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/98c6f1a5-dfed-41a3-b0f9-d122fc4696e5?rc=OaeOwRhsdp&_share_hash="
         },
         {
-          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC",
-          "label": ""
+          "label": "",
+          "url": "https://teapotchat.com/character/EKhXScK056U8nABSOUBC"
         },
         {
-          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f",
-          "label": "유니챗"
+          "label": "유니챗",
+          "url": "https://www.univers.chat/character/138c8e8f-4f4b-4b62-b86e-027e337e3b6f"
         }
       ]
     },
@@ -465,8 +465,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/ad858f3a-8bc9-4897-a66e-d984b6cc4e2d?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -557,8 +557,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/49e3a4ad-5e8b-47aa-bc41-8b448a2f1985?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -644,8 +644,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/c10e16f8-a87a-4c85-963e-4e9148af80e2?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -729,8 +729,8 @@ window.ROSTER_DATA = {
       ],
       "links": [
         {
-          "url": "https://caveduck.io/ko/share/characters/569a4bb4-4487-444d-aef2-e9901179a58d?rc=OaeOwRhsdp&_share_hash=",
-          "label": ""
+          "label": "",
+          "url": "https://caveduck.io/ko/share/characters/569a4bb4-4487-444d-aef2-e9901179a58d?rc=OaeOwRhsdp&_share_hash="
         }
       ]
     },
@@ -882,7 +882,7 @@ window.ROSTER_DATA = {
       "birthday": "",
       "origin": "",
       "tenure": "",
-      "intro": "",
+      "intro": "천주교. 메리디언 솔루션즈 본사 직원",
       "personality": "",
       "history": "",
       "status": "준비 중",
